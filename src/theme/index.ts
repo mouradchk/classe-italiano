@@ -69,7 +69,7 @@ export const MAX_WIDTH = 720;
  */
 export function bottomSpace(base: number, nativeInset: number): number {
   if (Platform.OS === 'web') {
-    return `calc(${base}px + env(safe-area-inset-bottom, 0px))` as unknown as number;
+    return `calc(${base}px + max(env(safe-area-inset-bottom, 0px), var(--home-bar, 0px)))` as unknown as number;
   }
   return base + nativeInset;
 }

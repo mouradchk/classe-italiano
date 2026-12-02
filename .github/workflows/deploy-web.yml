@@ -35,7 +35,9 @@ jobs:
       - name: Export web sous /<dépôt>
         env:
           BASE_URL: /${{ github.event.repository.name }}
+          EXPO_PUBLIC_BUILD_ID: ${{ github.sha }}
         run: |
+          export EXPO_PUBLIC_BUILD_ID="${EXPO_PUBLIC_BUILD_ID:0:7}"
           node -e 'const f="app.json";const a=JSON.parse(require("fs").readFileSync(f));a.expo.experiments.baseUrl=process.env.BASE_URL;require("fs").writeFileSync(f,JSON.stringify(a,null,2))'
           npx expo export --platform web
           # Liens absolus de public/index.html (icône, manifeste) sous le bon chemin

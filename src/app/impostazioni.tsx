@@ -9,6 +9,19 @@ import { syncDailyReminder } from '@/notifications';
 import { useProgress } from '@/store/progress';
 import { Font, Radius, Space, useColors } from '@/theme';
 
+/** Version publiée et marge du bas mesurée (aide au dépannage). */
+function diagnostic(): string {
+  const build = process.env.EXPO_PUBLIC_BUILD_ID ?? 'dev';
+  if (Platform.OS !== 'web' || typeof document === 'undefined') return `Version ${build}`;
+  const probe = document.createElement('div');
+  probe.style.cssText = 'position:absolute;visibility:hidden;padding-bottom:env(safe-area-inset-bottom, 0px)';
+  document.body.appendChild(probe);
+  const env = parseInt(getComputedStyle(probe).paddingBottom, 10) || 0;
+  probe.remove();
+  const fallback = getComputedStyle(document.documentElement).getPropertyValue('--home-bar').trim() || '0';
+  return `Version ${build} · marge bas ${env} px · secours ${fallback}`;
+}
+
 const HOURS = [7, 8, 12, 17, 18, 19, 20, 21];
 const RATES = [
   { v: 0.7, l: 'Lente' },
@@ -115,6 +128,9 @@ export default function Impostazioni() {
       <Button label="Effacer ma progression" variant="danger" onPress={confirmReset} />
       <Txt tone="inkFaint" size={12} style={{ textAlign: 'center' }}>
         Classe d&apos;italiano · toutes les données restent sur ton appareil.
+      </Txt>
+      <Txt tone="inkFaint" size={11} style={{ textAlign: 'center' }}>
+        {diagnostic()}
       </Txt>
     </Screen>
   );

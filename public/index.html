@@ -40,6 +40,18 @@
         flex: 1;
       }
     </style>
+    <script>
+      // App lancée depuis l'écran d'accueil d'un iPhone à barre d'accueil :
+      // valeur de secours si Safari ne fournit pas env(safe-area-inset-bottom).
+      (function () {
+        var ios = /iPhone|iPod/.test(navigator.userAgent);
+        var standalone = window.navigator.standalone === true;
+        var tall = Math.max(screen.width, screen.height) >= 812;
+        if (ios && standalone && tall) {
+          document.documentElement.style.setProperty('--home-bar', '34px');
+        }
+      })();
+    </script>
   </head>
   <body>
     <noscript>Active JavaScript pour utiliser l'application.</noscript>

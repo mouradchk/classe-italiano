@@ -1,0 +1,677 @@
+{
+  "id": "a1-u01",
+  "number": 1,
+  "title": "Ciao!",
+  "subtitle": "Saluer, se présenter, prononcer",
+  "emoji": "👋",
+  "objectives": [
+    "Saluer et prendre congé selon le moment de la journée",
+    "Se présenter et demander le nom de quelqu'un",
+    "Lire et prononcer correctement l'italien (c, g, gn, gli, sc…)",
+    "Conjuguer le verbe essere et dire sa nationalité"
+  ],
+  "vocab": [
+    { "id": "ciao", "it": "ciao", "fr": "salut (bonjour / au revoir)" },
+    { "id": "buongiorno", "it": "buongiorno", "fr": "bonjour" },
+    { "id": "buonasera", "it": "buonasera", "fr": "bonsoir" },
+    { "id": "buonanotte", "it": "buonanotte", "fr": "bonne nuit" },
+    { "id": "arrivederci", "it": "arrivederci", "fr": "au revoir" },
+    { "id": "a-presto", "it": "a presto", "fr": "à bientôt" },
+    { "id": "salve", "it": "salve", "fr": "bonjour (neutre)" },
+    { "id": "grazie", "it": "grazie", "fr": "merci" },
+    { "id": "prego", "it": "prego", "fr": "je t'en prie / de rien" },
+    { "id": "per-favore", "it": "per favore", "fr": "s'il te plaît / s'il vous plaît" },
+    { "id": "scusa", "it": "scusa", "fr": "pardon (tutoiement)" },
+    { "id": "scusi", "it": "scusi", "fr": "pardon (vouvoiement)" },
+    { "id": "si", "it": "sì", "fr": "oui" },
+    { "id": "no", "it": "no", "fr": "non" },
+    { "id": "piacere", "it": "piacere", "fr": "enchanté(e)", "example": { "it": "Piacere, Marco.", "fr": "Enchanté, Marco." } },
+    { "id": "come-ti-chiami", "it": "come ti chiami?", "fr": "comment tu t'appelles ?" },
+    { "id": "mi-chiamo", "it": "mi chiamo…", "fr": "je m'appelle…" },
+    { "id": "come-stai", "it": "come stai?", "fr": "comment vas-tu ?" },
+    { "id": "come-sta", "it": "come sta?", "fr": "comment allez-vous ?" },
+    { "id": "bene", "it": "bene", "fr": "bien" },
+    { "id": "male", "it": "male", "fr": "mal" },
+    { "id": "cosi-cosi", "it": "così così", "fr": "comme ci comme ça" },
+    { "id": "e-tu", "it": "e tu?", "fr": "et toi ?" },
+    { "id": "signore", "it": "il signore", "fr": "le monsieur", "g": "m" },
+    { "id": "signora", "it": "la signora", "fr": "la dame / madame", "g": "f" },
+    { "id": "amico", "it": "l'amico", "fr": "l'ami", "g": "m" },
+    { "id": "amica", "it": "l'amica", "fr": "l'amie", "g": "f" },
+    { "id": "studente", "it": "lo studente", "fr": "l'étudiant / l'élève", "g": "m" },
+    { "id": "studentessa", "it": "la studentessa", "fr": "l'étudiante / l'élève", "g": "f" },
+    { "id": "insegnante", "it": "l'insegnante", "fr": "le / la professeur(e)" },
+    { "id": "italiano", "it": "italiano / italiana", "fr": "italien / italienne" },
+    { "id": "francese", "it": "francese", "fr": "français(e)" },
+    { "id": "spagnolo", "it": "spagnolo / spagnola", "fr": "espagnol(e)" },
+    { "id": "tedesco", "it": "tedesco / tedesca", "fr": "allemand(e)" },
+    { "id": "inglese", "it": "inglese", "fr": "anglais(e)" },
+    { "id": "belga", "it": "belga", "fr": "belge" },
+    { "id": "svizzero", "it": "svizzero / svizzera", "fr": "suisse" },
+    { "id": "di-dove-sei", "it": "di dove sei?", "fr": "d'où es-tu ?" },
+    { "id": "sono-di", "it": "sono di…", "fr": "je suis de… (ville)" },
+    { "id": "anche", "it": "anche", "fr": "aussi" },
+    { "id": "non", "it": "non", "fr": "ne… pas" },
+    { "id": "molto", "it": "molto", "fr": "très / beaucoup" }
+  ],
+  "verbs": [
+    {
+      "id": "essere-presente",
+      "inf": "essere",
+      "fr": "être",
+      "tense": "presente",
+      "forms": ["sono", "sei", "è", "siamo", "siete", "sono"]
+    },
+    {
+      "id": "chiamarsi-presente",
+      "inf": "chiamarsi",
+      "fr": "s'appeler",
+      "tense": "presente",
+      "forms": ["mi chiamo", "ti chiami", "si chiama", "ci chiamiamo", "vi chiamate", "si chiamano"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u01-l1",
+      "title": "Buongiorno!",
+      "subtitle": "Saluer et se présenter",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "En Italie, on salue **toujours** en entrant dans un magasin, un bar ou une salle de classe. Le choix de la formule dépend du **moment de la journée** et de la **relation** avec la personne."
+        },
+        {
+          "type": "table",
+          "title": "Les salutations",
+          "headers": ["Italien", "Français", "Quand ?"],
+          "rows": [
+            ["Ciao!", "Salut !", "entre amis, en arrivant ou en partant"],
+            ["Buongiorno!", "Bonjour !", "le matin et l'après-midi"],
+            ["Buonasera!", "Bonsoir !", "à partir de 16-17 h environ"],
+            ["Buonanotte!", "Bonne nuit !", "avant d'aller dormir"],
+            ["Salve!", "Bonjour !", "neutre, quand on hésite"],
+            ["Arrivederci!", "Au revoir !", "en partant, poli"],
+            ["A presto!", "À bientôt !", "en partant"]
+          ],
+          "speak": 0
+        },
+        {
+          "type": "attention",
+          "body": "**Ciao** sert à la fois à dire bonjour et au revoir, mais seulement avec les personnes que l'on **tutoie**. Avec un professeur ou un commerçant, dis **Buongiorno** ou **Salve**."
+        },
+        {
+          "type": "dialogue",
+          "title": "Primo giorno di scuola",
+          "lines": [
+            { "who": "Marco", "it": "Ciao! Come ti chiami?", "fr": "Salut ! Comment tu t'appelles ?" },
+            { "who": "Julie", "it": "Ciao! Mi chiamo Julie. E tu?", "fr": "Salut ! Je m'appelle Julie. Et toi ?" },
+            { "who": "Marco", "it": "Io mi chiamo Marco. Piacere!", "fr": "Moi, je m'appelle Marco. Enchanté !" },
+            { "who": "Julie", "it": "Piacere! Come stai?", "fr": "Enchantée ! Comment vas-tu ?" },
+            { "who": "Marco", "it": "Bene, grazie. E tu?", "fr": "Bien, merci. Et toi ?" },
+            { "who": "Julie", "it": "Molto bene!", "fr": "Très bien !" }
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Tu ou vous ?",
+          "body": "Pour tutoyer : **Come ti chiami? Come stai? Scusa.**\nPour vouvoyer, on utilise la 3e personne (**Lei**) : **Come si chiama? Come sta? Scusi.**"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Buongiorno, signora! Come sta?", "fr": "Bonjour, madame ! Comment allez-vous ?" },
+            { "it": "Bene, grazie. E Lei?", "fr": "Bien, merci. Et vous ?" },
+            { "it": "Scusi, come si chiama?", "fr": "Pardon, comment vous appelez-vous ?" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Mots de la leçon",
+          "ids": ["ciao", "buongiorno", "buonasera", "buonanotte", "salve", "arrivederci", "a-presto", "piacere", "come-ti-chiami", "mi-chiamo", "come-stai", "come-sta", "bene", "male", "cosi-cosi", "e-tu", "grazie", "prego", "scusa", "scusi", "signore", "signora"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u01-l1-e1",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "Il est 21 h, tu entres dans un restaurant. Tu dis :",
+          "choices": ["Buongiorno!", "Buonasera!", "Buonanotte!", "Arrivederci!"],
+          "answer": 1,
+          "explanation": "Le soir, on dit « Buonasera ». « Buonanotte » se dit seulement avant d'aller dormir."
+        },
+        {
+          "id": "u01-l1-e2",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute et choisis la bonne traduction.",
+          "audio": "Arrivederci!",
+          "choices": ["Bonjour !", "Merci !", "Au revoir !", "Pardon !"],
+          "answer": 2
+        },
+        {
+          "id": "u01-l1-e3",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["grazie", "merci"], ["prego", "de rien"], ["scusa", "pardon"], ["piacere", "enchanté"], ["a presto", "à bientôt"]]
+        },
+        {
+          "id": "u01-l1-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Ciao! Come ti ___?",
+          "answers": [["chiami"]],
+          "translation": "Salut ! Comment tu t'appelles ?"
+        },
+        {
+          "id": "u01-l1-e5",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Mi", "chiamo", "Julie", "e", "tu?"],
+          "translation": "Je m'appelle Julie, et toi ?"
+        },
+        {
+          "id": "u01-l1-e6",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Tu parles à ton professeur. Comment lui demandes-tu comment il va ?",
+          "choices": ["Come stai?", "Come sta?", "Come ti chiami?"],
+          "answer": 1,
+          "explanation": "Pour vouvoyer, on utilise la 3e personne : « Come sta? »."
+        },
+        {
+          "id": "u01-l1-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Bien, merci. Et toi ?",
+          "answers": ["Bene, grazie. E tu?", "Bene grazie e tu"],
+          "wordBank": ["Bene,", "grazie.", "E", "tu?", "Lei?", "male,"]
+        },
+        {
+          "id": "u01-l1-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Buongiorno! Mi chiamo Julie. Piacere!",
+          "translation": "Bonjour ! Je m'appelle Julie. Enchantée !"
+        }
+      ],
+      "homework": [
+        {
+          "id": "u01-l1-h1",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Bonsoir, madame !",
+          "answers": ["Buonasera, signora!"]
+        },
+        {
+          "id": "u01-l1-h2",
+          "type": "fill",
+          "skill": "lessico",
+          "sentence": "— Grazie! — ___!",
+          "answers": [["Prego"]],
+          "choices": ["Prego", "Ciao", "Scusa", "Piacere"]
+        },
+        {
+          "id": "u01-l1-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Come stai?",
+          "translation": "Comment vas-tu ?"
+        },
+        {
+          "id": "u01-l1-h4",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "« Così così » veut dire :",
+          "choices": ["très bien", "comme ci comme ça", "à bientôt", "aussi"],
+          "answer": 1
+        },
+        {
+          "id": "u01-l1-h5",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Scusi, come si chiama?",
+          "answers": ["Pardon, comment vous appelez-vous ?", "Excusez-moi, comment vous appelez-vous ?", "Pardon, comment est-ce que vous vous appelez ?"]
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l2",
+      "title": "L'alfabeto",
+      "subtitle": "Lire et prononcer l'italien",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Bonne nouvelle : l'italien se lit **presque comme il s'écrit**. Toutes les lettres se prononcent, y compris le **e** final : *pane* se dit « pa-né ». L'alphabet italien n'a que **21 lettres** (j, k, w, x, y n'apparaissent que dans les mots étrangers)."
+        },
+        {
+          "type": "table",
+          "title": "Les sons qui changent",
+          "headers": ["Écrit", "Se prononce", "Exemple"],
+          "rows": [
+            ["ca, co, cu", "« ka, ko, kou »", "casa, come, cucina"],
+            ["ce, ci", "« tché, tchi »", "cena, ciao"],
+            ["che, chi", "« ké, ki »", "che, chiamo"],
+            ["ga, go, gu", "« ga, go, gou »", "gatto, gola"],
+            ["ge, gi", "« djé, dji »", "gelato, giorno"],
+            ["ghe, ghi", "« gué, gui »", "spaghetti, ghiaccio"],
+            ["gn", "« gn » comme agneau", "signora, bagno"],
+            ["gli", "« lli » mouillé", "famiglia, figlio"],
+            ["sce, sci", "« ché, chi »", "pesce, sci"],
+            ["u", "« ou »", "una, tu"],
+            ["z", "« dz » ou « ts »", "zero, pizza"]
+          ],
+          "speak": 2
+        },
+        {
+          "type": "attention",
+          "body": "Le **h** ne se prononce jamais : il sert seulement à durcir le c et le g (**chi** = « ki », **ghi** = « gui »). Et le **u** se dit toujours « ou » : *tu* se prononce « tou »."
+        },
+        {
+          "type": "rule",
+          "title": "Les doubles consonnes",
+          "body": "Une consonne double se prononce **plus longue et plus appuyée**. Cela change le sens !\n**nono** (neuvième) ≠ **nonno** (grand-père)\n**caro** (cher) ≠ **carro** (char)"
+        },
+        {
+          "type": "rule",
+          "title": "L'accent tonique",
+          "body": "Le plus souvent, on appuie sur l'**avant-dernière syllabe** : *a-MI-co, ra-GAZ-zo*. Quand l'accent tombe sur la dernière voyelle, on l'écrit : **città, perché, caffè, università**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "ciao", "fr": "« tchao »" },
+            { "it": "chiamo", "fr": "« kiamo »" },
+            { "it": "gelato", "fr": "« djélato »" },
+            { "it": "spaghetti", "fr": "« spaguétti »" },
+            { "it": "famiglia", "fr": "« famillia »" },
+            { "it": "pesce", "fr": "« péché »" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u01-l2-e1",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Comment se prononce « ciao » ?",
+          "audio": "ciao",
+          "choices": ["« kiao »", "« tchao »", "« siao »"],
+          "answer": 1
+        },
+        {
+          "id": "u01-l2-e2",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Quel mot entends-tu ?",
+          "audio": "chiamo",
+          "choices": ["ciamo", "chiamo", "giamo"],
+          "answer": 1
+        },
+        {
+          "id": "u01-l2-e3",
+          "type": "match",
+          "skill": "grammatica",
+          "instruction": "Associe chaque graphie à sa prononciation.",
+          "pairs": [["ci", "« tchi »"], ["chi", "« ki »"], ["gi", "« dji »"], ["ghi", "« gui »"], ["sci", "« chi »"]]
+        },
+        {
+          "id": "u01-l2-e4",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute : est-ce « nono » ou « nonno » ?",
+          "audio": "nonno",
+          "choices": ["nono", "nonno"],
+          "answer": 1,
+          "explanation": "On entend un « n » long et appuyé : c'est une double consonne."
+        },
+        {
+          "id": "u01-l2-e5",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Quel mot se prononce avec le son « gn » de « agneau » ?",
+          "choices": ["signora", "gelato", "gatto", "spaghetti"],
+          "answer": 0
+        },
+        {
+          "id": "u01-l2-e6",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "gelato",
+          "translation": "glace"
+        },
+        {
+          "id": "u01-l2-e7",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "famiglia",
+          "translation": "famille"
+        },
+        {
+          "id": "u01-l2-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "ciao, chiamo, gelato, spaghetti, famiglia, pesce",
+          "translation": "Répète les mots en faisant attention aux sons."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u01-l2-h1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Pour écrire le son « ké » en italien, on écrit :",
+          "choices": ["ce", "che", "que", "ke"],
+          "answer": 1
+        },
+        {
+          "id": "u01-l2-h2",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "pesce",
+          "translation": "poisson"
+        },
+        {
+          "id": "u01-l2-h3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Quel mot a un accent écrit ?",
+          "choices": ["amico", "citta", "città", "ragazzo"],
+          "answer": 2,
+          "explanation": "« città » : l'accent tombe sur la dernière voyelle, donc on l'écrit."
+        },
+        {
+          "id": "u01-l2-h4",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "spaghetti",
+          "translation": "spaghettis"
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l3",
+      "title": "Io sono…",
+      "subtitle": "Le verbe essere et les nationalités",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Le verbe **essere** (être) est le plus important de la langue. Il est **irrégulier** : il faut l'apprendre par cœur."
+        },
+        { "type": "verb", "id": "essere-presente" },
+        {
+          "type": "attention",
+          "body": "En italien, on **omet presque toujours le pronom sujet** : la terminaison du verbe suffit. On dit **Sono francese** (et pas *Io sono francese*), sauf pour insister. Attention : **sono** = je suis **et** ils sont !"
+        },
+        {
+          "type": "rule",
+          "title": "La négation",
+          "body": "On place simplement **non** devant le verbe :\n**Non sono italiano.** = Je ne suis pas italien.\n**Marco non è francese.** = Marco n'est pas français."
+        },
+        {
+          "type": "rule",
+          "title": "Les nationalités",
+          "body": "Les adjectifs en **-o** ont un féminin en **-a** : *italiano → italiana*.\nLes adjectifs en **-e** sont identiques au masculin et au féminin : *francese, inglese*.\nLes nationalités s'écrivent **sans majuscule** : *Sono francese.*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Sono francese. E tu?", "fr": "Je suis français(e). Et toi ?" },
+            { "it": "Giulia è italiana, di Roma.", "fr": "Giulia est italienne, de Rome." },
+            { "it": "Siamo studenti.", "fr": "Nous sommes étudiants." },
+            { "it": "Di dove sei? — Sono di Lione.", "fr": "D'où es-tu ? — Je suis de Lyon." },
+            { "it": "Non sono spagnolo, sono belga.", "fr": "Je ne suis pas espagnol, je suis belge." }
+          ]
+        },
+        { "type": "verb", "id": "chiamarsi-presente" },
+        {
+          "type": "vocab",
+          "title": "Mots de la leçon",
+          "ids": ["italiano", "francese", "spagnolo", "tedesco", "inglese", "belga", "svizzero", "di-dove-sei", "sono-di", "anche", "non", "molto", "amico", "amica", "studente", "studentessa", "insegnante", "si", "no"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u01-l3-e1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "essere",
+          "tense": "presente",
+          "forms": ["sono", "sei", "è", "siamo", "siete", "sono"]
+        },
+        {
+          "id": "u01-l3-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Tu ___ italiano? — No, ___ francese.",
+          "answers": [["sei"], ["sono"]],
+          "translation": "Tu es italien ? — Non, je suis français."
+        },
+        {
+          "id": "u01-l3-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Giulia è…",
+          "choices": ["italiano", "italiana", "italiane"],
+          "answer": 1,
+          "explanation": "Giulia est une fille : italiano → italiana."
+        },
+        {
+          "id": "u01-l3-e4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Je ne suis pas espagnol.",
+          "answers": ["Non sono spagnolo.", "Io non sono spagnolo."],
+          "wordBank": ["Non", "sono", "spagnolo.", "è", "no"]
+        },
+        {
+          "id": "u01-l3-e5",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Noi ___ studenti.",
+          "answers": [["siamo"]],
+          "choices": ["siamo", "siete", "sono", "sei"]
+        },
+        {
+          "id": "u01-l3-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. D'où vient Luca ?",
+          "audio": "Ciao, sono Luca. Sono svizzero, di Lugano.",
+          "choices": ["Il est italien, de Lugano.", "Il est suisse, de Lugano.", "Il est suisse, de Genève."],
+          "answer": 1
+        },
+        {
+          "id": "u01-l3-e7",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Di", "dove", "sei?"],
+          "translation": "D'où es-tu ?"
+        },
+        {
+          "id": "u01-l3-e8",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Anna e Paul sono inglesi.",
+          "answers": ["Anna et Paul sont anglais.", "Anna et Paul sont anglais"]
+        },
+        {
+          "id": "u01-l3-e9",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Ciao! Mi chiamo Julie, sono francese, di Parigi.",
+          "translation": "Salut ! Je m'appelle Julie, je suis française, de Paris."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u01-l3-h1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "chiamarsi",
+          "tense": "presente",
+          "persons": [0, 1, 2],
+          "forms": ["mi chiamo", "ti chiami", "si chiama", "ci chiamiamo", "vi chiamate", "si chiamano"]
+        },
+        {
+          "id": "u01-l3-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Voi ___ di Milano?",
+          "answers": [["siete"]]
+        },
+        {
+          "id": "u01-l3-h3",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Marco est italien.",
+          "answers": ["Marco è italiano."]
+        },
+        {
+          "id": "u01-l3-h4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Claire è…",
+          "choices": ["francesa", "francese", "francesi"],
+          "answer": 1,
+          "explanation": "Les adjectifs en -e ne changent pas au féminin."
+        },
+        {
+          "id": "u01-l3-h5",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Non sono tedesca.",
+          "translation": "Je ne suis pas allemande."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Ciao = salut (tutoiement) ; Buongiorno / Buonasera / Salve = formules polies.",
+    "Tu : Come ti chiami? Come stai? — Vous (Lei) : Come si chiama? Come sta?",
+    "c/g + e, i = « tch / dj » ; ch/gh + e, i = « k / gu » ; gn = « gn » ; gli = « lli » ; sc + e, i = « ch ».",
+    "Doubles consonnes = son plus long ; accent écrit seulement sur la dernière voyelle (città, perché).",
+    "essere : sono, sei, è, siamo, siete, sono — on omet le pronom sujet.",
+    "Négation : non + verbe. Nationalités sans majuscule ; -o/-a ou -e invariable."
+  ],
+  "test": [
+    {
+      "id": "u01-t1",
+      "type": "mcq",
+      "skill": "lessico",
+      "prompt": "Tu quittes tes amis le soir. Tu dis :",
+      "choices": ["Buongiorno!", "Ciao, a presto!", "Piacere!", "Prego!"],
+      "answer": 1
+    },
+    {
+      "id": "u01-t2",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Pour demander son nom à une dame que tu ne connais pas :",
+      "choices": ["Come ti chiami?", "Come si chiama?", "Come stai?"],
+      "answer": 1
+    },
+    {
+      "id": "u01-t3",
+      "type": "conjugate",
+      "skill": "grammatica",
+      "points": 2,
+      "verb": "essere",
+      "tense": "presente",
+      "forms": ["sono", "sei", "è", "siamo", "siete", "sono"]
+    },
+    {
+      "id": "u01-t4",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Lei ___ Giulia? — No, ___ chiamo Sara.",
+      "answers": [["è"], ["mi"]],
+      "translation": "Vous êtes Giulia ? — Non, je m'appelle Sara."
+    },
+    {
+      "id": "u01-t5",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Maria è…",
+      "choices": ["spagnolo", "spagnola", "spagnole"],
+      "answer": 1
+    },
+    {
+      "id": "u01-t6",
+      "type": "match",
+      "skill": "lessico",
+      "pairs": [["grazie", "merci"], ["scusi", "pardon (vous)"], ["anche", "aussi"], ["così così", "comme ci comme ça"], ["buonanotte", "bonne nuit"]]
+    },
+    {
+      "id": "u01-t7",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Quel mot entends-tu ?",
+      "audio": "chiave",
+      "choices": ["ciave", "chiave", "giave"],
+      "answer": 1
+    },
+    {
+      "id": "u01-t8",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Piacere, sono Marco.",
+      "translation": "Enchanté, je suis Marco."
+    },
+    {
+      "id": "u01-t9",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Comment va Paolo ?",
+      "audio": "Ciao Paolo, come stai? — Così così, e tu?",
+      "choices": ["Très bien", "Comme ci comme ça", "Mal"],
+      "answer": 1
+    },
+    {
+      "id": "u01-t10",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Nous sommes français.",
+      "answers": ["Siamo francesi.", "Noi siamo francesi."]
+    },
+    {
+      "id": "u01-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Je ne suis pas italienne, je suis belge.",
+      "answers": ["Non sono italiana, sono belga.", "Io non sono italiana, sono belga."]
+    },
+    {
+      "id": "u01-t12",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["Buongiorno,", "signora!", "Come", "sta?"],
+      "translation": "Bonjour madame ! Comment allez-vous ?"
+    },
+    {
+      "id": "u01-t13",
+      "type": "translate",
+      "skill": "lessico",
+      "direction": "it-fr",
+      "source": "Di dove sei?",
+      "answers": ["D'où es-tu ?", "Tu es d'où ?", "D'où viens-tu ?"]
+    },
+    {
+      "id": "u01-t14",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Quel mot est mal écrit ?",
+      "choices": ["perché", "città", "caffe", "università"],
+      "answer": 2,
+      "explanation": "On écrit « caffè » : l'accent tombe sur la dernière voyelle."
+    }
+  ]
+}

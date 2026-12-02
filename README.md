@@ -1,56 +1,56 @@
-# Welcome to your Expo app 👋
+# Classe d'italiano 🇮🇹
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Application mobile (iOS / Android / web) pour apprendre l'italien **comme à l'école**, pensée pour les francophones débutants (niveau A1).
 
-## Get started
+- **Leçons** en pages de cahier : règles au tableau noir, pièges pour les francophones, dialogues et exemples à écouter
+- **8 types d'exercices** : QCM (avec audio), texte à trous, traduction (saisie ou banque de mots), appariement, remise en ordre, conjugaison, dictée, oral (s'enregistrer et se réécouter)
+- **Devoirs** après chaque leçon, **interrogazione** notée sur 20 en fin d'unité, **examens** de fin de trimestre
+- **Pagella** (bulletin) : moyennes par unité, par compétence et générale
+- **Révisions** quotidiennes par répétition espacée (vocabulaire et conjugaisons)
+- Correction tolérante : un accent oublié = demi-point avec remarque
+- Tout reste sur le téléphone, fonctionne hors ligne
 
-1. Install dependencies
+## Lancer l'app sur ton téléphone
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+1. Installe **Expo Go** (App Store / Play Store).
+2. Sur ton ordinateur (Node.js 20+) :
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+```bash
+npx expo start
+```
 
-### Other setup steps
+3. Scanne le QR code avec l'appareil photo (iPhone) ou avec Expo Go (Android).
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Version web : `npm run web`.
 
-## Learn more
+## Développement
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npm test          # moteur de correction, notes, révisions + validation du contenu
+npm run typecheck
+npm run lint
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Organisation
 
-## Join the community
+```
+src/app/                 écrans (Expo Router)
+  (tabs)/                Cartable, Programme, Révisions, Cahier, Bulletin
+  lezione/ esercizi/ verifica/ fiche/ unita/ impostazioni
+src/content/             programme pédagogique
+  a1/unit-XX.json        une unité = vocabulaire, verbes, leçons, devoirs, contrôle
+  a1/exams.json          examens de fin de trimestre
+  schema.ts              schéma (zod) du contenu
+src/engine/              correction, notes /20, répétition espacée, progression
+src/store/progress.ts    progression stockée localement
+src/components/          exercices, leçons, composants d'interface
+tests/                   tests Jest
+```
 
-Join our community of developers creating universal apps.
+### Ajouter du contenu
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Crée `src/content/a1/unit-XX.json` sur le modèle de `unit-01.json`, ajoute-le à la liste `UNITS` dans `src/content/index.ts`, puis lance `npm test` : le test de contenu vérifie le schéma, les références et la cohérence de chaque exercice.

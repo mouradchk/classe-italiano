@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { MAX_WIDTH, Space, useColors } from '@/theme';
+import { bottomSpace, MAX_WIDTH, Space, useColors } from '@/theme';
 
 /** Écran défilant sur fond « papier », contenu centré et limité en largeur. */
 export function Screen({ children, footer }: { children: ReactNode; footer?: ReactNode }) {
@@ -12,14 +12,14 @@ export function Screen({ children, footer }: { children: ReactNode; footer?: Rea
     <View style={[styles.root, { backgroundColor: c.paper }]}>
       <ScrollView
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={[styles.content, { paddingBottom: footer ? Space.lg : Space.xl + insets.bottom }]}>
+        contentContainerStyle={[styles.content, { paddingBottom: footer ? Space.lg : bottomSpace(Space.xl, insets.bottom) }]}>
         <View style={styles.inner}>{children}</View>
       </ScrollView>
       {footer ? (
         <View
           style={[
             styles.footer,
-            { backgroundColor: c.paper, borderTopColor: c.border, paddingBottom: Space.md + insets.bottom },
+            { backgroundColor: c.paper, borderTopColor: c.border, paddingBottom: bottomSpace(Space.md, insets.bottom) },
           ]}>
           <View style={styles.inner}>{footer}</View>
         </View>

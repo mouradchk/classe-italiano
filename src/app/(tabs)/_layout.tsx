@@ -1,8 +1,8 @@
 import { Link } from 'expo-router';
 import { Tabs } from 'expo-router/js-tabs';
-import { Pressable, Text } from 'react-native';
+import { Platform, Pressable, Text } from 'react-native';
 
-import { Font, useColors } from '@/theme';
+import { bottomSpace, Font, useColors } from '@/theme';
 
 const icon = (emoji: string) =>
   function TabIcon({ focused }: { focused: boolean }) {
@@ -18,7 +18,12 @@ export default function TabsLayout() {
         headerTintColor: c.ink,
         headerTitleStyle: { fontFamily: Font.hand, fontSize: 26 },
         headerShadowVisible: false,
-        tabBarStyle: { backgroundColor: c.card, borderTopColor: c.border },
+        tabBarStyle: {
+          backgroundColor: c.card,
+          borderTopColor: c.border,
+          // Sur le web, réserve la place de la barre d'accueil de l'iPhone.
+          ...(Platform.OS === 'web' && { height: bottomSpace(58, 0), paddingTop: 4, paddingBottom: bottomSpace(4, 0) }),
+        },
         tabBarActiveTintColor: c.green,
         tabBarInactiveTintColor: c.inkSoft,
         tabBarLabelStyle: { fontFamily: Font.bodyBold, fontSize: 11 },

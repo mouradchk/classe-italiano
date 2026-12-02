@@ -1,5 +1,5 @@
 /** Thème « cahier d'écolier italien » : papier crème, encre bleue, stylo rouge. */
-import { useColorScheme } from 'react-native';
+import { Platform, useColorScheme } from 'react-native';
 
 const light = {
   paper: '#FBF7EE',
@@ -61,3 +61,15 @@ export const Font = {
 export const Space = { xs: 4, sm: 8, md: 16, lg: 24, xl: 32 };
 export const Radius = { sm: 8, md: 14, lg: 20 };
 export const MAX_WIDTH = 720;
+
+/**
+ * Espace sous un élément collé en bas de l'écran (barre d'accueil de l'iPhone).
+ * Sur le web (app ajoutée à l'écran d'accueil), on lit directement la marge
+ * de sécurité du navigateur : la mesure de la bibliothèque y renvoie 0.
+ */
+export function bottomSpace(base: number, nativeInset: number): number {
+  if (Platform.OS === 'web') {
+    return `calc(${base}px + env(safe-area-inset-bottom, 0px))` as unknown as number;
+  }
+  return base + nativeInset;
+}

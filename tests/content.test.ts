@@ -5,7 +5,7 @@
 import { EXAMS, UNITS } from '@/content';
 import { ExamSchema, UnitSchema } from '@/content/schema';
 import type { Exercise } from '@/content/types';
-import { normalize } from '@/engine/grading';
+import { grade, normalize, type Answer } from '@/engine/grading';
 
 function checkExercise(ex: Exercise, where: string): string[] {
   const errors: string[] = [];
@@ -113,6 +113,35 @@ describe('contenu A1', () => {
     }
     for (const x of EXAMS) x.exercises.forEach((e) => errors.push(...checkExercise(e, x.id)));
     expect(errors).toEqual([]);
+  });
+
+  it('accepte la réponse attendue de chaque exercice', () => {
+    const perfect = (ex: Exercise): Answer => {
+      switch (ex.type) {
+        case 'mcq':
+          return { type: 'choice', index: ex.answer };
+        case 'fill':
+          return { type: 'texts', values: ex.answers.map((a) => a[0]) };
+        case 'translate':
+          return { type: 'text', value: ex.answers[0] };
+        case 'order':
+          return { type: 'text', value: ex.words.join(' ') };
+        case 'conjugate':
+          return { type: 'texts', values: (ex.persons ?? [0, 1, 2, 3, 4, 5]).map((p) => ex.forms[p]) };
+        case 'dictation':
+          return { type: 'text', value: ex.text };
+        case 'match':
+          return { type: 'pairs', matches: ex.pairs.map((_, i) => i) };
+        case 'speak':
+          return { type: 'self', ok: true };
+      }
+    };
+    const all = [
+      ...UNITS.flatMap((u) => [...u.lessons.flatMap((l) => [...l.exercises, ...l.homework]), ...u.test]),
+      ...EXAMS.flatMap((e) => e.exercises),
+    ];
+    const failing = all.filter((ex) => grade(ex, perfect(ex)).verdict !== 'correct').map((ex) => ex.id);
+    expect(failing).toEqual([]);
   });
 
   it('valide les examens', () => {

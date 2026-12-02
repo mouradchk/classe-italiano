@@ -12,7 +12,10 @@ if (!files.length) {
   console.error('Usage : node scripts/review-page.mjs <unit.json>...');
   process.exit(1);
 }
-const units = files.map((f) => JSON.parse(readFileSync(f, 'utf8')));
+const parsed = files.map((f) => JSON.parse(readFileSync(f, 'utf8')));
+// Un fichier contenant un tableau = les examens (exams.json).
+const units = parsed.filter((x) => !Array.isArray(x));
+const exams = parsed.filter(Array.isArray).flat();
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const rich = (s) =>
@@ -148,7 +151,14 @@ ${u.verbs.map(verbTable).join('')}</article>
 </section>`;
 }
 
-const title = units.length === 1 ? `Unità ${units[0].number} · ${units[0].title}` : `Unità ${units[0].number} à ${units.at(-1).number}`;
+function examHtml(e) {
+  return `<section class="unit" id="${e.id}">
+<header class="unit-head"><p class="eyebrow">Examen · ${e.term}° trimestre</p><h2 class="hand">${esc(e.title)}</h2>
+<p class="sub">Unités ${e.fromUnit} à ${e.afterUnit} · ${e.exercises.length} questions · noté sur 20</p></header>
+${exList(e.exercises)}</section>`;
+}
+
+const title = !units.length ? 'Esami' : units.length === 1 ? `Unità ${units[0].number} · ${units[0].title}` : `Unità ${units[0].number} à ${units.at(-1).number}`;
 
 process.stdout.write(`<title>${esc(title)}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -180,6 +190,7 @@ h1.hand{font-size:2.6rem;line-height:1.1}
 .intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
 .intro ul{margin:.4rem 0 0;padding-left:1.2rem}
 .intro p{margin:.3rem 0}
+.intro a{color:var(--blue)}
 .unit{display:flex;flex-direction:column;gap:24px}
 .unit-head h2{font-size:3rem;line-height:1}
 .eyebrow{margin:0;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:#C62828}
@@ -200,6 +211,7 @@ h1.hand{font-size:2.6rem;line-height:1.1}
 .fr{color:var(--soft);font-size:.92rem}
 em{color:var(--blue);font-style:italic}
 .board{background:var(--board);color:var(--chalk);border:6px solid var(--frame);border-radius:12px;padding:12px 16px}
+.board em{color:#FFE08A}
 .board h4{font-size:1.5rem;color:var(--chalk)}
 .board p,.board ul{margin:.2rem 0 0}
 .board ul{padding-left:1.1rem}
@@ -258,6 +270,8 @@ mark{background:var(--green-bg);color:var(--green);font-weight:800;padding:0 4px
 </ul>
 <p>Chaque exercice porte un code (ex. <code style="margin:0">u01-l1-e3</code>) : cite-le dans ton message pour une correction précise.</p>
 </div>
+${units.length > 1 ? `<nav class="intro"><b>Sommaire</b><ul>${units.map((u) => `<li><a href="#${u.id}">Unità ${u.number} · ${esc(u.title)}</a></li>`).join('')}${exams.map((e) => `<li><a href="#${e.id}">${esc(e.title)}</a></li>`).join('')}</ul></nav>` : ''}
 ${units.map(unitHtml).join('\n')}
+${exams.map(examHtml).join('\n')}
 </main>
 `);

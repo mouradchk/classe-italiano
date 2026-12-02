@@ -11,7 +11,12 @@
         "type": "mcq",
         "skill": "lessico",
         "prompt": "Tu entres dans une boutique à 10 h. Tu dis :",
-        "choices": ["Buonasera!", "Buongiorno!", "Buonanotte!", "Ciao, a presto!"],
+        "choices": [
+          "Buonasera!",
+          "Buongiorno!",
+          "Buonanotte!",
+          "Ciao, a presto!"
+        ],
         "answer": 1
       },
       {
@@ -19,7 +24,14 @@
         "type": "fill",
         "skill": "grammatica",
         "sentence": "Noi ___ francesi e ___ due figli.",
-        "answers": [["siamo"], ["abbiamo"]],
+        "answers": [
+          [
+            "siamo"
+          ],
+          [
+            "abbiamo"
+          ]
+        ],
         "translation": "Nous sommes français et nous avons deux enfants."
       },
       {
@@ -27,7 +39,12 @@
         "type": "mcq",
         "skill": "grammatica",
         "prompt": "___ studenti di Laura sono simpatici.",
-        "choices": ["I", "Gli", "Le", "Lo"],
+        "choices": [
+          "I",
+          "Gli",
+          "Le",
+          "Lo"
+        ],
         "answer": 1
       },
       {
@@ -35,7 +52,11 @@
         "type": "mcq",
         "skill": "grammatica",
         "prompt": "« Mon père et mes frères » se dit…",
-        "choices": ["il mio padre e i miei fratelli", "mio padre e i miei fratelli", "mio padre e miei fratelli"],
+        "choices": [
+          "il mio padre e i miei fratelli",
+          "mio padre e i miei fratelli",
+          "mio padre e miei fratelli"
+        ],
         "answer": 1
       },
       {
@@ -43,8 +64,20 @@
         "type": "fill",
         "skill": "grammatica",
         "sentence": "Vorrei ___ spremuta e ___ cornetto.",
-        "answers": [["una"], ["un"]],
-        "choices": ["un", "uno", "una", "un'"]
+        "answers": [
+          [
+            "una"
+          ],
+          [
+            "un"
+          ]
+        ],
+        "choices": [
+          "un",
+          "uno",
+          "una",
+          "un'"
+        ]
       },
       {
         "id": "e1-x6",
@@ -53,22 +86,46 @@
         "points": 2,
         "verb": "prendere",
         "tense": "presente",
-        "persons": [0, 2, 4, 5],
-        "forms": ["prendo", "prendi", "prende", "prendiamo", "prendete", "prendono"]
+        "persons": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "forms": [
+          "prendo",
+          "prendi",
+          "prende",
+          "prendiamo",
+          "prendete",
+          "prendono"
+        ]
       },
       {
         "id": "e1-x7",
         "type": "fill",
         "skill": "grammatica",
         "sentence": "Tu ___ (capire) l'italiano? — Sì, ma ___ (preferire) il francese.",
-        "answers": [["capisci"], ["preferisco"]]
+        "answers": [
+          [
+            "capisci"
+          ],
+          [
+            "preferisco"
+          ]
+        ]
       },
       {
         "id": "e1-x8",
         "type": "mcq",
         "skill": "grammatica",
         "prompt": "Mia sorella ___ alle sette.",
-        "choices": ["si alza", "mi alza", "si alzano", "ti alzi"],
+        "choices": [
+          "si alza",
+          "mi alza",
+          "si alzano",
+          "ti alzi"
+        ],
         "answer": 0
       },
       {
@@ -76,21 +133,63 @@
         "type": "fill",
         "skill": "grammatica",
         "sentence": "In città ___ molti bar e ___ un museo.",
-        "answers": [["ci sono"], ["c'è"]],
-        "choices": ["c'è", "ci sono", "è", "sono"]
+        "answers": [
+          [
+            "ci sono"
+          ],
+          [
+            "c'è"
+          ]
+        ],
+        "choices": [
+          "c'è",
+          "ci sono",
+          "è",
+          "sono"
+        ]
       },
       {
         "id": "e1-x10",
         "type": "match",
         "skill": "lessico",
-        "pairs": [["la zia", "la tante"], ["il conto", "l'addition"], ["giovedì", "jeudi"], ["piove", "il pleut"], ["la cena", "le dîner"], ["presto", "tôt"]]
+        "pairs": [
+          [
+            "la zia",
+            "la tante"
+          ],
+          [
+            "il conto",
+            "l'addition"
+          ],
+          [
+            "giovedì",
+            "jeudi"
+          ],
+          [
+            "piove",
+            "il pleut"
+          ],
+          [
+            "la cena",
+            "le dîner"
+          ],
+          [
+            "presto",
+            "tôt"
+          ]
+        ]
       },
       {
         "id": "e1-x11",
         "type": "mcq",
         "skill": "lessico",
         "prompt": "67 se dit…",
-        "choices": ["sessantasette", "settantasette", "sessantasei", "settantasei"],
+        "choices": [
+          "sessantasette",
+          "settantasette",
+          "sessantasei",
+          "settantasei"
+        ],
         "answer": 0
       },
       {
@@ -99,7 +198,11 @@
         "skill": "ascolto",
         "prompt": "Écoute. Qui est Claudia ?",
         "audio": "Ciao, mi chiamo Claudia, sono italiana, di Bologna, e ho ventitré anni.",
-        "choices": ["Une Italienne de Bologne de 23 ans", "Une Italienne de Bologne de 33 ans", "Une Espagnole de 23 ans"],
+        "choices": [
+          "Une Italienne de Bologne de 23 ans",
+          "Une Italienne de Bologne de 33 ans",
+          "Une Espagnole de 23 ans"
+        ],
         "answer": 0
       },
       {
@@ -108,7 +211,11 @@
         "skill": "ascolto",
         "prompt": "Écoute. Que commande Paolo et combien paie-t-il ?",
         "audio": "Un cappuccino e un cornetto, per favore. — Sono due euro e ottanta.",
-        "choices": ["Un café et un croissant, 2,80 €", "Un cappuccino et un croissant, 2,80 €", "Un cappuccino et un croissant, 2,18 €"],
+        "choices": [
+          "Un café et un croissant, 2,80 €",
+          "Un cappuccino et un croissant, 2,80 €",
+          "Un cappuccino et un croissant, 2,18 €"
+        ],
         "answer": 1
       },
       {
@@ -117,7 +224,11 @@
         "skill": "ascolto",
         "prompt": "Écoute. Quand est le rendez-vous ?",
         "audio": "Ci vediamo sabato alle quattro e mezza.",
-        "choices": ["samedi à 4 h 15", "samedi à 4 h 30", "dimanche à 4 h 30"],
+        "choices": [
+          "samedi à 4 h 15",
+          "samedi à 4 h 30",
+          "dimanche à 4 h 30"
+        ],
         "answer": 1
       },
       {
@@ -140,7 +251,11 @@
         "skill": "scrittura",
         "direction": "fr-it",
         "source": "Je m'appelle Paul, je suis belge et j'ai vingt ans.",
-        "answers": ["Mi chiamo Paul, sono belga e ho vent'anni.", "Mi chiamo Paul, sono belga e ho venti anni.", "Mi chiamo Paul, sono belga e ho 20 anni."]
+        "answers": [
+          "Mi chiamo Paul, sono belga e ho vent'anni.",
+          "Mi chiamo Paul, sono belga e ho venti anni.",
+          "Mi chiamo Paul, sono belga e ho 20 anni."
+        ]
       },
       {
         "id": "e1-x18",
@@ -148,7 +263,10 @@
         "skill": "scrittura",
         "direction": "fr-it",
         "source": "Quelle heure est-il ? Il est une heure.",
-        "answers": ["Che ore sono? È l'una.", "Che ora è? È l'una."]
+        "answers": [
+          "Che ore sono? È l'una.",
+          "Che ora è? È l'una."
+        ]
       },
       {
         "id": "e1-x19",
@@ -156,15 +274,309 @@
         "skill": "scrittura",
         "direction": "fr-it",
         "source": "D'habitude, nous dînons à huit heures.",
-        "answers": ["Di solito ceniamo alle otto.", "Di solito, ceniamo alle otto.", "Di solito noi ceniamo alle otto."]
+        "answers": [
+          "Di solito ceniamo alle otto.",
+          "Di solito, ceniamo alle otto.",
+          "Di solito noi ceniamo alle otto."
+        ]
       },
       {
         "id": "e1-x20",
         "type": "order",
         "skill": "scrittura",
-        "words": ["Il", "mio", "compleanno", "è", "il", "primo", "maggio"],
-        "alternatives": ["Il mio compleanno è il primo maggio"],
+        "words": [
+          "Il",
+          "mio",
+          "compleanno",
+          "è",
+          "il",
+          "primo",
+          "maggio"
+        ],
+        "alternatives": [
+          "Il mio compleanno è il primo maggio"
+        ],
         "translation": "Mon anniversaire est le 1er mai."
+      }
+    ]
+  },
+  {
+    "id": "a1-esame-2",
+    "title": "Esame del secondo trimestre",
+    "term": 2,
+    "fromUnit": 6,
+    "afterUnit": 10,
+    "exercises": [
+      {
+        "id": "e2-x1",
+        "type": "mcq",
+        "skill": "grammatica",
+        "prompt": "Le camere sono…",
+        "choices": [
+          "luminoso",
+          "luminose",
+          "luminosi",
+          "luminosa"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "e2-x2",
+        "type": "fill",
+        "skill": "grammatica",
+        "sentence": "Abito ___ Germania, ___ Berlino.",
+        "answers": [
+          [
+            "in"
+          ],
+          [
+            "a"
+          ]
+        ]
+      },
+      {
+        "id": "e2-x3",
+        "type": "fill",
+        "skill": "grammatica",
+        "sentence": "Il telefono è ___ (su + il) tavolo e le chiavi sono ___ (in + la) borsa.",
+        "answers": [
+          [
+            "sul"
+          ],
+          [
+            "nella"
+          ]
+        ]
+      },
+      {
+        "id": "e2-x4",
+        "type": "mcq",
+        "skill": "grammatica",
+        "prompt": "Stasera vado ___ Giulia.",
+        "choices": [
+          "a",
+          "da",
+          "in",
+          "di"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "e2-x5",
+        "type": "conjugate",
+        "skill": "grammatica",
+        "points": 2,
+        "verb": "andare",
+        "tense": "presente",
+        "forms": [
+          "vado",
+          "vai",
+          "va",
+          "andiamo",
+          "andate",
+          "vanno"
+        ]
+      },
+      {
+        "id": "e2-x6",
+        "type": "mcq",
+        "skill": "grammatica",
+        "prompt": "A mio fratello ___ i videogiochi.",
+        "choices": [
+          "piace",
+          "piacciono",
+          "piacono"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "e2-x7",
+        "type": "fill",
+        "skill": "grammatica",
+        "sentence": "Non ___ (potere) uscire perché ___ (dovere) studiare.",
+        "answers": [
+          [
+            "posso"
+          ],
+          [
+            "devo"
+          ]
+        ]
+      },
+      {
+        "id": "e2-x8",
+        "type": "mcq",
+        "skill": "grammatica",
+        "prompt": "___ scarpe sono troppo care. (là-bas)",
+        "choices": [
+          "Quei",
+          "Quelle",
+          "Quegli",
+          "Quella"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "e2-x9",
+        "type": "mcq",
+        "skill": "grammatica",
+        "prompt": "La giacca? ___ prendo.",
+        "choices": [
+          "Lo",
+          "La",
+          "Li",
+          "Le"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "e2-x10",
+        "type": "fill",
+        "skill": "grammatica",
+        "sentence": "Ieri Marta ___ ___ (andare) al cinema e ha ___ (vedere) un film.",
+        "answers": [
+          [
+            "è"
+          ],
+          [
+            "andata"
+          ],
+          [
+            "visto"
+          ]
+        ]
+      },
+      {
+        "id": "e2-x11",
+        "type": "match",
+        "skill": "lessico",
+        "pairs": [
+          [
+            "la stazione",
+            "la gare"
+          ],
+          [
+            "il divano",
+            "le canapé"
+          ],
+          [
+            "la gonna",
+            "la jupe"
+          ],
+          [
+            "volentieri",
+            "avec plaisir"
+          ],
+          [
+            "a sinistra",
+            "à gauche"
+          ],
+          [
+            "ieri sera",
+            "hier soir"
+          ]
+        ]
+      },
+      {
+        "id": "e2-x12",
+        "type": "mcq",
+        "skill": "ascolto",
+        "prompt": "Écoute. Comment aller à la poste ?",
+        "audio": "Per l'ufficio postale vada sempre dritto e prenda la seconda strada a destra.",
+        "choices": [
+          "Tout droit, puis la 2e rue à droite",
+          "Tout droit, puis la 1re rue à droite",
+          "À gauche, puis tout droit"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "e2-x13",
+        "type": "mcq",
+        "skill": "ascolto",
+        "prompt": "Écoute. Pourquoi Luca refuse-t-il ?",
+        "audio": "Grazie, ma stasera non posso venire: devo lavorare fino a tardi.",
+        "choices": [
+          "Il est malade.",
+          "Il doit travailler tard.",
+          "Il n'aime pas le cinéma."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "e2-x14",
+        "type": "mcq",
+        "skill": "ascolto",
+        "prompt": "Écoute. Qu'achète la cliente ?",
+        "audio": "Prendo questi pantaloni neri e quella camicia bianca. Pago con la carta.",
+        "choices": [
+          "Un pantalon noir et une chemise blanche, par carte",
+          "Un pantalon blanc et une chemise noire, en espèces",
+          "Une jupe noire, par carte"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "e2-x15",
+        "type": "dictation",
+        "skill": "ascolto",
+        "text": "Il mio appartamento è vicino alla stazione.",
+        "translation": "Mon appartement est près de la gare."
+      },
+      {
+        "id": "e2-x16",
+        "type": "dictation",
+        "skill": "ascolto",
+        "text": "Sabato siamo andati al mare.",
+        "translation": "Samedi, nous sommes allés à la mer."
+      },
+      {
+        "id": "e2-x17",
+        "type": "translate",
+        "skill": "scrittura",
+        "direction": "fr-it",
+        "source": "Excusez-moi, où est le musée ?",
+        "answers": [
+          "Scusi, dov'è il museo?",
+          "Scusi, dove è il museo?"
+        ]
+      },
+      {
+        "id": "e2-x18",
+        "type": "translate",
+        "skill": "scrittura",
+        "direction": "fr-it",
+        "source": "Tu veux venir à la plage avec nous ?",
+        "answers": [
+          "Vuoi venire in spiaggia con noi?",
+          "Vuoi venire al mare con noi?",
+          "Vuoi venire alla spiaggia con noi?"
+        ]
+      },
+      {
+        "id": "e2-x19",
+        "type": "translate",
+        "skill": "scrittura",
+        "direction": "fr-it",
+        "source": "Hier, j'ai fait les courses et j'ai cuisiné.",
+        "answers": [
+          "Ieri ho fatto la spesa e ho cucinato.",
+          "Ieri, ho fatto la spesa e ho cucinato."
+        ]
+      },
+      {
+        "id": "e2-x20",
+        "type": "order",
+        "skill": "scrittura",
+        "words": [
+          "Mi",
+          "piacciono",
+          "molto",
+          "le",
+          "scarpe",
+          "rosse"
+        ],
+        "translation": "J'aime beaucoup les chaussures rouges."
       }
     ]
   }

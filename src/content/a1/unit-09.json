@@ -1,0 +1,604 @@
+{
+  "id": "a1-u09",
+  "number": 9,
+  "title": "Fare spese",
+  "subtitle": "Vêtements, couleurs, questo / quello, pronoms lo / la",
+  "emoji": "🛍️",
+  "objectives": [
+    "Nommer les vêtements et les couleurs",
+    "Montrer avec questo et quello",
+    "Demander le prix et la taille dans un magasin",
+    "Remplacer un nom par lo, la, li, le"
+  ],
+  "vocab": [
+    { "id": "negozio", "it": "il negozio", "fr": "le magasin", "g": "m" },
+    { "id": "commesso", "it": "il commesso / la commessa", "fr": "le vendeur / la vendeuse", "g": "m" },
+    { "id": "maglietta", "it": "la maglietta", "fr": "le tee-shirt", "g": "f" },
+    { "id": "camicia", "it": "la camicia", "fr": "la chemise", "g": "f" },
+    { "id": "maglione", "it": "il maglione", "fr": "le pull", "g": "m" },
+    { "id": "pantaloni", "it": "i pantaloni", "fr": "le pantalon", "g": "m" },
+    { "id": "jeans", "it": "i jeans", "fr": "le jean", "g": "m" },
+    { "id": "gonna", "it": "la gonna", "fr": "la jupe", "g": "f" },
+    { "id": "vestito", "it": "il vestito", "fr": "la robe / le costume", "g": "m" },
+    { "id": "giacca", "it": "la giacca", "fr": "la veste", "g": "f" },
+    { "id": "cappotto", "it": "il cappotto", "fr": "le manteau", "g": "m" },
+    { "id": "scarpe", "it": "le scarpe", "fr": "les chaussures", "g": "f" },
+    { "id": "borsa", "it": "la borsa", "fr": "le sac", "g": "f" },
+    { "id": "cappello", "it": "il cappello", "fr": "le chapeau", "g": "m" },
+    { "id": "taglia", "it": "la taglia", "fr": "la taille (vêtement)", "g": "f" },
+    { "id": "numero-scarpe", "it": "il numero", "fr": "la pointure", "g": "m" },
+    { "id": "camerino", "it": "il camerino", "fr": "la cabine d'essayage", "g": "m" },
+    { "id": "saldi", "it": "i saldi", "fr": "les soldes", "g": "m" },
+    { "id": "rosso", "it": "rosso", "fr": "rouge" },
+    { "id": "verde", "it": "verde", "fr": "vert" },
+    { "id": "giallo", "it": "giallo", "fr": "jaune" },
+    { "id": "nero", "it": "nero", "fr": "noir" },
+    { "id": "bianco", "it": "bianco", "fr": "blanc" },
+    { "id": "grigio", "it": "grigio", "fr": "gris" },
+    { "id": "azzurro", "it": "azzurro", "fr": "bleu clair" },
+    { "id": "marrone", "it": "marrone", "fr": "marron" },
+    { "id": "blu", "it": "blu", "fr": "bleu (foncé)" },
+    { "id": "rosa", "it": "rosa", "fr": "rose" },
+    { "id": "viola", "it": "viola", "fr": "violet" },
+    { "id": "provare", "it": "provare", "fr": "essayer" },
+    { "id": "costare", "it": "costare", "fr": "coûter" },
+    { "id": "posso-aiutarla", "it": "posso aiutarLa?", "fr": "je peux vous aider ?" },
+    { "id": "sto-guardando", "it": "sto solo guardando", "fr": "je regarde seulement" },
+    { "id": "lo-prendo", "it": "lo prendo", "fr": "je le prends" },
+    { "id": "troppo", "it": "troppo", "fr": "trop" },
+    { "id": "sconto", "it": "lo sconto", "fr": "la réduction", "g": "m" },
+    { "id": "contanti", "it": "in contanti", "fr": "en espèces" },
+    { "id": "carta", "it": "con la carta", "fr": "par carte" }
+  ],
+  "verbs": [
+    {
+      "id": "provare-presente",
+      "inf": "provare",
+      "fr": "essayer",
+      "tense": "presente",
+      "forms": ["provo", "provi", "prova", "proviamo", "provate", "provano"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u09-l1",
+      "title": "Una maglietta rossa",
+      "subtitle": "Les vêtements et les couleurs",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Les couleurs sont des **adjectifs** : elles se placent **après** le nom et s'accordent comme les autres adjectifs (unité 6)."
+        },
+        {
+          "type": "table",
+          "title": "Trois groupes de couleurs",
+          "headers": ["Type", "Exemples", "Accord"],
+          "rows": [
+            ["en -o", "rosso, nero, bianco, giallo", "rosso, rossa, rossi, rosse"],
+            ["en -e", "verde, marrone", "verde, verdi"],
+            ["invariables", "blu, rosa, viola, beige", "toujours pareil"]
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "**blu, rosa, viola** ne changent **jamais** : *una gonna rosa, due gonne rosa ; i pantaloni blu*. Et **bianco, grigio** prennent un *h* ou perdent un *i* au pluriel : *bianchi, bianche ; grigi, grigie*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "una camicia bianca", "fr": "une chemise blanche" },
+            { "it": "le scarpe nere", "fr": "les chaussures noires" },
+            { "it": "un maglione verde", "fr": "un pull vert" },
+            { "it": "due magliette rosa", "fr": "deux tee-shirts roses" },
+            { "it": "I pantaloni sono grigi.", "fr": "Le pantalon est gris." }
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "**i pantaloni, i jeans** sont **pluriels** en italien (comme « les lunettes ») : *I miei pantaloni sono nuovi* = Mon pantalon est neuf."
+        },
+        {
+          "type": "vocab",
+          "title": "Les vêtements et les couleurs",
+          "ids": ["maglietta", "camicia", "maglione", "pantaloni", "jeans", "gonna", "vestito", "giacca", "cappotto", "scarpe", "borsa", "cappello", "rosso", "verde", "giallo", "nero", "bianco", "grigio", "azzurro", "marrone", "blu", "rosa", "viola"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u09-l1-e1",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["la gonna", "la jupe"], ["il maglione", "le pull"], ["la giacca", "la veste"], ["le scarpe", "les chaussures"], ["il cappotto", "le manteau"]]
+        },
+        {
+          "id": "u09-l1-e2",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "una camicia…",
+          "choices": ["bianco", "bianca", "bianche", "bianchi"],
+          "answer": 1
+        },
+        {
+          "id": "u09-l1-e3",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "due borse ___ (rosa) e tre cappelli ___ (nero)",
+          "answers": [["rosa"], ["neri"]]
+        },
+        {
+          "id": "u09-l1-e4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Le scarpe sono…",
+          "choices": ["bianci", "bianche", "biance", "bianchi"],
+          "answer": 1
+        },
+        {
+          "id": "u09-l1-e5",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["giallo", "jaune"], ["azzurro", "bleu clair"], ["grigio", "gris"], ["marrone", "marron"], ["viola", "violet"]]
+        },
+        {
+          "id": "u09-l1-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Que porte Giulia ?",
+          "audio": "Oggi Giulia porta una gonna blu e una maglietta bianca.",
+          "choices": ["Une jupe bleue et un tee-shirt blanc", "Une robe bleue et une chemise blanche", "Un jean bleu et un tee-shirt blanc"],
+          "answer": 0
+        },
+        {
+          "id": "u09-l1-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "un pantalon noir",
+          "answers": ["dei pantaloni neri", "i pantaloni neri", "pantaloni neri"],
+          "wordBank": ["dei", "pantaloni", "neri", "nero", "un"]
+        },
+        {
+          "id": "u09-l1-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Porto una giacca grigia, una camicia azzurra e le scarpe marroni.",
+          "translation": "Je porte une veste grise, une chemise bleu clair et des chaussures marron."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u09-l1-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I miei jeans sono ___ (blu).",
+          "answers": [["blu"]]
+        },
+        {
+          "id": "u09-l1-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "una borsa ___ (giallo)",
+          "answers": [["gialla"]]
+        },
+        {
+          "id": "u09-l1-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Un maglione verde.",
+          "translation": "Un pull vert."
+        },
+        {
+          "id": "u09-l1-h4",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "« la camicia » est…",
+          "choices": ["la chemise", "le tee-shirt", "la veste"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "a1-u09-l2",
+      "title": "Questa o quella?",
+      "subtitle": "Démonstratifs et achats",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Questo : ce… -ci",
+          "body": "Pour ce qui est **proche** de celui qui parle. Il s'accorde comme un adjectif en -o :\n**questo** maglione, **questa** gonna, **questi** pantaloni, **queste** scarpe.\nDevant une voyelle au singulier : **quest'**anno, **quest'**amica."
+        },
+        {
+          "type": "table",
+          "title": "Quello : ce… -là",
+          "headers": ["Article", "quello", "Exemple"],
+          "rows": [
+            ["il", "quel", "quel cappello"],
+            ["lo", "quello", "quello zaino"],
+            ["l'", "quell'", "quell'armadio"],
+            ["la", "quella", "quella borsa"],
+            ["i", "quei", "quei pantaloni"],
+            ["gli", "quegli", "quegli zaini"],
+            ["le", "quelle", "quelle scarpe"]
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "**quello** devant un nom change comme l'article défini : *il → quel, i → quei, gli → quegli*. Seul (sans nom), il reste **quello, quella, quelli, quelle** : *Preferisco quello* = Je préfère celui-là."
+        },
+        {
+          "type": "dialogue",
+          "title": "In un negozio",
+          "lines": [
+            { "who": "Commessa", "it": "Buongiorno, posso aiutarLa?", "fr": "Bonjour, je peux vous aider ?" },
+            { "who": "Cliente", "it": "Sì, vorrei provare quella giacca blu.", "fr": "Oui, je voudrais essayer cette veste bleue-là." },
+            { "who": "Commessa", "it": "Certo. Che taglia porta?", "fr": "Bien sûr. Quelle taille faites-vous ?" },
+            { "who": "Cliente", "it": "La 44. Quanto costa?", "fr": "Du 44. Combien coûte-t-elle ?" },
+            { "who": "Commessa", "it": "Costa novanta euro, ma c'è uno sconto del 20 per cento.", "fr": "Elle coûte 90 euros, mais il y a une réduction de 20 %." },
+            { "who": "Cliente", "it": "Perfetto! Dov'è il camerino?", "fr": "Parfait ! Où est la cabine d'essayage ?" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Au magasin",
+          "ids": ["negozio", "commesso", "taglia", "numero-scarpe", "camerino", "saldi", "provare", "costare", "posso-aiutarla", "sto-guardando", "troppo", "sconto", "contanti", "carta"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u09-l2-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "___ scarpe sono belle.",
+          "choices": ["Questo", "Questa", "Questi", "Queste"],
+          "answer": 3
+        },
+        {
+          "id": "u09-l2-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Mi piace ___ cappello. (là-bas)",
+          "answers": [["quel"]],
+          "choices": ["quel", "quello", "quella", "quei"]
+        },
+        {
+          "id": "u09-l2-e3",
+          "type": "match",
+          "skill": "grammatica",
+          "instruction": "Associe chaque nom à la bonne forme de quello.",
+          "pairs": [["___ zaino", "quello"], ["___ borsa", "quella"], ["___ pantaloni", "quei"], ["___ armadio", "quell'"], ["___ scarpe", "quelle"]]
+        },
+        {
+          "id": "u09-l2-e4",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "La vendeuse te demande « Posso aiutarLa? ». Tu veux juste regarder :",
+          "choices": ["Sto solo guardando, grazie.", "Lo prendo!", "In contanti."],
+          "answer": 0
+        },
+        {
+          "id": "u09-l2-e5",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Combien coûtent les chaussures ?",
+          "audio": "Queste scarpe costano settantacinque euro.",
+          "choices": ["65 €", "75 €", "57 €"],
+          "answer": 1
+        },
+        {
+          "id": "u09-l2-e6",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Je voudrais essayer cette jupe.",
+          "answers": ["Vorrei provare questa gonna.", "Vorrei provare quella gonna."],
+          "wordBank": ["Vorrei", "provare", "questa", "gonna.", "questo", "porto"]
+        },
+        {
+          "id": "u09-l2-e7",
+          "type": "fill",
+          "skill": "lessico",
+          "sentence": "Che ___ porta? — La 40.",
+          "answers": [["taglia"]],
+          "translation": "Quelle taille faites-vous ? — Du 40."
+        },
+        {
+          "id": "u09-l2-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Buongiorno, vorrei provare quei pantaloni grigi. Dov'è il camerino?",
+          "translation": "Bonjour, je voudrais essayer ce pantalon gris-là. Où est la cabine ?"
+        }
+      ],
+      "homework": [
+        {
+          "id": "u09-l2-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ anno vado in Italia.",
+          "answers": [["Quest'", "quest'"]],
+          "translation": "Cette année, je vais en Italie."
+        },
+        {
+          "id": "u09-l2-h2",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "___ ragazzi sono simpatici. (là-bas)",
+          "choices": ["Quelli", "Quei", "Quegli", "Quel"],
+          "answer": 1
+        },
+        {
+          "id": "u09-l2-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Quanto costa questa borsa?",
+          "translation": "Combien coûte ce sac ?"
+        },
+        {
+          "id": "u09-l2-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Pago con la carta.",
+          "answers": ["Je paie par carte.", "Je paye par carte."]
+        }
+      ]
+    },
+    {
+      "id": "a1-u09-l3",
+      "title": "Lo prendo!",
+      "subtitle": "Les pronoms compléments lo, la, li, le",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Pour ne pas répéter un nom, on le remplace par un **pronom complément d'objet direct** (COD), placé **devant le verbe**, comme en français : *Je prends le pull → Je **le** prends*."
+        },
+        {
+          "type": "table",
+          "title": "Les pronoms COD (3e personne)",
+          "headers": ["", "Singulier", "Pluriel"],
+          "rows": [
+            ["masculin", "lo", "li"],
+            ["féminin", "la", "le"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Il maglione? Lo prendo.", "fr": "Le pull ? Je le prends." },
+            { "it": "La giacca? La provo.", "fr": "La veste ? Je l'essaie." },
+            { "it": "I pantaloni? Li compro.", "fr": "Le pantalon ? Je l'achète." },
+            { "it": "Le scarpe? Non le voglio.", "fr": "Les chaussures ? Je ne les veux pas." },
+            { "it": "L'ombrello? L'ho a casa.", "fr": "Le parapluie ? Je l'ai à la maison." }
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "Attention au **pluriel** : *i pantaloni* est pluriel en italien, donc on dit **li** prendo (alors qu'en français on dit « je **le** prends »). Avec la négation : **non** + pronom + verbe : *Non lo compro*."
+        },
+        {
+          "type": "rule",
+          "title": "Les autres pronoms",
+          "body": "**mi** (me), **ti** (te), **ci** (nous), **vi** (vous) :\n*Mi senti? — Sì, ti sento.* = Tu m'entends ? — Oui, je t'entends.\nDevant une voyelle ou un h, *lo* et *la* deviennent souvent **l'** : *L'ho* (je l'ai)."
+        },
+        { "type": "verb", "id": "provare-presente" }
+      ],
+      "exercises": [
+        {
+          "id": "u09-l3-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "La gonna? ___ provo.",
+          "choices": ["Lo", "La", "Li", "Le"],
+          "answer": 1
+        },
+        {
+          "id": "u09-l3-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I jeans? ___ compro. Le scarpe? Non ___ compro.",
+          "answers": [["Li", "li"], ["le"]],
+          "choices": ["Lo", "La", "Li", "le"]
+        },
+        {
+          "id": "u09-l3-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Il cappotto? Non ___ voglio.",
+          "choices": ["lo", "la", "li", "gli"],
+          "answer": 0
+        },
+        {
+          "id": "u09-l3-e4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "« Je t'entends » =",
+          "choices": ["Ti sento.", "Sento ti.", "Lo sento."],
+          "answer": 0
+        },
+        {
+          "id": "u09-l3-e5",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "provare",
+          "tense": "presente",
+          "persons": [0, 1, 2, 3],
+          "forms": ["provo", "provi", "prova", "proviamo", "provate", "provano"]
+        },
+        {
+          "id": "u09-l3-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Le client achète-t-il la veste ?",
+          "audio": "La giacca è bella ma è troppo cara. Non la prendo.",
+          "choices": ["Oui", "Non, elle est trop chère", "Non, elle est trop petite"],
+          "answer": 1
+        },
+        {
+          "id": "u09-l3-e7",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Il", "maglione?", "Lo", "prendo"],
+          "translation": "Le pull ? Je le prends."
+        },
+        {
+          "id": "u09-l3-e8",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Les chaussures ? Je les essaie.",
+          "answers": ["Le scarpe? Le provo."],
+          "wordBank": ["Le", "scarpe?", "Le", "provo.", "Li", "La"]
+        }
+      ],
+      "homework": [
+        {
+          "id": "u09-l3-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Questa borsa? ___ prendo!",
+          "answers": [["La", "la"]]
+        },
+        {
+          "id": "u09-l3-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I pantaloni? Non ___ provo.",
+          "answers": [["li"]]
+        },
+        {
+          "id": "u09-l3-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Lo prendo, grazie.",
+          "translation": "Je le prends, merci."
+        },
+        {
+          "id": "u09-l3-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Le chapeau ? Je ne le veux pas.",
+          "answers": ["Il cappello? Non lo voglio."]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Couleurs après le nom : en -o (rosso/a/i/e), en -e (verde/i), invariables (blu, rosa, viola).",
+    "bianco → bianchi, bianche ; grigio → grigi, grigie ; i pantaloni / i jeans sont pluriels.",
+    "questo, questa, questi, queste (quest' devant voyelle).",
+    "quello suit l'article : quel, quello, quell', quella, quei, quegli, quelle.",
+    "Au magasin : Posso aiutarLa? Che taglia porta? Quanto costa? Lo prendo. In contanti / con la carta.",
+    "Pronoms COD : lo, la, li, le (+ mi, ti, ci, vi) devant le verbe ; Non lo compro."
+  ],
+  "test": [
+    {
+      "id": "u09-t1",
+      "type": "match",
+      "skill": "lessico",
+      "pairs": [["la maglietta", "le tee-shirt"], ["la borsa", "le sac"], ["il cappello", "le chapeau"], ["la taglia", "la taille"], ["i saldi", "les soldes"]]
+    },
+    {
+      "id": "u09-t2",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "due gonne…",
+      "choices": ["rosa", "rose", "rosi", "rosse"],
+      "answer": 0,
+      "explanation": "« rosa » est invariable."
+    },
+    {
+      "id": "u09-t3",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "le camicie ___ (bianco) e i maglioni ___ (grigio)",
+      "answers": [["bianche"], ["grigi"]]
+    },
+    {
+      "id": "u09-t4",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "___ zaino è di Marco. (là-bas)",
+      "choices": ["Quel", "Quello", "Quell'", "Quei"],
+      "answer": 1
+    },
+    {
+      "id": "u09-t5",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "___ pantaloni e ___ scarpe (ici)",
+      "answers": [["questi", "Questi"], ["queste"]]
+    },
+    {
+      "id": "u09-t6",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "I jeans? ___ compro.",
+      "choices": ["Lo", "La", "Li", "Le"],
+      "answer": 2
+    },
+    {
+      "id": "u09-t7",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "La camicia? Non ___ voglio.",
+      "answers": [["la"]]
+    },
+    {
+      "id": "u09-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Comment paie la cliente ?",
+      "audio": "Quant'è? Ottanta euro. Va bene, pago in contanti.",
+      "choices": ["Par carte, 80 €", "En espèces, 80 €", "En espèces, 18 €"],
+      "answer": 1
+    },
+    {
+      "id": "u09-t9",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Quelle taille demande le client ?",
+      "audio": "Vorrei questa camicia nella taglia quarantadue.",
+      "choices": ["40", "42", "44"],
+      "answer": 1
+    },
+    {
+      "id": "u09-t10",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Posso provare quella giacca?",
+      "translation": "Je peux essayer cette veste-là ?"
+    },
+    {
+      "id": "u09-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Combien coûte cette robe ?",
+      "answers": ["Quanto costa questo vestito?", "Quanto costa quel vestito?"]
+    },
+    {
+      "id": "u09-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Le pull ? Je le prends.",
+      "answers": ["Il maglione? Lo prendo."]
+    },
+    {
+      "id": "u09-t13",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "une chemise blanche",
+      "answers": ["una camicia bianca"]
+    },
+    {
+      "id": "u09-t14",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["Sto", "solo", "guardando,", "grazie"],
+      "translation": "Je regarde seulement, merci."
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "id": "a1-u07",
+  "number": 7,
+  "title": "In città",
+  "subtitle": "Prépositions articulées, andare / venire, s'orienter",
+  "emoji": "🚋",
+  "objectives": [
+    "Contracter les prépositions avec les articles (al, nella, dal…)",
+    "Conjuguer andare et venire",
+    "Nommer les lieux de la ville et les moyens de transport",
+    "Demander et indiquer le chemin"
+  ],
+  "vocab": [
+    { "id": "citta", "it": "la città", "fr": "la ville", "g": "f" },
+    { "id": "centro", "it": "il centro", "fr": "le centre-ville", "g": "m" },
+    { "id": "piazza", "it": "la piazza", "fr": "la place", "g": "f" },
+    { "id": "strada", "it": "la strada", "fr": "la route / la rue", "g": "f" },
+    { "id": "via", "it": "la via", "fr": "la rue (dans une adresse)", "g": "f" },
+    { "id": "stazione", "it": "la stazione", "fr": "la gare", "g": "f" },
+    { "id": "aeroporto", "it": "l'aeroporto", "fr": "l'aéroport", "g": "m" },
+    { "id": "museo", "it": "il museo", "fr": "le musée", "g": "m" },
+    { "id": "chiesa", "it": "la chiesa", "fr": "l'église", "g": "f" },
+    { "id": "banca", "it": "la banca", "fr": "la banque", "g": "f" },
+    { "id": "farmacia", "it": "la farmacia", "fr": "la pharmacie", "g": "f" },
+    { "id": "ospedale", "it": "l'ospedale", "fr": "l'hôpital", "g": "m" },
+    { "id": "supermercato", "it": "il supermercato", "fr": "le supermarché", "g": "m" },
+    { "id": "ufficio-postale", "it": "l'ufficio postale", "fr": "le bureau de poste", "g": "m" },
+    { "id": "cinema", "it": "il cinema", "fr": "le cinéma", "g": "m" },
+    { "id": "ristorante", "it": "il ristorante", "fr": "le restaurant", "g": "m" },
+    { "id": "albergo", "it": "l'albergo", "fr": "l'hôtel", "g": "m" },
+    { "id": "fermata", "it": "la fermata", "fr": "l'arrêt (de bus)", "g": "f" },
+    { "id": "autobus", "it": "l'autobus", "fr": "le bus", "g": "m" },
+    { "id": "treno", "it": "il treno", "fr": "le train", "g": "m" },
+    { "id": "metro", "it": "la metropolitana", "fr": "le métro", "g": "f" },
+    { "id": "macchina", "it": "la macchina", "fr": "la voiture", "g": "f" },
+    { "id": "bici", "it": "la bicicletta", "fr": "le vélo", "g": "f" },
+    { "id": "a-piedi", "it": "a piedi", "fr": "à pied" },
+    { "id": "biglietto", "it": "il biglietto", "fr": "le billet / le ticket", "g": "m" },
+    { "id": "andare", "it": "andare", "fr": "aller" },
+    { "id": "venire", "it": "venire", "fr": "venir" },
+    { "id": "girare", "it": "girare", "fr": "tourner" },
+    { "id": "a-destra", "it": "a destra", "fr": "à droite" },
+    { "id": "a-sinistra", "it": "a sinistra", "fr": "à gauche" },
+    { "id": "dritto", "it": "sempre dritto", "fr": "tout droit" },
+    { "id": "incrocio", "it": "l'incrocio", "fr": "le carrefour", "g": "m" },
+    { "id": "semaforo", "it": "il semaforo", "fr": "le feu (de circulation)", "g": "m" },
+    { "id": "lontano-adv", "it": "è lontano?", "fr": "c'est loin ?" },
+    { "id": "scusi-dove", "it": "scusi, dov'è…?", "fr": "excusez-moi, où est… ?" }
+  ],
+  "verbs": [
+    {
+      "id": "andare-presente",
+      "inf": "andare",
+      "fr": "aller",
+      "tense": "presente",
+      "forms": ["vado", "vai", "va", "andiamo", "andate", "vanno"]
+    },
+    {
+      "id": "venire-presente",
+      "inf": "venire",
+      "fr": "venir",
+      "tense": "presente",
+      "forms": ["vengo", "vieni", "viene", "veniamo", "venite", "vengono"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u07-l1",
+      "title": "Al, allo, alla…",
+      "subtitle": "Les prépositions articulées",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "En français, on dit « au » (à + le) et « du » (de + le). L'italien fait la même chose, mais avec **cinq prépositions** et **tous les articles** : ce sont les **preposizioni articolate**."
+        },
+        {
+          "type": "table",
+          "title": "Préposition + article",
+          "headers": ["", "il", "lo", "l'", "la", "i", "gli", "le"],
+          "rows": [
+            ["a", "al", "allo", "all'", "alla", "ai", "agli", "alle"],
+            ["da", "dal", "dallo", "dall'", "dalla", "dai", "dagli", "dalle"],
+            ["di", "del", "dello", "dell'", "della", "dei", "degli", "delle"],
+            ["in", "nel", "nello", "nell'", "nella", "nei", "negli", "nelle"],
+            ["su", "sul", "sullo", "sull'", "sulla", "sui", "sugli", "sulle"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Le truc pour s'en souvenir",
+          "body": "Les formes avec **l** suivent l'article : *il → -l*, *lo → -llo*, *la → -lla*, *l' → -ll'*, *gli → -gli*, *le → -lle*.\n**di** devient **de-** et **in** devient **ne-** : *del, nel, della, nella…*\n**con, per, tra** ne se contractent pas (on dit *con il, per la*)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Vado al cinema.", "fr": "Je vais au cinéma." },
+            { "it": "Il libro è sul tavolo.", "fr": "Le livre est sur la table." },
+            { "it": "Torno dall'ufficio alle sei.", "fr": "Je rentre du bureau à six heures." },
+            { "it": "La casa dei nonni è nel centro.", "fr": "La maison des grands-parents est dans le centre." },
+            { "it": "Il negozio apre alle nove.", "fr": "Le magasin ouvre à neuf heures." }
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "Rappel de l'unité 6 : avec les pièces et certains lieux, **in** reste sans article (*in cucina, in banca*). Mais dès qu'il y a un adjectif ou une précision, l'article revient : *nella cucina di Marco, nella banca vicino a casa*."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u07-l1-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "a + il =",
+          "choices": ["al", "allo", "alla", "ai"],
+          "answer": 0
+        },
+        {
+          "id": "u07-l1-e2",
+          "type": "match",
+          "skill": "grammatica",
+          "pairs": [["in + la", "nella"], ["di + i", "dei"], ["su + il", "sul"], ["da + lo", "dallo"], ["a + le", "alle"]]
+        },
+        {
+          "id": "u07-l1-e3",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Le chiavi sono ___ (su + la) sedia.",
+          "answers": [["sulla"]]
+        },
+        {
+          "id": "u07-l1-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Stasera andiamo ___ (a + il) ristorante.",
+          "answers": [["al"]]
+        },
+        {
+          "id": "u07-l1-e5",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "La macchina ___ professore è rossa.",
+          "choices": ["dal", "del", "nel", "al"],
+          "answer": 1,
+          "explanation": "Appartenance : di + il = del."
+        },
+        {
+          "id": "u07-l1-e6",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Torno ___ (da + l') aeroporto ___ (a + le) dieci.",
+          "answers": [["dall'"], ["alle"]]
+        },
+        {
+          "id": "u07-l1-e7",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Où est le chat ?",
+          "audio": "Il gatto dorme sul divano.",
+          "choices": ["sous le canapé", "sur le canapé", "à côté du canapé"],
+          "answer": 1
+        },
+        {
+          "id": "u07-l1-e8",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Je vais au musée.",
+          "answers": ["Vado al museo.", "Io vado al museo."],
+          "wordBank": ["Vado", "al", "museo.", "a", "il", "allo"]
+        }
+      ],
+      "homework": [
+        {
+          "id": "u07-l1-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I libri sono ___ (in + lo) zaino.",
+          "answers": [["nello"]]
+        },
+        {
+          "id": "u07-l1-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Il numero ___ (di + la) farmacia.",
+          "answers": [["della"]]
+        },
+        {
+          "id": "u07-l1-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "La lezione comincia alle otto.",
+          "translation": "Le cours commence à huit heures."
+        },
+        {
+          "id": "u07-l1-h4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Parlo ___ amici.",
+          "choices": ["con gli", "cogli", "agli con"],
+          "answer": 0,
+          "explanation": "« con » ne se contracte pas en italien moderne."
+        }
+      ]
+    },
+    {
+      "id": "a1-u07-l2",
+      "title": "Vado in centro",
+      "subtitle": "Andare, venire et les transports",
+      "blocks": [
+        { "type": "verb", "id": "andare-presente" },
+        { "type": "verb", "id": "venire-presente" },
+        {
+          "type": "rule",
+          "title": "Aller où ?",
+          "body": "**a** + ville et certains lieux : *vado a Roma, a casa, a scuola, a teatro*\n**in** + pays, pièces et beaucoup de lieux : *vado in Italia, in centro, in banca, in farmacia, in ufficio, in piscina*\n**al / alla…** + lieu précis avec article : *vado al cinema, al museo, alla stazione, al supermercato*\n**da** + personne : *vado da Marco, dal medico*"
+        },
+        {
+          "type": "rule",
+          "title": "Les transports",
+          "body": "**in** + moyen de transport : *in autobus, in treno, in macchina, in bici, in metro, in aereo*\nMais **a piedi** (à pied)."
+        },
+        {
+          "type": "attention",
+          "body": "**Venire** = venir **vers** l'endroit où se trouve celui qui parle (ou qui écoute) : *Vieni al cinema con noi?* (Tu viens au cinéma avec nous ?). Et pour dire d'où l'on vient : **Vengo da Parigi.**"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Vado a scuola a piedi.", "fr": "Je vais à l'école à pied." },
+            { "it": "Andiamo in centro in autobus.", "fr": "Nous allons au centre en bus." },
+            { "it": "Da dove vieni? — Vengo dalla Francia.", "fr": "D'où viens-tu ? — Je viens de France." },
+            { "it": "Stasera vengono a cena da noi.", "fr": "Ce soir, ils viennent dîner chez nous." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "La ville et les transports",
+          "ids": ["citta", "centro", "piazza", "strada", "via", "stazione", "aeroporto", "museo", "chiesa", "banca", "farmacia", "ospedale", "supermercato", "ufficio-postale", "cinema", "ristorante", "albergo", "fermata", "autobus", "treno", "metro", "macchina", "bici", "a-piedi", "biglietto", "andare", "venire"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u07-l2-e1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "andare",
+          "tense": "presente",
+          "forms": ["vado", "vai", "va", "andiamo", "andate", "vanno"]
+        },
+        {
+          "id": "u07-l2-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Tu ___ al cinema stasera? — No, ___ a casa.",
+          "answers": [["vai"], ["vado"]]
+        },
+        {
+          "id": "u07-l2-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Vado al lavoro ___ macchina.",
+          "choices": ["con", "in", "a", "nella"],
+          "answer": 1
+        },
+        {
+          "id": "u07-l2-e4",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "venire",
+          "tense": "presente",
+          "persons": [0, 1, 2, 5],
+          "forms": ["vengo", "vieni", "viene", "veniamo", "venite", "vengono"]
+        },
+        {
+          "id": "u07-l2-e5",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["la stazione", "la gare"], ["la farmacia", "la pharmacie"], ["l'albergo", "l'hôtel"], ["la fermata", "l'arrêt"], ["la chiesa", "l'église"]]
+        },
+        {
+          "id": "u07-l2-e6",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Vado ___ Italia, ___ Roma.",
+          "answers": [["in"], ["a"]]
+        },
+        {
+          "id": "u07-l2-e7",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Comment Sara va-t-elle au travail ?",
+          "audio": "Sara va al lavoro in bicicletta, ma quando piove prende l'autobus.",
+          "choices": ["Toujours en bus", "À vélo, et en bus quand il pleut", "À pied"],
+          "answer": 1
+        },
+        {
+          "id": "u07-l2-e8",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Tu viens au cinéma avec nous ?",
+          "answers": ["Vieni al cinema con noi?"],
+          "wordBank": ["Vieni", "al", "cinema", "con", "noi?", "vai", "a"]
+        },
+        {
+          "id": "u07-l2-e9",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Vado a scuola a piedi e torno a casa in autobus.",
+          "translation": "Je vais à l'école à pied et je rentre à la maison en bus."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u07-l2-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I miei amici ___ (venire) da Napoli.",
+          "answers": [["vengono"]]
+        },
+        {
+          "id": "u07-l2-h2",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Domani vado ___ medico.",
+          "choices": ["al", "dal", "in", "nel"],
+          "answer": 1,
+          "explanation": "Chez une personne : da + il = dal medico."
+        },
+        {
+          "id": "u07-l2-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Andiamo in centro in metropolitana.",
+          "translation": "Nous allons au centre en métro."
+        },
+        {
+          "id": "u07-l2-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "D'où viens-tu ?",
+          "answers": ["Da dove vieni?", "Di dove sei?"]
+        }
+      ]
+    },
+    {
+      "id": "a1-u07-l3",
+      "title": "Scusi, dov'è la stazione?",
+      "subtitle": "Demander et indiquer le chemin",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Pour demander son chemin à un inconnu, on le **vouvoie** : **Scusi, dov'è…?** ou **Scusi, per andare a…?** Les réponses utilisent souvent la forme de politesse (*giri, vada, prenda*). Retiens-les comme des expressions."
+        },
+        {
+          "type": "table",
+          "title": "Indiquer le chemin",
+          "headers": ["Italien", "Français"],
+          "rows": [
+            ["Vada sempre dritto.", "Allez tout droit."],
+            ["Giri a destra.", "Tournez à droite."],
+            ["Giri a sinistra.", "Tournez à gauche."],
+            ["Prenda la prima strada a destra.", "Prenez la première rue à droite."],
+            ["Al semaforo, giri a sinistra.", "Au feu, tournez à gauche."],
+            ["È in fondo alla strada.", "C'est au bout de la rue."],
+            ["È a dieci minuti a piedi.", "C'est à dix minutes à pied."]
+          ],
+          "speak": 0
+        },
+        {
+          "type": "dialogue",
+          "title": "Per andare alla stazione",
+          "lines": [
+            { "who": "Turista", "it": "Scusi, per andare alla stazione?", "fr": "Excusez-moi, pour aller à la gare ?" },
+            { "who": "Signora", "it": "Allora, vada sempre dritto fino al semaforo.", "fr": "Alors, allez tout droit jusqu'au feu." },
+            { "who": "Signora", "it": "Poi giri a destra e prenda la seconda strada a sinistra.", "fr": "Ensuite tournez à droite et prenez la deuxième rue à gauche." },
+            { "who": "Turista", "it": "È lontano?", "fr": "C'est loin ?" },
+            { "who": "Signora", "it": "No, è a cinque minuti a piedi.", "fr": "Non, c'est à cinq minutes à pied." },
+            { "who": "Turista", "it": "Grazie mille!", "fr": "Merci beaucoup !" }
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "**destra** (droite) et **sinistra** (gauche) se confondent facilement. Astuce : *sinistra* ressemble à « sinistre », et autrefois la main gauche était considérée comme « sinistre »."
+        },
+        {
+          "type": "vocab",
+          "title": "S'orienter",
+          "ids": ["girare", "a-destra", "a-sinistra", "dritto", "incrocio", "semaforo", "lontano-adv", "scusi-dove"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u07-l3-e1",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["a destra", "à droite"], ["a sinistra", "à gauche"], ["sempre dritto", "tout droit"], ["il semaforo", "le feu"], ["l'incrocio", "le carrefour"]]
+        },
+        {
+          "id": "u07-l3-e2",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "Tu demandes poliment ton chemin. Tu dis :",
+          "choices": ["Ciao, dove vai?", "Scusi, dov'è il museo?", "Vada sempre dritto!"],
+          "answer": 1
+        },
+        {
+          "id": "u07-l3-e3",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Où faut-il tourner ?",
+          "audio": "Al semaforo giri a sinistra.",
+          "choices": ["Au feu, à droite", "Au feu, à gauche", "Au carrefour, à gauche"],
+          "answer": 1
+        },
+        {
+          "id": "u07-l3-e4",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. La pharmacie est loin ?",
+          "audio": "La farmacia? È a due minuti a piedi, in fondo alla strada.",
+          "choices": ["Non, à 2 minutes à pied", "Oui, à 20 minutes", "Non, à 2 minutes en bus"],
+          "answer": 0
+        },
+        {
+          "id": "u07-l3-e5",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Prenda", "la", "prima", "strada", "a", "destra"],
+          "translation": "Prenez la première rue à droite."
+        },
+        {
+          "id": "u07-l3-e6",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Excusez-moi, où est la gare ?",
+          "answers": ["Scusi, dov'è la stazione?", "Scusi, dove è la stazione?"]
+        },
+        {
+          "id": "u07-l3-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Vada sempre dritto e poi giri a destra.",
+          "answers": ["Allez tout droit et puis tournez à droite.", "Allez tout droit puis tournez à droite.", "Allez tout droit et ensuite tournez à droite."]
+        },
+        {
+          "id": "u07-l3-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Scusi, per andare al museo? È lontano?",
+          "translation": "Excusez-moi, pour aller au musée ? C'est loin ?"
+        }
+      ],
+      "homework": [
+        {
+          "id": "u07-l3-h1",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Giri a destra.",
+          "translation": "Tournez à droite."
+        },
+        {
+          "id": "u07-l3-h2",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "« È in fondo alla strada » veut dire…",
+          "choices": ["C'est au début de la rue.", "C'est au bout de la rue.", "C'est sous la rue."],
+          "answer": 1
+        },
+        {
+          "id": "u07-l3-h3",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "C'est à dix minutes à pied.",
+          "answers": ["È a dieci minuti a piedi."]
+        },
+        {
+          "id": "u07-l3-h4",
+          "type": "fill",
+          "skill": "lessico",
+          "sentence": "Il contrario di « destra » è « ___ ».",
+          "answers": [["sinistra"]]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "a, da, di, in, su + article = al, dal, del, nel, sul ; allo, alla, all', ai, agli, alle…",
+    "di → de- (del, della), in → ne- (nel, nella) ; con, per, tra ne se contractent pas.",
+    "andare : vado, vai, va, andiamo, andate, vanno — venire : vengo, vieni, viene, veniamo, venite, vengono.",
+    "a Roma / a casa ; in Italia / in centro / in banca ; al cinema / alla stazione ; da Marco.",
+    "Transports : in autobus, in treno, in macchina, in bici — mais a piedi.",
+    "Chemin : Scusi, dov'è…? — Vada sempre dritto, giri a destra / a sinistra, prenda la prima strada."
+  ],
+  "test": [
+    {
+      "id": "u07-t1",
+      "type": "match",
+      "skill": "grammatica",
+      "pairs": [["a + il", "al"], ["di + la", "della"], ["in + i", "nei"], ["su + lo", "sullo"], ["da + le", "dalle"]]
+    },
+    {
+      "id": "u07-t2",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Il gatto è ___ (su + il) letto e il cane è ___ (in + il) giardino.",
+      "answers": [["sul"], ["nel"]]
+    },
+    {
+      "id": "u07-t3",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "La casa ___ nonni è grande.",
+      "choices": ["dei", "dai", "nei", "ai"],
+      "answer": 0
+    },
+    {
+      "id": "u07-t4",
+      "type": "conjugate",
+      "skill": "grammatica",
+      "points": 2,
+      "verb": "venire",
+      "tense": "presente",
+      "forms": ["vengo", "vieni", "viene", "veniamo", "venite", "vengono"]
+    },
+    {
+      "id": "u07-t5",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Noi ___ (andare) al mare e loro ___ (andare) in montagna.",
+      "answers": [["andiamo"], ["vanno"]]
+    },
+    {
+      "id": "u07-t6",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Vado a Milano ___ treno.",
+      "choices": ["con", "in", "a", "nel"],
+      "answer": 1
+    },
+    {
+      "id": "u07-t7",
+      "type": "mcq",
+      "skill": "lessico",
+      "prompt": "Où achète-t-on des médicaments ?",
+      "choices": ["in banca", "in farmacia", "alla stazione", "al museo"],
+      "answer": 1
+    },
+    {
+      "id": "u07-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Que doit faire le touriste ?",
+      "audio": "Vada sempre dritto, poi al semaforo giri a destra.",
+      "choices": ["Tout droit, puis à droite au feu", "Tout droit, puis à gauche au feu", "À droite, puis tout droit"],
+      "answer": 0
+    },
+    {
+      "id": "u07-t9",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. D'où vient Yuki ?",
+      "audio": "Yuki viene dal Giappone ma abita a Firenze.",
+      "choices": ["De Chine, habite à Florence", "Du Japon, habite à Florence", "Du Japon, habite à Venise"],
+      "answer": 1
+    },
+    {
+      "id": "u07-t10",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Vado alla stazione a piedi.",
+      "translation": "Je vais à la gare à pied."
+    },
+    {
+      "id": "u07-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Excusez-moi, où est la banque ?",
+      "answers": ["Scusi, dov'è la banca?", "Scusi, dove è la banca?"]
+    },
+    {
+      "id": "u07-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Nous allons au cinéma en bus.",
+      "answers": ["Andiamo al cinema in autobus.", "Noi andiamo al cinema in autobus."]
+    },
+    {
+      "id": "u07-t13",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Tournez à gauche.",
+      "answers": ["Giri a sinistra."]
+    },
+    {
+      "id": "u07-t14",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["Il", "libro", "è", "sul", "tavolo"],
+      "translation": "Le livre est sur la table."
+    }
+  ]
+}

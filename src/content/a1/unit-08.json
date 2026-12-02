@@ -1,0 +1,613 @@
+{
+  "id": "a1-u08",
+  "number": 8,
+  "title": "Il tempo libero",
+  "subtitle": "Piacere, fare, potere / volere / dovere",
+  "emoji": "⚽",
+  "objectives": [
+    "Dire ce que l'on aime avec piacere",
+    "Parler de ses loisirs avec le verbe fare",
+    "Utiliser potere, volere et dovere",
+    "Inviter quelqu'un, accepter ou refuser"
+  ],
+  "vocab": [
+    { "id": "tempo-libero", "it": "il tempo libero", "fr": "le temps libre", "g": "m" },
+    { "id": "sport", "it": "lo sport", "fr": "le sport", "g": "m" },
+    { "id": "calcio", "it": "il calcio", "fr": "le football", "g": "m" },
+    { "id": "nuoto", "it": "il nuoto", "fr": "la natation", "g": "m" },
+    { "id": "musica", "it": "la musica", "fr": "la musique", "g": "f" },
+    { "id": "film", "it": "il film", "fr": "le film", "g": "m" },
+    { "id": "concerto", "it": "il concerto", "fr": "le concert", "g": "m" },
+    { "id": "mostra", "it": "la mostra", "fr": "l'exposition", "g": "f" },
+    { "id": "festa", "it": "la festa", "fr": "la fête", "g": "f" },
+    { "id": "passeggiata", "it": "la passeggiata", "fr": "la promenade", "g": "f" },
+    { "id": "spiaggia", "it": "la spiaggia", "fr": "la plage", "g": "f" },
+    { "id": "mare", "it": "il mare", "fr": "la mer", "g": "m" },
+    { "id": "montagna", "it": "la montagna", "fr": "la montagne", "g": "f" },
+    { "id": "piscina", "it": "la piscina", "fr": "la piscine", "g": "f" },
+    { "id": "palestra", "it": "la palestra", "fr": "la salle de sport", "g": "f" },
+    { "id": "suonare", "it": "suonare la chitarra", "fr": "jouer de la guitare" },
+    { "id": "giocare", "it": "giocare a calcio", "fr": "jouer au football" },
+    { "id": "ballare", "it": "ballare", "fr": "danser" },
+    { "id": "cucinare", "it": "cucinare", "fr": "cuisiner" },
+    { "id": "viaggiare", "it": "viaggiare", "fr": "voyager" },
+    { "id": "uscire", "it": "uscire", "fr": "sortir" },
+    { "id": "fare-sport", "it": "fare sport", "fr": "faire du sport" },
+    { "id": "fare-spesa", "it": "fare la spesa", "fr": "faire les courses" },
+    { "id": "fare-foto", "it": "fare una foto", "fr": "prendre une photo" },
+    { "id": "stasera", "it": "stasera", "fr": "ce soir" },
+    { "id": "volentieri", "it": "volentieri!", "fr": "avec plaisir !" },
+    { "id": "perche-no", "it": "perché no?", "fr": "pourquoi pas ?" },
+    { "id": "mi-dispiace", "it": "mi dispiace", "fr": "je suis désolé(e)" },
+    { "id": "d-accordo", "it": "d'accordo", "fr": "d'accord" },
+    { "id": "perche", "it": "perché", "fr": "pourquoi / parce que" },
+    { "id": "insieme", "it": "insieme", "fr": "ensemble" }
+  ],
+  "verbs": [
+    {
+      "id": "fare-presente",
+      "inf": "fare",
+      "fr": "faire",
+      "tense": "presente",
+      "forms": ["faccio", "fai", "fa", "facciamo", "fate", "fanno"]
+    },
+    {
+      "id": "potere-presente",
+      "inf": "potere",
+      "fr": "pouvoir",
+      "tense": "presente",
+      "forms": ["posso", "puoi", "può", "possiamo", "potete", "possono"]
+    },
+    {
+      "id": "volere-presente",
+      "inf": "volere",
+      "fr": "vouloir",
+      "tense": "presente",
+      "forms": ["voglio", "vuoi", "vuole", "vogliamo", "volete", "vogliono"]
+    },
+    {
+      "id": "dovere-presente",
+      "inf": "dovere",
+      "fr": "devoir",
+      "tense": "presente",
+      "forms": ["devo", "devi", "deve", "dobbiamo", "dovete", "devono"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u08-l1",
+      "title": "Mi piace!",
+      "subtitle": "Dire ce que l'on aime",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Pour dire « j'aime », l'italien utilise **piacere**, qui fonctionne à l'envers : *Mi piace la pizza* = littéralement « la pizza **me plaît** ». C'est la chose aimée qui est le **sujet**."
+        },
+        {
+          "type": "rule",
+          "title": "Piace ou piacciono ?",
+          "body": "**piace** + nom singulier ou verbe : *Mi piace il calcio. Mi piace ballare.*\n**piacciono** + nom pluriel : *Mi piacciono i film italiani.*"
+        },
+        {
+          "type": "table",
+          "title": "À qui ça plaît ?",
+          "headers": ["Pronom", "Sens", "Exemple"],
+          "rows": [
+            ["mi", "à moi", "Mi piace la musica."],
+            ["ti", "à toi", "Ti piace il mare?"],
+            ["gli", "à lui", "Gli piace il calcio."],
+            ["le", "à elle", "Le piacciono i gatti."],
+            ["Le", "à vous (poli)", "Le piace Roma?"],
+            ["ci", "à nous", "Ci piace viaggiare."],
+            ["vi", "à vous", "Vi piace la pizza?"],
+            ["gli", "à eux / elles", "Gli piacciono i concerti."]
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "Avec un **nom de personne**, on utilise **a** : **A Marco piace il calcio.** **A Giulia piacciono i libri.** Et pour la négation : **Non mi piace** (je n'aime pas)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Ti piace cucinare? — Sì, mi piace molto!", "fr": "Tu aimes cuisiner ? — Oui, j'aime beaucoup !" },
+            { "it": "Non mi piacciono gli spaghetti.", "fr": "Je n'aime pas les spaghettis." },
+            { "it": "A mia sorella piace ballare.", "fr": "Ma sœur aime danser." },
+            { "it": "Anche a me! / Neanche a me!", "fr": "Moi aussi ! / Moi non plus !" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Les loisirs",
+          "ids": ["tempo-libero", "sport", "calcio", "nuoto", "musica", "film", "concerto", "mostra", "festa", "suonare", "giocare", "ballare", "cucinare", "viaggiare"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u08-l1-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Mi ___ i gatti.",
+          "choices": ["piace", "piacciono", "piaccio", "piacere"],
+          "answer": 1
+        },
+        {
+          "id": "u08-l1-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Ti ___ il calcio? — No, ma mi ___ il nuoto.",
+          "answers": [["piace"], ["piace"]],
+          "choices": ["piace", "piacciono"]
+        },
+        {
+          "id": "u08-l1-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "« Il aime voyager » =",
+          "choices": ["Lui piace viaggiare.", "Gli piace viaggiare.", "Le piace viaggiare.", "Gli piacciono viaggiare."],
+          "answer": 1
+        },
+        {
+          "id": "u08-l1-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ Giulia piacciono i libri gialli.",
+          "answers": [["A"]],
+          "translation": "Giulia aime les romans policiers."
+        },
+        {
+          "id": "u08-l1-e5",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["ballare", "danser"], ["cucinare", "cuisiner"], ["viaggiare", "voyager"], ["la mostra", "l'exposition"], ["il nuoto", "la natation"]]
+        },
+        {
+          "id": "u08-l1-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Qu'est-ce que Luca n'aime pas ?",
+          "audio": "A Luca piace la musica, ma non gli piace ballare.",
+          "choices": ["la musique", "danser", "chanter"],
+          "answer": 1
+        },
+        {
+          "id": "u08-l1-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "J'aime les films italiens.",
+          "answers": ["Mi piacciono i film italiani."],
+          "wordBank": ["Mi", "piacciono", "i", "film", "italiani.", "piace", "gli"]
+        },
+        {
+          "id": "u08-l1-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Mi piace molto viaggiare, ma non mi piacciono gli aerei.",
+          "translation": "J'aime beaucoup voyager, mais je n'aime pas les avions."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u08-l1-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Ci ___ le feste.",
+          "answers": [["piacciono"]],
+          "translation": "Nous aimons les fêtes."
+        },
+        {
+          "id": "u08-l1-h2",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Tu aimes la musique ?",
+          "answers": ["Ti piace la musica?"]
+        },
+        {
+          "id": "u08-l1-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Non mi piace il calcio.",
+          "translation": "Je n'aime pas le football."
+        },
+        {
+          "id": "u08-l1-h4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "« Elle aime les chats » =",
+          "choices": ["Le piacciono i gatti.", "Gli piace i gatti.", "Lei piace i gatti."],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "a1-u08-l2",
+      "title": "Cosa fai nel tempo libero?",
+      "subtitle": "Le verbe fare et les loisirs",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "**Fare** (faire) est irrégulier et très utilisé : pour la météo (*fa caldo*, unité 3), les repas (*faccio colazione*, unité 5) et beaucoup de loisirs."
+        },
+        { "type": "verb", "id": "fare-presente" },
+        {
+          "type": "table",
+          "title": "Expressions avec fare",
+          "headers": ["Italien", "Français"],
+          "rows": [
+            ["fare sport", "faire du sport"],
+            ["fare una passeggiata", "faire une promenade"],
+            ["fare la spesa", "faire les courses"],
+            ["fare una foto", "prendre une photo"],
+            ["fare la doccia", "prendre une douche"],
+            ["fare colazione", "prendre le petit-déjeuner"]
+          ],
+          "speak": 0
+        },
+        {
+          "type": "rule",
+          "title": "Giocare ou suonare ?",
+          "body": "« Jouer » se dit **giocare** pour les jeux et les sports : *giocare **a** calcio, a tennis, a carte*.\nMais **suonare** pour les instruments : *suonare **la** chitarra, il pianoforte*."
+        },
+        {
+          "type": "attention",
+          "body": "Le verbe **uscire** (sortir) est irrégulier : *esco, esci, esce, usciamo, uscite, escono*. *Stasera esco con gli amici* = Ce soir, je sors avec mes amis."
+        },
+        {
+          "type": "vocab",
+          "title": "Où et quoi ?",
+          "ids": ["passeggiata", "spiaggia", "mare", "montagna", "piscina", "palestra", "uscire", "fare-sport", "fare-spesa", "fare-foto"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u08-l2-e1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "fare",
+          "tense": "presente",
+          "forms": ["faccio", "fai", "fa", "facciamo", "fate", "fanno"]
+        },
+        {
+          "id": "u08-l2-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Cosa ___ stasera? — ___ una passeggiata.",
+          "answers": [["fai"], ["Faccio", "faccio"]],
+          "translation": "Qu'est-ce que tu fais ce soir ? — Je fais une promenade."
+        },
+        {
+          "id": "u08-l2-e3",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "« Jouer du piano » =",
+          "choices": ["giocare il pianoforte", "suonare il pianoforte", "fare il pianoforte"],
+          "answer": 1
+        },
+        {
+          "id": "u08-l2-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I ragazzi giocano ___ calcio.",
+          "answers": [["a"]]
+        },
+        {
+          "id": "u08-l2-e5",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["fare la spesa", "faire les courses"], ["fare una foto", "prendre une photo"], ["la palestra", "la salle de sport"], ["la spiaggia", "la plage"], ["uscire", "sortir"]]
+        },
+        {
+          "id": "u08-l2-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Que fait Marta le week-end ?",
+          "audio": "Il fine settimana Marta fa sport: va in piscina il sabato e in palestra la domenica.",
+          "choices": ["Piscine samedi, salle de sport dimanche", "Salle de sport samedi, piscine dimanche", "Elle se repose"],
+          "answer": 0
+        },
+        {
+          "id": "u08-l2-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Nous faisons les courses le samedi.",
+          "answers": ["Facciamo la spesa il sabato.", "Noi facciamo la spesa il sabato."],
+          "wordBank": ["Facciamo", "la", "spesa", "il", "sabato.", "fanno", "a"]
+        },
+        {
+          "id": "u08-l2-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Nel tempo libero faccio sport e suono la chitarra.",
+          "translation": "Pendant mon temps libre, je fais du sport et je joue de la guitare."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u08-l2-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Loro ___ (fare) una festa sabato.",
+          "answers": [["fanno"]]
+        },
+        {
+          "id": "u08-l2-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Stasera io ___ (uscire) con Marco.",
+          "answers": [["esco"]]
+        },
+        {
+          "id": "u08-l2-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Facciamo una passeggiata al mare.",
+          "translation": "Nous faisons une promenade au bord de la mer."
+        },
+        {
+          "id": "u08-l2-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Cosa fai nel tempo libero?",
+          "answers": ["Qu'est-ce que tu fais pendant ton temps libre ?", "Que fais-tu pendant ton temps libre ?", "Qu'est-ce que tu fais de ton temps libre ?"]
+        }
+      ]
+    },
+    {
+      "id": "a1-u08-l3",
+      "title": "Vuoi venire al cinema?",
+      "subtitle": "Potere, volere, dovere — inviter",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Les verbes **potere** (pouvoir), **volere** (vouloir) et **dovere** (devoir) sont irréguliers. Comme en français, ils sont suivis d'un **infinitif** : *Posso venire. Voglio dormire. Devo studiare.*"
+        },
+        { "type": "verb", "id": "potere-presente" },
+        { "type": "verb", "id": "volere-presente" },
+        { "type": "verb", "id": "dovere-presente" },
+        {
+          "type": "dialogue",
+          "title": "Un invito",
+          "lines": [
+            { "who": "Luca", "it": "Ciao Anna! Vuoi venire al cinema stasera?", "fr": "Salut Anna ! Tu veux venir au cinéma ce soir ?" },
+            { "who": "Anna", "it": "Mi dispiace, stasera non posso: devo studiare.", "fr": "Désolée, ce soir je ne peux pas : je dois étudier." },
+            { "who": "Luca", "it": "E domani? Possiamo andare insieme a una mostra.", "fr": "Et demain ? On peut aller ensemble à une exposition." },
+            { "who": "Anna", "it": "Domani sì, volentieri! A che ora?", "fr": "Demain oui, avec plaisir ! À quelle heure ?" },
+            { "who": "Luca", "it": "Alle quattro davanti al museo?", "fr": "À quatre heures devant le musée ?" },
+            { "who": "Anna", "it": "D'accordo, a domani!", "fr": "D'accord, à demain !" }
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Accepter ou refuser",
+          "body": "Accepter : **Volentieri! Perché no? D'accordo! Che bella idea!**\nRefuser : **Mi dispiace, non posso.** + raison avec **devo…** ou **perché…**"
+        },
+        {
+          "type": "vocab",
+          "title": "Pour inviter",
+          "ids": ["stasera", "volentieri", "perche-no", "mi-dispiace", "d-accordo", "perche", "insieme"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u08-l3-e1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "volere",
+          "tense": "presente",
+          "forms": ["voglio", "vuoi", "vuole", "vogliamo", "volete", "vogliono"]
+        },
+        {
+          "id": "u08-l3-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Mi dispiace, non ___ (potere): ___ (dovere) lavorare.",
+          "answers": [["posso"], ["devo"]]
+        },
+        {
+          "id": "u08-l3-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Lui ___ (potere) venire domani.",
+          "choices": ["pote", "può", "puoi", "posse"],
+          "answer": 1
+        },
+        {
+          "id": "u08-l3-e4",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "dovere",
+          "tense": "presente",
+          "persons": [0, 1, 3, 5],
+          "forms": ["devo", "devi", "deve", "dobbiamo", "dovete", "devono"]
+        },
+        {
+          "id": "u08-l3-e5",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "On t'invite à une fête et tu acceptes. Tu dis :",
+          "choices": ["Mi dispiace.", "Volentieri!", "Non posso."],
+          "answer": 1
+        },
+        {
+          "id": "u08-l3-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Pourquoi Paolo ne peut-il pas venir ?",
+          "audio": "Mi dispiace, non posso venire alla festa perché devo andare da mia nonna.",
+          "choices": ["Il doit travailler.", "Il doit aller chez sa grand-mère.", "Il est malade."],
+          "answer": 1
+        },
+        {
+          "id": "u08-l3-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Tu veux venir au cinéma ce soir ?",
+          "answers": ["Vuoi venire al cinema stasera?", "Stasera vuoi venire al cinema?"],
+          "wordBank": ["Vuoi", "venire", "al", "cinema", "stasera?", "voglio", "a"]
+        },
+        {
+          "id": "u08-l3-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Mi dispiace, stasera non posso. Devo studiare.",
+          "translation": "Je suis désolé(e), ce soir je ne peux pas. Je dois étudier."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u08-l3-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Noi ___ (volere) andare al mare.",
+          "answers": [["vogliamo"]]
+        },
+        {
+          "id": "u08-l3-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Voi ___ (potere) venire alle otto?",
+          "answers": [["potete"]]
+        },
+        {
+          "id": "u08-l3-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Vuoi uscire con noi?",
+          "translation": "Tu veux sortir avec nous ?"
+        },
+        {
+          "id": "u08-l3-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Je suis désolé, je ne peux pas.",
+          "answers": ["Mi dispiace, non posso."]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "piacere : mi piace + singulier / infinitif ; mi piacciono + pluriel.",
+    "Pronoms : mi, ti, gli (lui), le (elle), Le (vous poli), ci, vi, gli (eux) — A Marco piace…",
+    "fare : faccio, fai, fa, facciamo, fate, fanno — fare sport, la spesa, una passeggiata.",
+    "giocare a calcio / suonare la chitarra ; uscire : esco, esci, esce, usciamo, uscite, escono.",
+    "potere : posso, puoi, può… ; volere : voglio, vuoi, vuole… ; dovere : devo, devi, deve… + infinitif.",
+    "Accepter : Volentieri! D'accordo! — Refuser : Mi dispiace, non posso, devo…"
+  ],
+  "test": [
+    {
+      "id": "u08-t1",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Ti ___ i film d'azione?",
+      "choices": ["piace", "piacciono", "piaci"],
+      "answer": 1
+    },
+    {
+      "id": "u08-t2",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "« Ma mère aime cuisiner » =",
+      "choices": ["Mia madre piace cucinare.", "A mia madre piace cucinare.", "A mia madre piacciono cucinare."],
+      "answer": 1
+    },
+    {
+      "id": "u08-t3",
+      "type": "conjugate",
+      "skill": "grammatica",
+      "points": 2,
+      "verb": "fare",
+      "tense": "presente",
+      "forms": ["faccio", "fai", "fa", "facciamo", "fate", "fanno"]
+    },
+    {
+      "id": "u08-t4",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Io ___ (volere) uscire, ma ___ (dovere) studiare.",
+      "answers": [["voglio"], ["devo"]]
+    },
+    {
+      "id": "u08-t5",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Tu ___ (potere) venire? — Sì, ___ (potere)!",
+      "answers": [["puoi"], ["posso"]]
+    },
+    {
+      "id": "u08-t6",
+      "type": "mcq",
+      "skill": "lessico",
+      "prompt": "« Jouer au tennis » =",
+      "choices": ["suonare il tennis", "giocare a tennis", "fare il tennis giocato"],
+      "answer": 1
+    },
+    {
+      "id": "u08-t7",
+      "type": "match",
+      "skill": "lessico",
+      "pairs": [["volentieri", "avec plaisir"], ["mi dispiace", "je suis désolé"], ["insieme", "ensemble"], ["stasera", "ce soir"], ["la festa", "la fête"]]
+    },
+    {
+      "id": "u08-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Qu'aime faire Sofia ?",
+      "audio": "A Sofia piace leggere e le piacciono molto i concerti.",
+      "choices": ["Lire et aller aux concerts", "Danser et lire", "Cuisiner et voyager"],
+      "answer": 0
+    },
+    {
+      "id": "u08-t9",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Anna accepte-t-elle l'invitation ?",
+      "audio": "Domenica al mare? Perché no! Che bella idea!",
+      "choices": ["Oui", "Non", "Elle ne sait pas"],
+      "answer": 0
+    },
+    {
+      "id": "u08-t10",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Dobbiamo fare la spesa.",
+      "translation": "Nous devons faire les courses."
+    },
+    {
+      "id": "u08-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Je n'aime pas les chiens.",
+      "answers": ["Non mi piacciono i cani."]
+    },
+    {
+      "id": "u08-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Tu veux faire une promenade ?",
+      "answers": ["Vuoi fare una passeggiata?"]
+    },
+    {
+      "id": "u08-t13",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Désolé, je ne peux pas, je dois travailler.",
+      "answers": ["Mi dispiace, non posso, devo lavorare.", "Mi dispiace, non posso: devo lavorare."]
+    },
+    {
+      "id": "u08-t14",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["Il", "sabato", "gioco", "a", "calcio"],
+      "translation": "Le samedi, je joue au football."
+    }
+  ]
+}

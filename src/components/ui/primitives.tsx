@@ -5,6 +5,9 @@ import { Font, Radius, Space, useColors, type Palette } from '@/theme';
 
 type Tone = keyof Palette;
 
+/** Craie jaune pour l'italique sur le tableau noir (lisible dans les deux thèmes). */
+const CHALK_YELLOW = '#FFE08A';
+
 export function Txt({
   style,
   tone = 'ink',
@@ -63,7 +66,7 @@ export function Rich({
             {p.slice(2, -2)}
           </Text>
         ) : p.startsWith('*') ? (
-          <Text key={i} style={{ fontStyle: 'italic', color: c.blue }}>
+          <Text key={i} style={{ fontStyle: 'italic', color: tone === 'chalk' ? CHALK_YELLOW : c.blue }}>
             {p.slice(1, -1)}
           </Text>
         ) : (

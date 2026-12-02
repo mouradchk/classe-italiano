@@ -1,0 +1,593 @@
+{
+  "id": "a1-u10",
+  "number": 10,
+  "title": "Il fine settimana",
+  "subtitle": "Le passato prossimo : raconter",
+  "emoji": "🎒",
+  "objectives": [
+    "Former le passato prossimo avec avere",
+    "Former le passato prossimo avec essere et accorder le participe",
+    "Connaître les participes irréguliers les plus fréquents",
+    "Raconter son week-end"
+  ],
+  "vocab": [
+    { "id": "fine-settimana", "it": "il fine settimana", "fr": "le week-end", "g": "m" },
+    { "id": "ieri-sera", "it": "ieri sera", "fr": "hier soir" },
+    { "id": "sabato-scorso", "it": "sabato scorso", "fr": "samedi dernier" },
+    { "id": "settimana-scorsa", "it": "la settimana scorsa", "fr": "la semaine dernière" },
+    { "id": "anno-scorso", "it": "l'anno scorso", "fr": "l'année dernière" },
+    { "id": "fa", "it": "… fa", "fr": "il y a … (temps)", "example": { "it": "due giorni fa", "fr": "il y a deux jours" } },
+    { "id": "prima", "it": "prima", "fr": "d'abord / avant" },
+    { "id": "dopo", "it": "dopo", "fr": "après" },
+    { "id": "alla-fine", "it": "alla fine", "fr": "à la fin / finalement" },
+    { "id": "gia", "it": "già", "fr": "déjà" },
+    { "id": "ancora", "it": "non… ancora", "fr": "pas encore" },
+    { "id": "fatto", "it": "fatto (fare)", "fr": "fait" },
+    { "id": "preso", "it": "preso (prendere)", "fr": "pris" },
+    { "id": "letto-part", "it": "letto (leggere)", "fr": "lu" },
+    { "id": "scritto", "it": "scritto (scrivere)", "fr": "écrit" },
+    { "id": "visto", "it": "visto (vedere)", "fr": "vu" },
+    { "id": "aperto", "it": "aperto (aprire)", "fr": "ouvert" },
+    { "id": "chiuso", "it": "chiuso (chiudere)", "fr": "fermé" },
+    { "id": "detto", "it": "detto (dire)", "fr": "dit" },
+    { "id": "bevuto", "it": "bevuto (bere)", "fr": "bu" },
+    { "id": "stato", "it": "stato (essere / stare)", "fr": "été" },
+    { "id": "venuto", "it": "venuto (venire)", "fr": "venu" },
+    { "id": "nato", "it": "nato (nascere)", "fr": "né" },
+    { "id": "rimasto", "it": "rimasto (rimanere)", "fr": "resté" },
+    { "id": "tornare", "it": "tornare", "fr": "rentrer / revenir" },
+    { "id": "restare", "it": "restare", "fr": "rester" },
+    { "id": "divertirsi", "it": "divertirsi", "fr": "s'amuser" },
+    { "id": "gita", "it": "la gita", "fr": "l'excursion", "g": "f" },
+    { "id": "vacanza", "it": "la vacanza", "fr": "les vacances", "g": "f" },
+    { "id": "com-e-andata", "it": "com'è andata?", "fr": "comment ça s'est passé ?" }
+  ],
+  "verbs": [
+    {
+      "id": "mangiare-passato",
+      "inf": "mangiare",
+      "fr": "manger",
+      "tense": "passato prossimo",
+      "forms": ["ho mangiato", "hai mangiato", "ha mangiato", "abbiamo mangiato", "avete mangiato", "hanno mangiato"]
+    },
+    {
+      "id": "andare-passato",
+      "inf": "andare",
+      "fr": "aller",
+      "tense": "passato prossimo",
+      "forms": ["sono andato/a", "sei andato/a", "è andato/a", "siamo andati/e", "siete andati/e", "sono andati/e"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u10-l1",
+      "title": "Ho mangiato una pizza",
+      "subtitle": "Le passato prossimo avec avere",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Le **passato prossimo** correspond au **passé composé** français : il raconte une action terminée. Il se forme presque pareil : **avere** (ou essere) au présent + **participe passé**."
+        },
+        {
+          "type": "rule",
+          "title": "Former le participe passé",
+          "body": "**-are → -ato** : parlare → **parlato**, mangiare → **mangiato**\n**-ere → -uto** : vendere → **venduto**, avere → **avuto**\n**-ire → -ito** : dormire → **dormito**, finire → **finito**"
+        },
+        { "type": "verb", "id": "mangiare-passato" },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Ieri ho lavorato tutto il giorno.", "fr": "Hier, j'ai travaillé toute la journée." },
+            { "it": "Hai dormito bene?", "fr": "Tu as bien dormi ?" },
+            { "it": "Abbiamo finito i compiti.", "fr": "Nous avons fini les devoirs." },
+            { "it": "Non ho ancora mangiato.", "fr": "Je n'ai pas encore mangé." }
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "La place de **non** : avant l'auxiliaire. *Non ho mangiato.* Et les petits mots *già, ancora, mai* se mettent **entre** l'auxiliaire et le participe : *Ho già mangiato. Non ho mai visto Roma.*"
+        },
+        {
+          "type": "vocab",
+          "title": "Pour situer dans le passé",
+          "ids": ["fine-settimana", "ieri-sera", "sabato-scorso", "settimana-scorsa", "anno-scorso", "fa", "gia", "ancora"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u10-l1-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Le participe passé de « dormire » est…",
+          "choices": ["dormato", "dormuto", "dormito", "dorm"],
+          "answer": 2
+        },
+        {
+          "id": "u10-l1-e2",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "parlare",
+          "tense": "passato prossimo",
+          "forms": ["ho parlato", "hai parlato", "ha parlato", "abbiamo parlato", "avete parlato", "hanno parlato"]
+        },
+        {
+          "id": "u10-l1-e3",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Ieri io ___ (lavorare) molto.",
+          "answers": [["ho lavorato"]]
+        },
+        {
+          "id": "u10-l1-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Voi ___ (finire) il libro?",
+          "answers": [["avete finito"]]
+        },
+        {
+          "id": "u10-l1-e5",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "« Je n'ai pas encore mangé » =",
+          "choices": ["Non ho ancora mangiato.", "Ho non ancora mangiato.", "Non ancora ho mangiato."],
+          "answer": 0
+        },
+        {
+          "id": "u10-l1-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Qu'a fait Marco hier soir ?",
+          "audio": "Ieri sera Marco ha cucinato per i suoi amici.",
+          "choices": ["Il a cuisiné pour ses amis.", "Il a mangé au restaurant.", "Il a dormi."],
+          "answer": 0
+        },
+        {
+          "id": "u10-l1-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Tu as bien dormi ?",
+          "answers": ["Hai dormito bene?"],
+          "wordBank": ["Hai", "dormito", "bene?", "sei", "dormuto"]
+        },
+        {
+          "id": "u10-l1-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Sabato scorso ho lavorato e la sera ho mangiato una pizza.",
+          "translation": "Samedi dernier, j'ai travaillé et le soir j'ai mangé une pizza."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u10-l1-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Loro ___ (comprare) una macchina.",
+          "answers": [["hanno comprato"]]
+        },
+        {
+          "id": "u10-l1-h2",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Le participe passé de « avere » est…",
+          "choices": ["avato", "avuto", "avito"],
+          "answer": 1
+        },
+        {
+          "id": "u10-l1-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Abbiamo mangiato al ristorante.",
+          "translation": "Nous avons mangé au restaurant."
+        },
+        {
+          "id": "u10-l1-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Due giorni fa ho parlato con Giulia.",
+          "answers": ["Il y a deux jours, j'ai parlé avec Giulia.", "Il y a deux jours j'ai parlé avec Giulia.", "Il y a deux jours, j'ai parlé à Giulia."]
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l2",
+      "title": "Sono andata al mare",
+      "subtitle": "Le passato prossimo avec essere",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Certains verbes utilisent **essere** comme auxiliaire. Ce sont surtout, comme en français, les verbes de **mouvement** et de **changement d'état** : *andare, venire, partire, arrivare, tornare, uscire, entrare, restare, nascere…* et le verbe **essere** lui-même."
+        },
+        {
+          "type": "rule",
+          "title": "L'accord du participe",
+          "body": "Avec **essere**, le participe s'**accorde avec le sujet** (comme un adjectif) :\nMarco è andat**o** · Giulia è andat**a**\nI ragazzi sono andat**i** · Le ragazze sono andat**e**"
+        },
+        { "type": "verb", "id": "andare-passato" },
+        {
+          "type": "attention",
+          "body": "Différence avec le français : **essere** et **stare** se conjuguent avec *essere* : **sono stato** (j'ai été). *Ieri sono stata a casa* = Hier, je suis restée à la maison. Et les **verbes réfléchis** prennent aussi *essere* : *mi sono alzato* (je me suis levé)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Sabato Giulia è andata al mare.", "fr": "Samedi, Giulia est allée à la mer." },
+            { "it": "I miei amici sono venuti a cena.", "fr": "Mes amis sont venus dîner." },
+            { "it": "Siamo tornati tardi.", "fr": "Nous sommes rentrés tard." },
+            { "it": "Sei mai stato in Italia?", "fr": "Tu as déjà été en Italie ?" },
+            { "it": "Mi sono divertita molto!", "fr": "Je me suis beaucoup amusée !" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Verbes avec essere",
+          "ids": ["tornare", "restare", "divertirsi", "stato", "venuto", "nato", "rimasto"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u10-l2-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Ieri Anna ___ al cinema.",
+          "choices": ["ha andato", "è andato", "è andata", "ha andata"],
+          "answer": 2
+        },
+        {
+          "id": "u10-l2-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Marco e Luca ___ ___ (partire) alle otto.",
+          "answers": [["sono"], ["partiti"]]
+        },
+        {
+          "id": "u10-l2-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Quel verbe se conjugue avec « essere » ?",
+          "choices": ["mangiare", "arrivare", "comprare", "dormire"],
+          "answer": 1
+        },
+        {
+          "id": "u10-l2-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Le ragazze sono ___ (tornare) a casa.",
+          "answers": [["tornate"]]
+        },
+        {
+          "id": "u10-l2-e5",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "« J'ai été malade » (une femme parle) =",
+          "choices": ["Ho stato malata.", "Sono stata malata.", "Sono stato malata."],
+          "answer": 1
+        },
+        {
+          "id": "u10-l2-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Où est allée Sara le week-end dernier ?",
+          "audio": "Il fine settimana scorso Sara è andata in montagna con la sua famiglia.",
+          "choices": ["À la mer avec ses amis", "À la montagne avec sa famille", "À Rome avec sa famille"],
+          "answer": 1
+        },
+        {
+          "id": "u10-l2-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Nous sommes rentrés tard.",
+          "answers": ["Siamo tornati tardi.", "Siamo tornate tardi.", "Noi siamo tornati tardi."],
+          "wordBank": ["Siamo", "tornati", "tardi.", "abbiamo", "tornato"]
+        },
+        {
+          "id": "u10-l2-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Domenica sono andato al mare e mi sono divertito molto.",
+          "translation": "Dimanche, je suis allé à la mer et je me suis beaucoup amusé."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u10-l2-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Mia sorella è ___ (nascere) a Roma.",
+          "answers": [["nata"]]
+        },
+        {
+          "id": "u10-l2-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I miei genitori ___ ___ (venire) a trovarmi.",
+          "answers": [["sono"], ["venuti"]],
+          "translation": "Mes parents sont venus me voir."
+        },
+        {
+          "id": "u10-l2-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Sei mai stato in Italia?",
+          "translation": "Tu as déjà été en Italie ?"
+        },
+        {
+          "id": "u10-l2-h4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Ieri noi ___ a casa.",
+          "choices": ["abbiamo restato", "siamo restati", "siamo restato"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l3",
+      "title": "Com'è andato il weekend?",
+      "subtitle": "Participes irréguliers et récit",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Beaucoup de verbes en **-ere** ont un participe **irrégulier**. Ce sont souvent des verbes très fréquents : il faut les apprendre par cœur."
+        },
+        {
+          "type": "table",
+          "title": "Participes irréguliers",
+          "headers": ["Infinitif", "Participe", "Exemple"],
+          "rows": [
+            ["fare", "fatto", "Ho fatto una passeggiata."],
+            ["prendere", "preso", "Ho preso il treno."],
+            ["leggere", "letto", "Ho letto un libro."],
+            ["scrivere", "scritto", "Ho scritto una mail."],
+            ["vedere", "visto", "Ho visto un film."],
+            ["aprire", "aperto", "Ho aperto la finestra."],
+            ["chiudere", "chiuso", "Ho chiuso la porta."],
+            ["dire", "detto", "Ho detto la verità."],
+            ["bere", "bevuto", "Ho bevuto un caffè."],
+            ["essere / stare", "stato", "Sono stato a Roma."],
+            ["venire", "venuto", "Sono venuto in treno."],
+            ["rimanere", "rimasto", "Sono rimasto a casa."]
+          ],
+          "speak": 2
+        },
+        {
+          "type": "rule",
+          "title": "Raconter dans l'ordre",
+          "body": "**prima** (d'abord) → **poi** (ensuite) → **dopo** (après) → **alla fine** (à la fin)\n*Prima ho fatto colazione, poi sono uscito, dopo ho visto un film e alla fine sono tornato a casa.*"
+        },
+        {
+          "type": "dialogue",
+          "title": "Lunedì mattina",
+          "lines": [
+            { "who": "Elena", "it": "Ciao Paolo! Com'è andato il fine settimana?", "fr": "Salut Paolo ! Comment s'est passé ton week-end ?" },
+            { "who": "Paolo", "it": "Benissimo! Sabato sono andato a Firenze con Chiara.", "fr": "Très bien ! Samedi je suis allé à Florence avec Chiara." },
+            { "who": "Elena", "it": "Che bello! Cosa avete fatto?", "fr": "Super ! Qu'est-ce que vous avez fait ?" },
+            { "who": "Paolo", "it": "Prima abbiamo visto gli Uffizi, poi abbiamo mangiato in una trattoria.", "fr": "D'abord on a vu les Offices, puis on a mangé dans une trattoria." },
+            { "who": "Paolo", "it": "E tu?", "fr": "Et toi ?" },
+            { "who": "Elena", "it": "Io sono rimasta a casa: ho letto e ho dormito tanto!", "fr": "Moi, je suis restée à la maison : j'ai lu et j'ai beaucoup dormi !" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Mots de la leçon",
+          "ids": ["fatto", "preso", "letto-part", "scritto", "visto", "aperto", "chiuso", "detto", "bevuto", "prima", "dopo", "alla-fine", "gita", "vacanza", "com-e-andata"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u10-l3-e1",
+          "type": "match",
+          "skill": "grammatica",
+          "instruction": "Associe chaque infinitif à son participe passé.",
+          "pairs": [["fare", "fatto"], ["vedere", "visto"], ["prendere", "preso"], ["scrivere", "scritto"], ["bere", "bevuto"]]
+        },
+        {
+          "id": "u10-l3-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Ieri sera ho ___ (vedere) un film e ho ___ (bere) una birra.",
+          "answers": [["visto"], ["bevuto"]]
+        },
+        {
+          "id": "u10-l3-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Hai ___ il giornale oggi?",
+          "choices": ["leggiuto", "letto", "leggito", "legato"],
+          "answer": 1
+        },
+        {
+          "id": "u10-l3-e4",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Prima", "ho", "fatto", "colazione,", "poi", "sono", "uscito"],
+          "translation": "D'abord j'ai pris le petit-déjeuner, puis je suis sorti."
+        },
+        {
+          "id": "u10-l3-e5",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Qu'a fait Elena ce week-end ?",
+          "audio": "Io sono rimasta a casa: ho letto e ho dormito tanto.",
+          "choices": ["Elle est allée à Florence.", "Elle est restée à la maison, a lu et beaucoup dormi.", "Elle a travaillé."],
+          "answer": 1
+        },
+        {
+          "id": "u10-l3-e6",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Chi ha ___ (aprire) la finestra?",
+          "answers": [["aperto"]]
+        },
+        {
+          "id": "u10-l3-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Comment s'est passé ton week-end ?",
+          "answers": ["Com'è andato il fine settimana?", "Com'è andato il tuo fine settimana?", "Com'è andato il weekend?", "Com'è andato il tuo weekend?"]
+        },
+        {
+          "id": "u10-l3-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Sabato ho fatto una gita, ho preso il treno e ho visto Venezia.",
+          "translation": "Samedi, j'ai fait une excursion, j'ai pris le train et j'ai vu Venise."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u10-l3-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Ho ___ (scrivere) una lettera alla nonna.",
+          "answers": [["scritto"]]
+        },
+        {
+          "id": "u10-l3-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Cosa hai ___ (fare) ieri?",
+          "answers": [["fatto"]]
+        },
+        {
+          "id": "u10-l3-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Ho preso l'autobus.",
+          "translation": "J'ai pris le bus."
+        },
+        {
+          "id": "u10-l3-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "J'ai vu un film.",
+          "answers": ["Ho visto un film."]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Passato prossimo = avere / essere au présent + participe passé.",
+    "Participes réguliers : -are → -ato, -ere → -uto, -ire → -ito.",
+    "Avec essere (mouvement, changement d'état, essere, stare, réfléchis) : accord avec le sujet (andato/a/i/e).",
+    "Irréguliers : fatto, preso, letto, scritto, visto, aperto, chiuso, detto, bevuto, stato, venuto, rimasto.",
+    "Non ho ancora mangiato ; Ho già finito ; Non sono mai stato a Roma.",
+    "Récit : prima, poi, dopo, alla fine ; ieri, sabato scorso, due giorni fa."
+  ],
+  "test": [
+    {
+      "id": "u10-t1",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Le participe passé de « finire » est…",
+      "choices": ["finato", "finuto", "finito", "finisco"],
+      "answer": 2
+    },
+    {
+      "id": "u10-t2",
+      "type": "conjugate",
+      "skill": "grammatica",
+      "points": 2,
+      "verb": "dormire",
+      "tense": "passato prossimo",
+      "forms": ["ho dormito", "hai dormito", "ha dormito", "abbiamo dormito", "avete dormito", "hanno dormito"]
+    },
+    {
+      "id": "u10-t3",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Ieri Giulia ___ ___ (andare) a Milano.",
+      "answers": [["è"], ["andata"]]
+    },
+    {
+      "id": "u10-t4",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "I bambini ___ alle sette.",
+      "choices": ["hanno arrivato", "sono arrivati", "sono arrivato", "sono arrivate"],
+      "answer": 1
+    },
+    {
+      "id": "u10-t5",
+      "type": "match",
+      "skill": "grammatica",
+      "pairs": [["leggere", "letto"], ["chiudere", "chiuso"], ["dire", "detto"], ["aprire", "aperto"], ["rimanere", "rimasto"]]
+    },
+    {
+      "id": "u10-t6",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Hai ___ (fare) i compiti? — No, non ho ancora ___ (finire).",
+      "answers": [["fatto"], ["finito"]]
+    },
+    {
+      "id": "u10-t7",
+      "type": "mcq",
+      "skill": "lessico",
+      "prompt": "« la settimana scorsa » =",
+      "choices": ["la semaine prochaine", "la semaine dernière", "cette semaine"],
+      "answer": 1
+    },
+    {
+      "id": "u10-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Qu'a fait Paolo samedi ?",
+      "audio": "Sabato Paolo è andato a Firenze e ha visto gli Uffizi.",
+      "choices": ["Il est allé à Florence et a visité les Offices.", "Il est resté à Florence toute la semaine.", "Il est allé à Pise."],
+      "answer": 0
+    },
+    {
+      "id": "u10-t9",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Quand Anna est-elle rentrée ?",
+      "audio": "Anna è tornata dalle vacanze tre giorni fa.",
+      "choices": ["Il y a trois jours", "Dans trois jours", "Il y a trois semaines"],
+      "answer": 0
+    },
+    {
+      "id": "u10-t10",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Ieri sera abbiamo visto un film.",
+      "translation": "Hier soir, nous avons vu un film."
+    },
+    {
+      "id": "u10-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Samedi dernier, j'ai mangé une pizza.",
+      "answers": ["Sabato scorso ho mangiato una pizza.", "Sabato scorso, ho mangiato una pizza."]
+    },
+    {
+      "id": "u10-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Mes amis sont venus en train.",
+      "answers": ["I miei amici sono venuti in treno."]
+    },
+    {
+      "id": "u10-t13",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Je n'ai pas encore lu ce livre.",
+      "answers": ["Non ho ancora letto questo libro.", "Non ho ancora letto quel libro."]
+    },
+    {
+      "id": "u10-t14",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["Prima", "ho", "lavorato,", "poi", "sono", "tornato", "a", "casa"],
+      "translation": "D'abord j'ai travaillé, puis je suis rentré à la maison."
+    }
+  ]
+}

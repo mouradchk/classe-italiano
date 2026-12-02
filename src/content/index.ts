@@ -8,9 +8,14 @@ import u02 from './a1/unit-02.json';
 import u03 from './a1/unit-03.json';
 import u04 from './a1/unit-04.json';
 import u05 from './a1/unit-05.json';
+import u06 from './a1/unit-06.json';
+import u07 from './a1/unit-07.json';
+import u08 from './a1/unit-08.json';
+import u09 from './a1/unit-09.json';
+import u10 from './a1/unit-10.json';
 import type { Assessment, Exam, Exercise, Lesson, Unit, VocabItem } from './types';
 
-export const UNITS: Unit[] = ([u01, u02, u03, u04, u05] as Unit[]).sort((a, b) => a.number - b.number);
+export const UNITS: Unit[] = ([u01, u02, u03, u04, u05, u06, u07, u08, u09, u10] as Unit[]).sort((a, b) => a.number - b.number);
 export const EXAMS: Exam[] = examsJson as Exam[];
 
 /** Durée d'un trimestre (en unités). */

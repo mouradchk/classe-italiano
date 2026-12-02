@@ -1,0 +1,606 @@
+{
+  "id": "a1-u06",
+  "number": 6,
+  "title": "La casa",
+  "subtitle": "Adjectifs, prépositions simples, décrire",
+  "emoji": "🏠",
+  "objectives": [
+    "Nommer les pièces et les meubles de la maison",
+    "Accorder les adjectifs avec les noms",
+    "Utiliser les prépositions simples (di, a, da, in, con, su, per, tra)",
+    "Décrire son logement et dire où se trouvent les objets"
+  ],
+  "vocab": [
+    { "id": "appartamento", "it": "l'appartamento", "fr": "l'appartement", "g": "m" },
+    { "id": "camera", "it": "la camera da letto", "fr": "la chambre", "g": "f" },
+    { "id": "cucina", "it": "la cucina", "fr": "la cuisine", "g": "f" },
+    { "id": "bagno", "it": "il bagno", "fr": "la salle de bains", "g": "m" },
+    { "id": "soggiorno", "it": "il soggiorno", "fr": "le séjour / le salon", "g": "m" },
+    { "id": "giardino", "it": "il giardino", "fr": "le jardin", "g": "m" },
+    { "id": "balcone", "it": "il balcone", "fr": "le balcon", "g": "m" },
+    { "id": "piano", "it": "il piano", "fr": "l'étage", "g": "m" },
+    { "id": "finestra", "it": "la finestra", "fr": "la fenêtre", "g": "f" },
+    { "id": "porta", "it": "la porta", "fr": "la porte", "g": "f" },
+    { "id": "letto", "it": "il letto", "fr": "le lit", "g": "m" },
+    { "id": "tavolo", "it": "il tavolo", "fr": "la table", "g": "m" },
+    { "id": "sedia", "it": "la sedia", "fr": "la chaise", "g": "f" },
+    { "id": "divano", "it": "il divano", "fr": "le canapé", "g": "m" },
+    { "id": "armadio", "it": "l'armadio", "fr": "l'armoire", "g": "m" },
+    { "id": "lampada", "it": "la lampada", "fr": "la lampe", "g": "f" },
+    { "id": "frigorifero", "it": "il frigorifero", "fr": "le réfrigérateur", "g": "m" },
+    { "id": "specchio", "it": "lo specchio", "fr": "le miroir", "g": "m" },
+    { "id": "quadro", "it": "il quadro", "fr": "le tableau", "g": "m" },
+    { "id": "bello", "it": "bello / bella", "fr": "beau / belle" },
+    { "id": "brutto", "it": "brutto / brutta", "fr": "laid(e)" },
+    { "id": "nuovo", "it": "nuovo / nuova", "fr": "neuf / nouveau" },
+    { "id": "vecchio", "it": "vecchio / vecchia", "fr": "vieux / vieille" },
+    { "id": "luminoso", "it": "luminoso / luminosa", "fr": "lumineux / lumineuse" },
+    { "id": "comodo", "it": "comodo / comoda", "fr": "confortable / pratique" },
+    { "id": "moderno", "it": "moderno / moderna", "fr": "moderne" },
+    { "id": "caro", "it": "caro / cara", "fr": "cher / chère" },
+    { "id": "economico", "it": "economico / economica", "fr": "bon marché" },
+    { "id": "tranquillo", "it": "tranquillo / tranquilla", "fr": "calme" },
+    { "id": "sopra", "it": "sopra", "fr": "au-dessus / sur" },
+    { "id": "sotto", "it": "sotto", "fr": "sous / en dessous" },
+    { "id": "davanti", "it": "davanti a", "fr": "devant" },
+    { "id": "dietro", "it": "dietro", "fr": "derrière" },
+    { "id": "vicino", "it": "vicino a", "fr": "près de" },
+    { "id": "lontano", "it": "lontano da", "fr": "loin de" },
+    { "id": "dove", "it": "dove?", "fr": "où ?" },
+    { "id": "qui", "it": "qui", "fr": "ici" },
+    { "id": "li", "it": "lì", "fr": "là" }
+  ],
+  "verbs": [
+    {
+      "id": "stare-presente",
+      "inf": "stare",
+      "fr": "être (se trouver) / rester",
+      "tense": "presente",
+      "forms": ["sto", "stai", "sta", "stiamo", "state", "stanno"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u06-l1",
+      "title": "Una casa luminosa",
+      "subtitle": "Les pièces et l'accord des adjectifs",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "En italien, l'adjectif s'accorde en **genre** et en **nombre** avec le nom, et il se place le plus souvent **après** le nom : *una casa grande, un divano comodo*."
+        },
+        {
+          "type": "table",
+          "title": "Deux familles d'adjectifs",
+          "headers": ["", "masc. sing.", "fém. sing.", "masc. plur.", "fém. plur."],
+          "rows": [
+            ["en -o", "nuovo", "nuova", "nuovi", "nuove"],
+            ["en -e", "grande", "grande", "grandi", "grandi"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Exemples d'accord",
+          "body": "un appartamento **moderno** → due appartamenti **moderni**\nuna cucina **piccola** → due cucine **piccole**\nun letto **grande** → due letti **grandi**\nuna camera **grande** → due camere **grandi**"
+        },
+        {
+          "type": "attention",
+          "body": "Un adjectif en **-e** a la même forme au masculin et au féminin : *una casa grande, un giardino grande*. Ne dis pas *grando* ou *granda* !"
+        },
+        {
+          "type": "rule",
+          "title": "Le verbe stare",
+          "body": "**stare** veut dire « se trouver, rester » et sert dans *Come stai?* (unité 1). Il est irrégulier."
+        },
+        { "type": "verb", "id": "stare-presente" },
+        {
+          "type": "vocab",
+          "title": "La maison",
+          "ids": ["appartamento", "camera", "cucina", "bagno", "soggiorno", "giardino", "balcone", "piano", "finestra", "porta", "bello", "brutto", "nuovo", "vecchio", "luminoso", "comodo", "moderno", "caro", "economico", "tranquillo"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u06-l1-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "La cucina è…",
+          "choices": ["piccolo", "piccola", "piccoli", "piccole"],
+          "answer": 1
+        },
+        {
+          "id": "u06-l1-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Le camere sono ___ (grande) e ___ (luminoso).",
+          "answers": [["grandi"], ["luminose"]]
+        },
+        {
+          "id": "u06-l1-e3",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["la cucina", "la cuisine"], ["il bagno", "la salle de bains"], ["il soggiorno", "le salon"], ["la camera da letto", "la chambre"], ["il balcone", "le balcon"]]
+        },
+        {
+          "id": "u06-l1-e4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Due appartamenti…",
+          "choices": ["moderno", "moderna", "moderni", "moderne"],
+          "answer": 2
+        },
+        {
+          "id": "u06-l1-e5",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "stare",
+          "tense": "presente",
+          "forms": ["sto", "stai", "sta", "stiamo", "state", "stanno"]
+        },
+        {
+          "id": "u06-l1-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Comment est l'appartement de Laura ?",
+          "audio": "Il mio appartamento è piccolo ma molto luminoso.",
+          "choices": ["Grand et lumineux", "Petit mais très lumineux", "Petit et sombre"],
+          "answer": 1
+        },
+        {
+          "id": "u06-l1-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "une maison neuve et confortable",
+          "answers": ["una casa nuova e comoda"],
+          "wordBank": ["una", "casa", "nuova", "e", "comoda", "nuovo", "comodo"]
+        },
+        {
+          "id": "u06-l1-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "La mia casa ha una cucina grande e due camere luminose.",
+          "translation": "Ma maison a une grande cuisine et deux chambres lumineuses."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u06-l1-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I giardini sono ___ (bello).",
+          "answers": [["belli"]]
+        },
+        {
+          "id": "u06-l1-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Le case di Venezia sono ___ (vecchio).",
+          "answers": [["vecchie"]]
+        },
+        {
+          "id": "u06-l1-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Il bagno è piccolo.",
+          "translation": "La salle de bains est petite."
+        },
+        {
+          "id": "u06-l1-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Un appartamento economico e tranquillo.",
+          "answers": ["Un appartement bon marché et calme.", "Un appartement pas cher et calme."]
+        }
+      ]
+    },
+    {
+      "id": "a1-u06-l2",
+      "title": "Di, a, da, in…",
+      "subtitle": "Les prépositions simples",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Les prépositions italiennes ressemblent aux françaises, mais elles ne s'emploient pas toujours de la même façon. Voici les principales."
+        },
+        {
+          "type": "table",
+          "title": "Les prépositions simples",
+          "headers": ["Prép.", "Sens", "Exemple"],
+          "rows": [
+            ["di", "de (origine, appartenance)", "Sono di Roma. Il libro di Marco."],
+            ["a", "à (ville, direction)", "Abito a Milano. Vado a casa."],
+            ["da", "de (provenance), chez", "Vengo da Parigi. Vado da Luca."],
+            ["in", "en, dans (pays, région, lieux)", "Abito in Italia. Sono in cucina."],
+            ["con", "avec", "Abito con mia sorella."],
+            ["su", "sur", "su un tavolo"],
+            ["per", "pour", "un regalo per te"],
+            ["tra / fra", "entre, dans (temps)", "tra la porta e la finestra ; tra due giorni"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Villes et pays",
+          "body": "**a** + ville : *a Roma, a Parigi*\n**in** + pays ou région : *in Italia, in Francia, in Toscana*\nAttention : *in Italia* = en Italie **et** « dans » l'Italie ; il n'y a pas de différence."
+        },
+        {
+          "type": "attention",
+          "body": "Avec les pièces et certains lieux, on utilise **in** sans article : **in cucina, in bagno, in camera, in giardino, in ufficio, in banca**. *Sono in cucina* = je suis dans la cuisine."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Mia madre è in cucina.", "fr": "Ma mère est dans la cuisine." },
+            { "it": "Vivo in Francia, a Marsiglia.", "fr": "Je vis en France, à Marseille." },
+            { "it": "Stasera vado da Giulia.", "fr": "Ce soir, je vais chez Giulia." },
+            { "it": "Il gatto dorme tra il divano e la finestra.", "fr": "Le chat dort entre le canapé et la fenêtre." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Les meubles",
+          "ids": ["letto", "tavolo", "sedia", "divano", "armadio", "lampada", "frigorifero", "specchio", "quadro"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u06-l2-e1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Abito ___ Francia, ___ Lione.",
+          "answers": [["in"], ["a"]],
+          "choices": ["in", "a", "di", "da"]
+        },
+        {
+          "id": "u06-l2-e2",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Je vais chez Marco : « Vado ___ Marco. »",
+          "choices": ["a", "da", "in", "di"],
+          "answer": 1
+        },
+        {
+          "id": "u06-l2-e3",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Papà è ___ giardino e la nonna è ___ cucina.",
+          "answers": [["in"], ["in"]]
+        },
+        {
+          "id": "u06-l2-e4",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["il letto", "le lit"], ["la sedia", "la chaise"], ["il divano", "le canapé"], ["l'armadio", "l'armoire"], ["lo specchio", "le miroir"]]
+        },
+        {
+          "id": "u06-l2-e5",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Il libro ___ Giulia è sul tavolo.",
+          "choices": ["da", "di", "a", "per"],
+          "answer": 1,
+          "explanation": "L'appartenance se dit avec di : il libro di Giulia."
+        },
+        {
+          "id": "u06-l2-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Où habite Ahmed ?",
+          "audio": "Ahmed abita in Belgio, a Bruxelles, con sua moglie.",
+          "choices": ["En Belgique, à Bruxelles, avec sa femme", "En France, à Lille, avec sa femme", "En Belgique, à Liège, seul"],
+          "answer": 0
+        },
+        {
+          "id": "u06-l2-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "J'habite avec mon frère.",
+          "answers": ["Abito con mio fratello.", "Io abito con mio fratello."],
+          "wordBank": ["Abito", "con", "mio", "fratello.", "il", "da"]
+        },
+        {
+          "id": "u06-l2-e8",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Parto ___ Roma e arrivo ___ Napoli.",
+          "answers": [["da"], ["a"]],
+          "translation": "Je pars de Rome et j'arrive à Naples."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u06-l2-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Questo regalo è ___ te!",
+          "answers": [["per"]]
+        },
+        {
+          "id": "u06-l2-h2",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "« Je suis de Paris » =",
+          "choices": ["Sono da Parigi.", "Sono di Parigi.", "Sono a Parigi."],
+          "answer": 1
+        },
+        {
+          "id": "u06-l2-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Sono in camera.",
+          "translation": "Je suis dans la chambre."
+        },
+        {
+          "id": "u06-l2-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Ils vivent en Italie, à Turin.",
+          "answers": ["Vivono in Italia, a Torino.", "Abitano in Italia, a Torino."]
+        }
+      ]
+    },
+    {
+      "id": "a1-u06-l3",
+      "title": "Dov'è il gatto?",
+      "subtitle": "Situer les objets, décrire son logement",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Dire où se trouve quelque chose",
+          "body": "**Dov'è…?** (singulier) / **Dove sono…?** (pluriel)\n**sopra** (sur, au-dessus) · **sotto** (sous) · **dietro** (derrière)\n**davanti a** (devant) · **vicino a** (près de) · **lontano da** (loin de)"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Dov'è il gatto? — È sotto il letto.", "fr": "Où est le chat ? — Il est sous le lit." },
+            { "it": "Le chiavi sono sopra il frigorifero.", "fr": "Les clés sont sur le frigo." },
+            { "it": "Il divano è davanti alla finestra.", "fr": "Le canapé est devant la fenêtre." },
+            { "it": "Abito vicino a Torino.", "fr": "J'habite près de Turin." }
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "Dans *davanti alla finestra*, **alla** = a + la. Ces contractions (préposition + article) sont le sujet de l'unité 7. Pour l'instant, retiens les expressions toutes faites."
+        },
+        {
+          "type": "dialogue",
+          "title": "Un nuovo appartamento",
+          "lines": [
+            { "who": "Marta", "it": "Allora, com'è il tuo nuovo appartamento?", "fr": "Alors, comment est ton nouvel appartement ?" },
+            { "who": "Karim", "it": "È bello! È al terzo piano, in un palazzo vecchio ma tranquillo.", "fr": "Il est beau ! Il est au troisième étage, dans un vieil immeuble mais calme." },
+            { "who": "Marta", "it": "Quante camere ci sono?", "fr": "Il y a combien de chambres ?" },
+            { "who": "Karim", "it": "Due camere, un bagno, una cucina piccola e un soggiorno con balcone.", "fr": "Deux chambres, une salle de bains, une petite cuisine et un salon avec balcon." },
+            { "who": "Marta", "it": "È caro?", "fr": "Il est cher ?" },
+            { "who": "Karim", "it": "No, è abbastanza economico, ma è lontano dal centro.", "fr": "Non, il est assez bon marché, mais il est loin du centre." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Mots de la leçon",
+          "ids": ["sopra", "sotto", "davanti", "dietro", "vicino", "lontano", "dove", "qui", "li"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u06-l3-e1",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["sopra", "sur"], ["sotto", "sous"], ["dietro", "derrière"], ["vicino a", "près de"], ["lontano da", "loin de"]]
+        },
+        {
+          "id": "u06-l3-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ il gatto? — ___ le chiavi?",
+          "answers": [["Dov'è", "dov'è", "Dove è"], ["Dove sono", "dove sono"]],
+          "choices": ["Dov'è", "Dove sono"],
+          "translation": "Où est le chat ? — Où sont les clés ?"
+        },
+        {
+          "id": "u06-l3-e3",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Où sont les clés ?",
+          "audio": "Le chiavi sono sotto il giornale, sul tavolo.",
+          "choices": ["Sous le journal, sur la table", "Sur le journal, sous la table", "Dans le tiroir"],
+          "answer": 0
+        },
+        {
+          "id": "u06-l3-e4",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. À quel étage habite Karim ?",
+          "audio": "Abito al terzo piano.",
+          "choices": ["au 2e", "au 3e", "au 4e"],
+          "answer": 1
+        },
+        {
+          "id": "u06-l3-e5",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Le chat est sous le lit.",
+          "answers": ["Il gatto è sotto il letto."],
+          "wordBank": ["Il", "gatto", "è", "sotto", "il", "letto.", "sopra"]
+        },
+        {
+          "id": "u06-l3-e6",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Abito", "vicino", "a", "Firenze"],
+          "translation": "J'habite près de Florence."
+        },
+        {
+          "id": "u06-l3-e7",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "L'appartement de Karim est « lontano dal centro ». Il est…",
+          "choices": ["dans le centre", "près du centre", "loin du centre"],
+          "answer": 2
+        },
+        {
+          "id": "u06-l3-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Il mio appartamento è al secondo piano. È piccolo ma luminoso.",
+          "translation": "Mon appartement est au deuxième étage. Il est petit mais lumineux."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u06-l3-h1",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Où sont les chaises ?",
+          "answers": ["Dove sono le sedie?"]
+        },
+        {
+          "id": "u06-l3-h2",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Il quadro è sopra il divano.",
+          "translation": "Le tableau est au-dessus du canapé."
+        },
+        {
+          "id": "u06-l3-h3",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "Le contraire de « vicino » est…",
+          "choices": ["sotto", "lontano", "dietro", "qui"],
+          "answer": 1
+        },
+        {
+          "id": "u06-l3-h4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Quante camere ___ nel tuo appartamento?",
+          "answers": [["ci sono"]],
+          "choices": ["c'è", "ci sono", "è"]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Adjectifs en -o : -o, -a, -i, -e (nuovo, nuova, nuovi, nuove) ; en -e : -e, -i (grande, grandi).",
+    "L'adjectif se place en général après le nom : una casa luminosa.",
+    "stare : sto, stai, sta, stiamo, state, stanno.",
+    "a + ville (a Roma) ; in + pays / région (in Italia) ; in + pièce (in cucina).",
+    "di = origine / appartenance ; da = provenance / chez ; con, su, per, tra / fra.",
+    "Situer : sopra, sotto, dietro, davanti a, vicino a, lontano da — Dov'è…? / Dove sono…?"
+  ],
+  "test": [
+    {
+      "id": "u06-t1",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Le finestre sono…",
+      "choices": ["grando", "grandi", "grande", "grandes"],
+      "answer": 1
+    },
+    {
+      "id": "u06-t2",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "una cucina ___ (moderno) e due bagni ___ (piccolo)",
+      "answers": [["moderna"], ["piccoli"]]
+    },
+    {
+      "id": "u06-t3",
+      "type": "conjugate",
+      "skill": "grammatica",
+      "points": 2,
+      "verb": "stare",
+      "tense": "presente",
+      "forms": ["sto", "stai", "sta", "stiamo", "state", "stanno"]
+    },
+    {
+      "id": "u06-t4",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Vivo ___ Spagna, ___ Madrid.",
+      "answers": [["in"], ["a"]]
+    },
+    {
+      "id": "u06-t5",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Stasera mangio ___ mia nonna.",
+      "choices": ["a", "da", "di", "in"],
+      "answer": 1
+    },
+    {
+      "id": "u06-t6",
+      "type": "match",
+      "skill": "lessico",
+      "pairs": [["l'armadio", "l'armoire"], ["il tavolo", "la table"], ["la finestra", "la fenêtre"], ["il piano", "l'étage"], ["il giardino", "le jardin"]]
+    },
+    {
+      "id": "u06-t7",
+      "type": "mcq",
+      "skill": "lessico",
+      "prompt": "Le contraire de « caro » est…",
+      "choices": ["vecchio", "economico", "brutto", "comodo"],
+      "answer": 1
+    },
+    {
+      "id": "u06-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Comment est la maison de Sofia ?",
+      "audio": "La casa di Sofia è vecchia ma molto bella, con un grande giardino.",
+      "choices": ["Neuve, avec un petit jardin", "Vieille mais très belle, avec un grand jardin", "Vieille et laide"],
+      "answer": 1
+    },
+    {
+      "id": "u06-t9",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Où est Paolo ?",
+      "audio": "Paolo è in bagno.",
+      "choices": ["dans la cuisine", "dans la salle de bains", "dans le jardin"],
+      "answer": 1
+    },
+    {
+      "id": "u06-t10",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Le chiavi sono sopra il tavolo.",
+      "translation": "Les clés sont sur la table."
+    },
+    {
+      "id": "u06-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Ma mère est dans la cuisine.",
+      "answers": ["Mia madre è in cucina.", "La mia mamma è in cucina.", "Mia mamma è in cucina."]
+    },
+    {
+      "id": "u06-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "L'appartement est petit mais lumineux.",
+      "answers": ["L'appartamento è piccolo ma luminoso."]
+    },
+    {
+      "id": "u06-t13",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Où est le chat ?",
+      "answers": ["Dov'è il gatto?", "Dove è il gatto?"]
+    },
+    {
+      "id": "u06-t14",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["Il", "libro", "di", "Marco", "è", "sotto", "la", "sedia"],
+      "translation": "Le livre de Marco est sous la chaise."
+    }
+  ]
+}

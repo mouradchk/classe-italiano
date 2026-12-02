@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Classe d'italiano</title>
+    <meta name="description" content="Apprendre l'italien comme à l'école : leçons, exercices, devoirs, contrôles et bulletin." />
+    <!-- Installation sur l'écran d'accueil (iPhone et Android) -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Italiano" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#FBF7EE" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14171C" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background-color: #fbf7ee;
+      }
+      @media (prefers-color-scheme: dark) {
+        html,
+        body {
+          background-color: #14171c;
+        }
+      }
+      body {
+        overflow: hidden;
+        /* Évite le zoom au double-tap et le rebond hors de l'app sur iPhone */
+        touch-action: manipulation;
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Active JavaScript pour utiliser l'application.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

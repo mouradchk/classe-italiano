@@ -1,0 +1,656 @@
+{
+  "id": "a1-u02",
+  "number": 2,
+  "title": "La famiglia",
+  "subtitle": "Genre, articles, avere, possessifs",
+  "emoji": "👨‍👩‍👧",
+  "objectives": [
+    "Reconnaître le genre et former le pluriel des noms",
+    "Utiliser les articles définis (il, lo, la, l', i, gli, le)",
+    "Conjuguer le verbe avere et dire son âge",
+    "Présenter sa famille avec les possessifs"
+  ],
+  "vocab": [
+    { "id": "famiglia", "it": "la famiglia", "fr": "la famille", "g": "f" },
+    { "id": "padre", "it": "il padre", "fr": "le père", "g": "m" },
+    { "id": "madre", "it": "la madre", "fr": "la mère", "g": "f" },
+    { "id": "papa", "it": "il papà", "fr": "papa", "g": "m" },
+    { "id": "mamma", "it": "la mamma", "fr": "maman", "g": "f" },
+    { "id": "genitori", "it": "i genitori", "fr": "les parents", "g": "m" },
+    { "id": "fratello", "it": "il fratello", "fr": "le frère", "g": "m" },
+    { "id": "sorella", "it": "la sorella", "fr": "la sœur", "g": "f" },
+    { "id": "figlio", "it": "il figlio", "fr": "le fils", "g": "m" },
+    { "id": "figlia", "it": "la figlia", "fr": "la fille (enfant)", "g": "f" },
+    { "id": "nonno", "it": "il nonno", "fr": "le grand-père", "g": "m" },
+    { "id": "nonna", "it": "la nonna", "fr": "la grand-mère", "g": "f" },
+    { "id": "zio", "it": "lo zio", "fr": "l'oncle", "g": "m" },
+    { "id": "zia", "it": "la zia", "fr": "la tante", "g": "f" },
+    { "id": "cugino", "it": "il cugino", "fr": "le cousin", "g": "m" },
+    { "id": "cugina", "it": "la cugina", "fr": "la cousine", "g": "f" },
+    { "id": "marito", "it": "il marito", "fr": "le mari", "g": "m" },
+    { "id": "moglie", "it": "la moglie", "fr": "la femme (épouse)", "g": "f" },
+    { "id": "ragazzo", "it": "il ragazzo", "fr": "le garçon / le petit ami", "g": "m" },
+    { "id": "ragazza", "it": "la ragazza", "fr": "la fille / la petite amie", "g": "f" },
+    { "id": "bambino", "it": "il bambino", "fr": "l'enfant (garçon)", "g": "m" },
+    { "id": "uomo", "it": "l'uomo", "fr": "l'homme", "g": "m" },
+    { "id": "donna", "it": "la donna", "fr": "la femme", "g": "f" },
+    { "id": "cane", "it": "il cane", "fr": "le chien", "g": "m" },
+    { "id": "gatto", "it": "il gatto", "fr": "le chat", "g": "m" },
+    { "id": "libro", "it": "il libro", "fr": "le livre", "g": "m" },
+    { "id": "casa", "it": "la casa", "fr": "la maison", "g": "f" },
+    { "id": "chiave", "it": "la chiave", "fr": "la clé", "g": "f" },
+    { "id": "studente-2", "it": "lo studente", "fr": "l'étudiant", "g": "m" },
+    { "id": "zaino", "it": "lo zaino", "fr": "le sac à dos / le cartable", "g": "m" },
+    { "id": "anno", "it": "l'anno", "fr": "l'année / l'an", "g": "m", "example": { "it": "Ho vent'anni.", "fr": "J'ai vingt ans." } },
+    { "id": "quanti-anni", "it": "quanti anni hai?", "fr": "quel âge as-tu ?" },
+    { "id": "sposato", "it": "sposato / sposata", "fr": "marié(e)" },
+    { "id": "figlio-unico", "it": "figlio unico / figlia unica", "fr": "fils unique / fille unique" },
+    { "id": "grande", "it": "grande", "fr": "grand(e)" },
+    { "id": "piccolo", "it": "piccolo / piccola", "fr": "petit(e)" },
+    { "id": "giovane", "it": "giovane", "fr": "jeune" },
+    { "id": "anziano", "it": "anziano / anziana", "fr": "âgé(e)" },
+    { "id": "simpatico", "it": "simpatico / simpatica", "fr": "sympathique" },
+    { "id": "e-congiunzione", "it": "e", "fr": "et" },
+    { "id": "ma", "it": "ma", "fr": "mais" },
+    { "id": "chi", "it": "chi?", "fr": "qui ?" }
+  ],
+  "verbs": [
+    {
+      "id": "avere-presente",
+      "inf": "avere",
+      "fr": "avoir",
+      "tense": "presente",
+      "forms": ["ho", "hai", "ha", "abbiamo", "avete", "hanno"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u02-l1",
+      "title": "Il, lo, la…",
+      "subtitle": "Le genre, le pluriel et les articles définis",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "En italien, comme en français, chaque nom est **masculin** ou **féminin**. Bonne nouvelle : la **terminaison** donne presque toujours la réponse."
+        },
+        {
+          "type": "table",
+          "title": "Genre et pluriel des noms",
+          "headers": ["Singulier", "Pluriel", "Exemple"],
+          "rows": [
+            ["-o (masculin)", "-i", "libro → libri"],
+            ["-a (féminin)", "-e", "casa → case"],
+            ["-e (masc. ou fém.)", "-i", "padre → padri, chiave → chiavi"]
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "Les noms en **-e** peuvent être masculins (*il padre, il cane*) ou féminins (*la madre, la chiave*) : il faut les apprendre **avec leur article**. Et les mots terminés par un accent ne changent pas au pluriel : *il papà → i papà, la città → le città*."
+        },
+        {
+          "type": "table",
+          "title": "Les articles définis",
+          "headers": ["", "Singulier", "Pluriel", "Devant…"],
+          "rows": [
+            ["masc.", "il", "i", "la plupart des consonnes : il libro, i libri"],
+            ["masc.", "lo", "gli", "s + consonne, z, gn, ps, y : lo zaino, gli zaini"],
+            ["masc.", "l'", "gli", "une voyelle : l'anno, gli anni"],
+            ["fém.", "la", "le", "une consonne : la casa, le case"],
+            ["fém.", "l'", "le", "une voyelle : l'amica, le amiche"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Comment choisir ?",
+          "body": "1. Masculin ou féminin ?\n2. Regarde la **première lettre** du mot qui suit l'article.\n*il ragazzo* mais *lo studente* (s + consonne), *lo zio* (z), *l'uomo* (voyelle)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "il gatto, i gatti", "fr": "le chat, les chats" },
+            { "it": "lo zio, gli zii", "fr": "l'oncle, les oncles" },
+            { "it": "l'amico, gli amici", "fr": "l'ami, les amis" },
+            { "it": "la ragazza, le ragazze", "fr": "la fille, les filles" },
+            { "it": "l'uomo, gli uomini", "fr": "l'homme, les hommes (irrégulier !)" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Mots de la leçon",
+          "ids": ["libro", "casa", "chiave", "cane", "gatto", "zaino", "studente-2", "uomo", "donna", "ragazzo", "ragazza", "bambino", "anno"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u02-l1-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Quel est l'article de « zaino » ?",
+          "choices": ["il", "lo", "la", "l'"],
+          "answer": 1,
+          "explanation": "« zaino » commence par z : on dit « lo zaino »."
+        },
+        {
+          "id": "u02-l1-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ libro e ___ casa.",
+          "answers": [["il", "Il"], ["la"]],
+          "choices": ["il", "lo", "la", "le"]
+        },
+        {
+          "id": "u02-l1-e3",
+          "type": "match",
+          "skill": "grammatica",
+          "instruction": "Associe chaque singulier à son pluriel.",
+          "pairs": [["il gatto", "i gatti"], ["lo studente", "gli studenti"], ["la ragazza", "le ragazze"], ["l'anno", "gli anni"], ["la chiave", "le chiavi"]]
+        },
+        {
+          "id": "u02-l1-e4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Le pluriel de « il cane » est…",
+          "choices": ["i cane", "i cani", "le cane", "gli cani"],
+          "answer": 1,
+          "explanation": "Les noms masculins en -e font leur pluriel en -i : i cani."
+        },
+        {
+          "id": "u02-l1-e5",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ uomo e ___ donna.",
+          "answers": [["l'", "L'"], ["la"]],
+          "translation": "L'homme et la femme."
+        },
+        {
+          "id": "u02-l1-e6",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "les oncles et les amis",
+          "answers": ["gli zii e gli amici"],
+          "wordBank": ["gli", "zii", "e", "gli", "amici", "i", "le"]
+        },
+        {
+          "id": "u02-l1-e7",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Singulier ou pluriel ?",
+          "audio": "le chiavi",
+          "choices": ["singulier", "pluriel"],
+          "answer": 1
+        },
+        {
+          "id": "u02-l1-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "il libro, lo zaino, l'amico, gli amici, la casa, le case",
+          "translation": "Répète en faisant bien sonner les voyelles finales."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u02-l1-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ studenti",
+          "answers": [["gli", "Gli"]],
+          "choices": ["i", "gli", "le"]
+        },
+        {
+          "id": "u02-l1-h2",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Quel mot est féminin ?",
+          "choices": ["il padre", "il cane", "la chiave", "il libro"],
+          "answer": 2
+        },
+        {
+          "id": "u02-l1-h3",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "les maisons",
+          "answers": ["le case"]
+        },
+        {
+          "id": "u02-l1-h4",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "gli zaini",
+          "translation": "les sacs à dos"
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l2",
+      "title": "Ho un fratello",
+      "subtitle": "Le verbe avere et la famille",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Le verbe **avere** (avoir) est le deuxième verbe le plus important. Comme *essere*, il est irrégulier."
+        },
+        { "type": "verb", "id": "avere-presente" },
+        {
+          "type": "attention",
+          "body": "Le **h** de *ho, hai, ha, hanno* ne se prononce pas : *ho* se dit « o ». Il sert seulement à distinguer *ho* (j'ai) de *o* (ou), *ha* (il a) de *a* (à)."
+        },
+        {
+          "type": "rule",
+          "title": "Un, una",
+          "body": "Pour dire « un / une » : **un** devant un nom masculin, **una** devant un nom féminin.\n**Ho un fratello e una sorella.** = J'ai un frère et une sœur.\n(On verra les autres formes dans l'unité 4.)"
+        },
+        {
+          "type": "dialogue",
+          "title": "Hai fratelli?",
+          "lines": [
+            { "who": "Sara", "it": "Hai fratelli?", "fr": "Tu as des frères et sœurs ?" },
+            { "who": "Tom", "it": "Sì, ho un fratello e una sorella. E tu?", "fr": "Oui, j'ai un frère et une sœur. Et toi ?" },
+            { "who": "Sara", "it": "Io no, sono figlia unica. Ma ho un cane!", "fr": "Moi non, je suis fille unique. Mais j'ai un chien !" },
+            { "who": "Tom", "it": "Che bello! Come si chiama?", "fr": "Super ! Comment il s'appelle ?" },
+            { "who": "Sara", "it": "Si chiama Pippo.", "fr": "Il s'appelle Pippo." }
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "**Hai fratelli?** veut dire « As-tu des frères et sœurs ? » : en italien, on n'a pas besoin de « des » dans les questions générales. Et *i fratelli* peut signifier « les frères » ou « les frères et sœurs »."
+        },
+        {
+          "type": "vocab",
+          "title": "La famille",
+          "ids": ["famiglia", "padre", "madre", "papa", "mamma", "genitori", "fratello", "sorella", "figlio", "figlia", "nonno", "nonna", "zio", "zia", "cugino", "cugina", "marito", "moglie", "figlio-unico", "sposato", "chi"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u02-l2-e1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "avere",
+          "tense": "presente",
+          "forms": ["ho", "hai", "ha", "abbiamo", "avete", "hanno"]
+        },
+        {
+          "id": "u02-l2-e2",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["il padre", "le père"], ["la sorella", "la sœur"], ["lo zio", "l'oncle"], ["la nonna", "la grand-mère"], ["il cugino", "le cousin"]]
+        },
+        {
+          "id": "u02-l2-e3",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Io ___ un fratello. Marco ___ due sorelle.",
+          "answers": [["ho"], ["ha"]],
+          "translation": "J'ai un frère. Marco a deux sœurs."
+        },
+        {
+          "id": "u02-l2-e4",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "Le père de ton père, c'est…",
+          "choices": ["lo zio", "il nonno", "il cugino", "il fratello"],
+          "answer": 1
+        },
+        {
+          "id": "u02-l2-e5",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "J'ai un frère et une sœur.",
+          "answers": ["Ho un fratello e una sorella.", "Io ho un fratello e una sorella."],
+          "wordBank": ["Ho", "un", "fratello", "e", "una", "sorella.", "uno", "sono"]
+        },
+        {
+          "id": "u02-l2-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Qu'est-ce que Sara a ?",
+          "audio": "Sono figlia unica, ma ho un cane e due gatti.",
+          "choices": ["Un frère et un chien", "Un chien et deux chats", "Deux chiens et un chat"],
+          "answer": 1
+        },
+        {
+          "id": "u02-l2-e7",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Voi ___ un gatto? — No, ___ un cane.",
+          "answers": [["avete"], ["abbiamo"]],
+          "translation": "Vous avez un chat ? — Non, nous avons un chien."
+        },
+        {
+          "id": "u02-l2-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Ho un fratello e una sorella. Non ho cani.",
+          "translation": "J'ai un frère et une sœur. Je n'ai pas de chiens."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u02-l2-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I miei nonni ___ un gatto.",
+          "answers": [["hanno"]],
+          "translation": "Mes grands-parents ont un chat."
+        },
+        {
+          "id": "u02-l2-h2",
+          "type": "translate",
+          "skill": "lessico",
+          "direction": "it-fr",
+          "source": "la moglie e il marito",
+          "answers": ["la femme et le mari", "l'épouse et le mari"]
+        },
+        {
+          "id": "u02-l2-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Hai fratelli?",
+          "translation": "As-tu des frères et sœurs ?"
+        },
+        {
+          "id": "u02-l2-h4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Quelle phrase est correcte ?",
+          "choices": ["Lei a un cane.", "Lei ha un cane.", "Lei hai un cane."],
+          "answer": 1,
+          "explanation": "« ha » (il/elle a) s'écrit avec un h ; « a » est la préposition « à »."
+        },
+        {
+          "id": "u02-l2-h5",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Sono", "figlia", "unica"],
+          "translation": "Je suis fille unique."
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l3",
+      "title": "La mia famiglia",
+      "subtitle": "Les possessifs et l'âge",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "En italien, le possessif s'accorde avec l'**objet possédé** (comme en français) et il est en général précédé de l'**article** : *il mio libro* = mon livre (littéralement « le mon livre »)."
+        },
+        {
+          "type": "table",
+          "title": "Les possessifs",
+          "headers": ["", "masc. sing.", "fém. sing.", "masc. plur.", "fém. plur."],
+          "rows": [
+            ["mon", "il mio", "la mia", "i miei", "le mie"],
+            ["ton", "il tuo", "la tua", "i tuoi", "le tue"],
+            ["son", "il suo", "la sua", "i suoi", "le sue"],
+            ["notre", "il nostro", "la nostra", "i nostri", "le nostre"],
+            ["votre", "il vostro", "la vostra", "i vostri", "le vostre"],
+            ["leur", "il loro", "la loro", "i loro", "le loro"]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "La règle de la famille",
+          "body": "Avec un nom de famille **au singulier**, on **supprime l'article** : **mio padre, mia sorella, tuo zio**.\nMais on le garde au **pluriel** (*i miei fratelli*), avec **loro** (*la loro madre*) et avec *mamma, papà* (*la mia mamma*)."
+        },
+        {
+          "type": "attention",
+          "body": "**suo / sua** veut dire « son / sa » **et** « votre » (vouvoiement). *Suo* s'accorde avec l'objet, pas avec le possesseur : *Marco e sua sorella*, *Giulia e suo fratello*."
+        },
+        {
+          "type": "rule",
+          "title": "Dire son âge",
+          "body": "On utilise **avere** (comme en français) : **Quanti anni hai? — Ho diciotto anni.**\n1 uno · 2 due · 3 tre · 4 quattro · 5 cinque · 6 sei · 7 sette · 8 otto · 9 nove · 10 dieci\n11 undici · 12 dodici · 13 tredici · 14 quattordici · 15 quindici · 16 sedici · 17 diciassette · 18 diciotto · 19 diciannove · 20 venti"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Mia madre si chiama Anna.", "fr": "Ma mère s'appelle Anna." },
+            { "it": "I miei nonni sono italiani.", "fr": "Mes grands-parents sont italiens." },
+            { "it": "Mio fratello ha quindici anni.", "fr": "Mon frère a quinze ans." },
+            { "it": "La loro casa è grande.", "fr": "Leur maison est grande." },
+            { "it": "Quanti anni ha Sua figlia?", "fr": "Quel âge a votre fille ?" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Pour décrire",
+          "ids": ["quanti-anni", "grande", "piccolo", "giovane", "anziano", "simpatico", "e-congiunzione", "ma"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u02-l3-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "« Ma sœur » se dit…",
+          "choices": ["la mia sorella", "mia sorella", "mio sorella", "la mio sorella"],
+          "answer": 1,
+          "explanation": "Nom de famille au singulier : pas d'article. « sorella » est féminin : mia."
+        },
+        {
+          "id": "u02-l3-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ fratelli sono simpatici.",
+          "answers": [["I miei", "i miei"]],
+          "choices": ["Miei", "I miei", "Le mie", "Mio"],
+          "translation": "Mes frères sont sympathiques."
+        },
+        {
+          "id": "u02-l3-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Giulia e ___ fratello.",
+          "choices": ["sua", "suo", "la sua", "il suo"],
+          "answer": 1,
+          "explanation": "« suo » s'accorde avec « fratello » (masculin), pas avec Giulia."
+        },
+        {
+          "id": "u02-l3-e4",
+          "type": "match",
+          "skill": "lessico",
+          "instruction": "Associe les nombres.",
+          "pairs": [["tre", "3"], ["sette", "7"], ["dodici", "12"], ["quindici", "15"], ["diciotto", "18"], ["venti", "20"]]
+        },
+        {
+          "id": "u02-l3-e5",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Quanti ___ hai? — ___ venti anni.",
+          "answers": [["anni"], ["Ho", "ho"]],
+          "translation": "Quel âge as-tu ? — J'ai vingt ans."
+        },
+        {
+          "id": "u02-l3-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Quel âge a Luca ?",
+          "audio": "Mi chiamo Luca e ho sedici anni.",
+          "choices": ["6 ans", "16 ans", "17 ans", "13 ans"],
+          "answer": 1
+        },
+        {
+          "id": "u02-l3-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Ma mère s'appelle Anna.",
+          "answers": ["Mia madre si chiama Anna.", "La mia mamma si chiama Anna.", "Mia mamma si chiama Anna."]
+        },
+        {
+          "id": "u02-l3-e8",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["La", "loro", "casa", "è", "piccola"],
+          "translation": "Leur maison est petite."
+        },
+        {
+          "id": "u02-l3-e9",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Nella mia famiglia siamo in quattro: mio padre, mia madre, mio fratello e io.",
+          "translation": "Dans ma famille, nous sommes quatre : mon père, ma mère, mon frère et moi."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u02-l3-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ zia è giovane.",
+          "answers": [["Mia", "mia"]],
+          "translation": "Ma tante est jeune."
+        },
+        {
+          "id": "u02-l3-h2",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Ho diciannove anni.",
+          "translation": "J'ai dix-neuf ans."
+        },
+        {
+          "id": "u02-l3-h3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "« Leurs enfants » se dit…",
+          "choices": ["loro figli", "i loro figli", "i suoi figli", "le loro figli"],
+          "answer": 1,
+          "explanation": "« loro » garde toujours l'article."
+        },
+        {
+          "id": "u02-l3-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "I miei nonni sono anziani ma simpatici.",
+          "answers": ["Mes grands-parents sont âgés mais sympathiques.", "Mes grands-parents sont vieux mais sympathiques.", "Mes grands-parents sont âgés mais sympas."]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Noms : -o (masc.) → -i ; -a (fém.) → -e ; -e (masc. ou fém.) → -i. Mots accentués invariables.",
+    "Articles : il / i ; lo / gli (s + consonne, z, gn, ps) ; l' / gli (voyelle) ; la / le ; l' / le.",
+    "avere : ho, hai, ha, abbiamo, avete, hanno — le h ne se prononce pas.",
+    "Âge : Quanti anni hai? — Ho 18 anni (avec avere).",
+    "Possessifs avec article : il mio libro, la tua casa, i suoi amici.",
+    "Famille au singulier : pas d'article (mio padre, sua sorella), sauf avec loro, mamma, papà et au pluriel."
+  ],
+  "test": [
+    {
+      "id": "u02-t1",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "___ zio di Marco è simpatico.",
+      "choices": ["Il", "Lo", "La", "L'"],
+      "answer": 1
+    },
+    {
+      "id": "u02-t2",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "un libro, due ___ ; una casa, due ___",
+      "answers": [["libri"], ["case"]]
+    },
+    {
+      "id": "u02-t3",
+      "type": "conjugate",
+      "skill": "grammatica",
+      "points": 2,
+      "verb": "avere",
+      "tense": "presente",
+      "forms": ["ho", "hai", "ha", "abbiamo", "avete", "hanno"]
+    },
+    {
+      "id": "u02-t4",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Le pluriel de « l'amico » est…",
+      "choices": ["i amici", "le amiche", "gli amici", "gli amico"],
+      "answer": 2
+    },
+    {
+      "id": "u02-t5",
+      "type": "match",
+      "skill": "lessico",
+      "pairs": [["la moglie", "l'épouse"], ["il figlio", "le fils"], ["la zia", "la tante"], ["i genitori", "les parents"], ["la cugina", "la cousine"]]
+    },
+    {
+      "id": "u02-t6",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Quelle phrase est correcte ?",
+      "choices": ["La mia madre è italiana.", "Mia madre è italiana.", "Mio madre è italiana."],
+      "answer": 1
+    },
+    {
+      "id": "u02-t7",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Anna e ___ fratelli abitano a Roma.",
+      "answers": [["i suoi"]],
+      "choices": ["suoi", "i suoi", "i loro", "sue"],
+      "translation": "Anna et ses frères habitent à Rome."
+    },
+    {
+      "id": "u02-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Combien de frères et sœurs a Paolo ?",
+      "audio": "Io sono Paolo. Ho due sorelle e un fratello.",
+      "choices": ["Deux", "Trois", "Quatre"],
+      "answer": 1
+    },
+    {
+      "id": "u02-t9",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Mia nonna ha due gatti.",
+      "translation": "Ma grand-mère a deux chats."
+    },
+    {
+      "id": "u02-t10",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Quel âge a Giulia ?",
+      "audio": "Giulia ha quattordici anni.",
+      "choices": ["4 ans", "14 ans", "40 ans"],
+      "answer": 1
+    },
+    {
+      "id": "u02-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Quel âge as-tu ?",
+      "answers": ["Quanti anni hai?"]
+    },
+    {
+      "id": "u02-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Nous avons un chien et deux chats.",
+      "answers": ["Abbiamo un cane e due gatti.", "Noi abbiamo un cane e due gatti."]
+    },
+    {
+      "id": "u02-t13",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Mon frère a dix-sept ans.",
+      "answers": ["Mio fratello ha diciassette anni.", "Mio fratello ha 17 anni."]
+    },
+    {
+      "id": "u02-t14",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["I", "miei", "genitori", "sono", "giovani"],
+      "translation": "Mes parents sont jeunes."
+    }
+  ]
+}

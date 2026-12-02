@@ -1,0 +1,634 @@
+{
+  "id": "a1-u04",
+  "number": 4,
+  "title": "Al bar",
+  "subtitle": "Verbes en -are, articles indéfinis, commander",
+  "emoji": "☕",
+  "objectives": [
+    "Conjuguer les verbes réguliers en -are au présent",
+    "Utiliser les articles indéfinis (un, uno, una, un')",
+    "Commander au bar et demander l'addition",
+    "Parler de ce que l'on mange et boit"
+  ],
+  "vocab": [
+    { "id": "bar", "it": "il bar", "fr": "le café (le lieu)", "g": "m" },
+    { "id": "caffe", "it": "il caffè", "fr": "le café (expresso)", "g": "m" },
+    { "id": "cappuccino", "it": "il cappuccino", "fr": "le cappuccino", "g": "m" },
+    { "id": "te", "it": "il tè", "fr": "le thé", "g": "m" },
+    { "id": "acqua", "it": "l'acqua", "fr": "l'eau", "g": "f" },
+    { "id": "succo", "it": "il succo d'arancia", "fr": "le jus d'orange", "g": "m" },
+    { "id": "birra", "it": "la birra", "fr": "la bière", "g": "f" },
+    { "id": "vino", "it": "il vino", "fr": "le vin", "g": "m" },
+    { "id": "cornetto", "it": "il cornetto", "fr": "le croissant", "g": "m" },
+    { "id": "panino", "it": "il panino", "fr": "le sandwich", "g": "m" },
+    { "id": "tramezzino", "it": "il tramezzino", "fr": "le sandwich triangle (pain de mie)", "g": "m" },
+    { "id": "pizzetta", "it": "la pizzetta", "fr": "la petite pizza", "g": "f" },
+    { "id": "spremuta", "it": "la spremuta", "fr": "le jus pressé", "g": "f" },
+    { "id": "zucchero", "it": "lo zucchero", "fr": "le sucre", "g": "m" },
+    { "id": "latte", "it": "il latte", "fr": "le lait", "g": "m" },
+    { "id": "gelato", "it": "il gelato", "fr": "la glace", "g": "m" },
+    { "id": "cameriere", "it": "il cameriere", "fr": "le serveur", "g": "m" },
+    { "id": "scontrino", "it": "lo scontrino", "fr": "le ticket de caisse", "g": "m" },
+    { "id": "conto", "it": "il conto", "fr": "l'addition", "g": "m" },
+    { "id": "vorrei", "it": "vorrei", "fr": "je voudrais" },
+    { "id": "prendo", "it": "prendo", "fr": "je prends" },
+    { "id": "quanto-costa", "it": "quanto costa?", "fr": "combien ça coûte ?" },
+    { "id": "quant-e", "it": "quant'è?", "fr": "c'est combien ? (au total)" },
+    { "id": "euro", "it": "l'euro", "fr": "l'euro", "g": "m" },
+    { "id": "ecco", "it": "ecco", "fr": "voici / voilà" },
+    { "id": "altro", "it": "altro?", "fr": "autre chose ?" },
+    { "id": "basta-cosi", "it": "basta così", "fr": "ce sera tout" },
+    { "id": "parlare", "it": "parlare", "fr": "parler" },
+    { "id": "abitare", "it": "abitare", "fr": "habiter" },
+    { "id": "lavorare", "it": "lavorare", "fr": "travailler" },
+    { "id": "studiare", "it": "studiare", "fr": "étudier" },
+    { "id": "mangiare", "it": "mangiare", "fr": "manger" },
+    { "id": "comprare", "it": "comprare", "fr": "acheter" },
+    { "id": "ascoltare", "it": "ascoltare", "fr": "écouter" },
+    { "id": "aspettare", "it": "aspettare", "fr": "attendre" },
+    { "id": "cercare", "it": "cercare", "fr": "chercher" },
+    { "id": "pagare", "it": "pagare", "fr": "payer" },
+    { "id": "arrivare", "it": "arrivare", "fr": "arriver" },
+    { "id": "sempre", "it": "sempre", "fr": "toujours" },
+    { "id": "spesso", "it": "spesso", "fr": "souvent" },
+    { "id": "mai", "it": "non… mai", "fr": "ne… jamais" }
+  ],
+  "verbs": [
+    {
+      "id": "parlare-presente",
+      "inf": "parlare",
+      "fr": "parler",
+      "tense": "presente",
+      "forms": ["parlo", "parli", "parla", "parliamo", "parlate", "parlano"]
+    },
+    {
+      "id": "mangiare-presente",
+      "inf": "mangiare",
+      "fr": "manger",
+      "tense": "presente",
+      "forms": ["mangio", "mangi", "mangia", "mangiamo", "mangiate", "mangiano"]
+    },
+    {
+      "id": "pagare-presente",
+      "inf": "pagare",
+      "fr": "payer",
+      "tense": "presente",
+      "forms": ["pago", "paghi", "paga", "paghiamo", "pagate", "pagano"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u04-l1",
+      "title": "Parlo italiano!",
+      "subtitle": "Les verbes réguliers en -are",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "La plupart des verbes italiens sont **réguliers**. Le groupe le plus grand finit en **-are** (comme nos verbes en -er). On enlève **-are** et on ajoute les terminaisons."
+        },
+        { "type": "verb", "id": "parlare-presente" },
+        {
+          "type": "rule",
+          "title": "Les terminaisons en -are",
+          "body": "**-o, -i, -a, -iamo, -ate, -ano**\nabit-are → **abito, abiti, abita, abitiamo, abitate, abitano**"
+        },
+        {
+          "type": "attention",
+          "body": "À la 3e personne du pluriel, l'accent tonique **ne tombe pas** sur la terminaison : *PAR-la-no, A-bi-ta-no*. Ne dis pas « parlaaano » !"
+        },
+        {
+          "type": "rule",
+          "title": "Petites particularités",
+          "body": "Verbes en **-iare** : un seul *i* à *tu* et *noi* : **mangi, mangiamo** ; **studi, studiamo**.\nVerbes en **-care / -gare** : on ajoute un **h** pour garder le son dur : **cerchi, cerchiamo** ; **paghi, paghiamo**."
+        },
+        { "type": "verb", "id": "mangiare-presente" },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Abito a Lione, ma lavoro a Ginevra.", "fr": "J'habite à Lyon, mais je travaille à Genève." },
+            { "it": "Parli francese?", "fr": "Tu parles français ?" },
+            { "it": "Studiamo l'italiano.", "fr": "Nous étudions l'italien." },
+            { "it": "Non mangio mai la carne.", "fr": "Je ne mange jamais de viande." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Verbes de la leçon",
+          "ids": ["parlare", "abitare", "lavorare", "studiare", "mangiare", "comprare", "ascoltare", "aspettare", "cercare", "pagare", "arrivare", "sempre", "spesso", "mai"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u04-l1-e1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "abitare",
+          "tense": "presente",
+          "forms": ["abito", "abiti", "abita", "abitiamo", "abitate", "abitano"]
+        },
+        {
+          "id": "u04-l1-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Tu ___ inglese? — Sì, e ___ anche spagnolo.",
+          "answers": [["parli"], ["parlo"]],
+          "translation": "Tu parles anglais ? — Oui, et je parle aussi espagnol."
+        },
+        {
+          "id": "u04-l1-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Tu ___ (mangiare) la pizza.",
+          "choices": ["mangii", "mangi", "mangia", "manghi"],
+          "answer": 1,
+          "explanation": "Verbes en -iare : un seul i → mangi."
+        },
+        {
+          "id": "u04-l1-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Noi ___ (studiare) a Bologna.",
+          "answers": [["studiamo"]]
+        },
+        {
+          "id": "u04-l1-e5",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Tu ___ (pagare) il caffè.",
+          "choices": ["pagi", "paghi", "paga", "pagii"],
+          "answer": 1,
+          "explanation": "On ajoute un h pour garder le son « g » dur : paghi."
+        },
+        {
+          "id": "u04-l1-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Où travaille Elena ?",
+          "audio": "Elena abita a Torino ma lavora a Milano.",
+          "choices": ["à Turin", "à Milan", "à Rome"],
+          "answer": 1
+        },
+        {
+          "id": "u04-l1-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Ils habitent à Naples.",
+          "answers": ["Abitano a Napoli.", "Loro abitano a Napoli."],
+          "wordBank": ["Abitano", "a", "Napoli.", "in", "abita"]
+        },
+        {
+          "id": "u04-l1-e8",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Je ne mange jamais de gâteau.",
+          "answers": ["Non mangio mai la torta.", "Non mangio mai torta.", "Non mangio mai dolci.", "Io non mangio mai la torta."],
+          "wordBank": ["Non", "mangio", "mai", "la", "torta.", "mangi", "sempre"]
+        },
+        {
+          "id": "u04-l1-e9",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Abito a Parigi, lavoro in una banca e studio l'italiano.",
+          "translation": "J'habite à Paris, je travaille dans une banque et j'étudie l'italien."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u04-l1-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Voi ___ (ascoltare) la musica.",
+          "answers": [["ascoltate"]]
+        },
+        {
+          "id": "u04-l1-h2",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "cercare",
+          "tense": "presente",
+          "persons": [0, 1, 3],
+          "forms": ["cerco", "cerchi", "cerca", "cerchiamo", "cercate", "cercano"]
+        },
+        {
+          "id": "u04-l1-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Lavorano sempre il sabato.",
+          "translation": "Ils travaillent toujours le samedi."
+        },
+        {
+          "id": "u04-l1-h4",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Aspetto un amico.",
+          "answers": ["J'attends un ami."]
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l2",
+      "title": "Un caffè, per favore",
+      "subtitle": "Les articles indéfinis",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Tu connais déjà **un** et **una** (unité 2). Comme pour les articles définis, la forme dépend de la **première lettre** du mot suivant."
+        },
+        {
+          "type": "table",
+          "title": "Les articles indéfinis",
+          "headers": ["Genre", "Article", "Devant…", "Exemple"],
+          "rows": [
+            ["masc.", "un", "consonne ou voyelle", "un caffè, un amico"],
+            ["masc.", "uno", "s + consonne, z, gn, ps", "uno zucchero, uno studente"],
+            ["fém.", "una", "consonne", "una birra"],
+            ["fém.", "un'", "voyelle", "un'acqua, un'amica"]
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "**un amico** (masculin) s'écrit **sans apostrophe**, mais **un'amica** (féminin) **avec**. C'est une faute très fréquente, même chez les Italiens !"
+        },
+        {
+          "type": "rule",
+          "title": "Lien avec il / lo / la",
+          "body": "C'est le même système :\n**il** caffè → **un** caffè\n**lo** studente → **uno** studente\n**la** birra → **una** birra\n**l'**amica → **un'**amica"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Un cappuccino e un cornetto, per favore.", "fr": "Un cappuccino et un croissant, s'il vous plaît." },
+            { "it": "Vorrei uno spuntino.", "fr": "Je voudrais un en-cas." },
+            { "it": "Una spremuta d'arancia, grazie.", "fr": "Un jus d'orange pressé, merci." },
+            { "it": "Ho un'idea!", "fr": "J'ai une idée !" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Au bar",
+          "ids": ["bar", "caffe", "cappuccino", "te", "acqua", "succo", "spremuta", "birra", "vino", "cornetto", "panino", "tramezzino", "pizzetta", "zucchero", "latte", "gelato"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u04-l2-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "___ studente",
+          "choices": ["un", "uno", "una", "un'"],
+          "answer": 1
+        },
+        {
+          "id": "u04-l2-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ caffè e ___ acqua, per favore.",
+          "answers": [["un", "Un"], ["un'"]],
+          "choices": ["un", "uno", "una", "un'"]
+        },
+        {
+          "id": "u04-l2-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Quelle forme est correcte ?",
+          "choices": ["un'amico", "un amico", "uno amico"],
+          "answer": 1,
+          "explanation": "Au masculin, jamais d'apostrophe : un amico."
+        },
+        {
+          "id": "u04-l2-e4",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["il cornetto", "le croissant"], ["la spremuta", "le jus pressé"], ["lo zucchero", "le sucre"], ["il latte", "le lait"], ["il panino", "le sandwich"]]
+        },
+        {
+          "id": "u04-l2-e5",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Vorrei ___ birra e ___ panino.",
+          "answers": [["una"], ["un"]],
+          "translation": "Je voudrais une bière et un sandwich."
+        },
+        {
+          "id": "u04-l2-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Que commande Luca ?",
+          "audio": "Per me un tè al limone e una pizzetta.",
+          "choices": ["un café et une pizza", "un thé citron et une petite pizza", "un thé et un croissant"],
+          "answer": 1
+        },
+        {
+          "id": "u04-l2-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "un cappuccino et un croissant",
+          "answers": ["un cappuccino e un cornetto"],
+          "wordBank": ["un", "cappuccino", "e", "un", "cornetto", "uno", "una"]
+        },
+        {
+          "id": "u04-l2-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Buongiorno! Un cappuccino e un cornetto, per favore.",
+          "translation": "Bonjour ! Un cappuccino et un croissant, s'il vous plaît."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u04-l2-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Ho ___ amica a Roma.",
+          "answers": [["un'"]]
+        },
+        {
+          "id": "u04-l2-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "C'è ___ zaino sulla sedia.",
+          "answers": [["uno"]],
+          "translation": "Il y a un sac à dos sur la chaise."
+        },
+        {
+          "id": "u04-l2-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Un gelato, per favore.",
+          "translation": "Une glace, s'il vous plaît."
+        },
+        {
+          "id": "u04-l2-h4",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "« il succo d'arancia » est…",
+          "choices": ["une orange", "un jus d'orange", "une glace à l'orange"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l3",
+      "title": "Il conto, per favore",
+      "subtitle": "Commander et payer",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Au bar italien, on boit souvent son café **debout au comptoir** (*al banco*). Dans beaucoup de bars, on paie d'abord à la caisse, puis on donne le **scontrino** (ticket) au barman."
+        },
+        {
+          "type": "dialogue",
+          "title": "Al bar",
+          "lines": [
+            { "who": "Barista", "it": "Buongiorno! Cosa prende?", "fr": "Bonjour ! Qu'est-ce que vous prenez ?" },
+            { "who": "Cliente", "it": "Vorrei un caffè e un cornetto alla crema.", "fr": "Je voudrais un café et un croissant à la crème." },
+            { "who": "Barista", "it": "Ecco a Lei. Altro?", "fr": "Voilà. Autre chose ?" },
+            { "who": "Cliente", "it": "No, basta così, grazie. Quant'è?", "fr": "Non, ce sera tout, merci. C'est combien ?" },
+            { "who": "Barista", "it": "Due euro e cinquanta.", "fr": "Deux euros cinquante." },
+            { "who": "Cliente", "it": "Ecco. Buona giornata!", "fr": "Voilà. Bonne journée !" }
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Commander poliment",
+          "body": "**Vorrei…** (je voudrais) est la formule la plus polie.\n**Prendo…** (je prends) est aussi très courant.\n**Per me…** (pour moi…) quand on commande à plusieurs.\nPour payer : **Quant'è?** ou **Il conto, per favore.**"
+        },
+        {
+          "type": "attention",
+          "body": "En Italie, **un caffè** = un expresso ! Si tu veux un café allongé, demande **un caffè americano** ou **un caffè lungo**. Et le cappuccino se boit plutôt le matin."
+        },
+        {
+          "type": "rule",
+          "title": "Les prix",
+          "body": "**Quanto costa il panino? — Costa quattro euro.**\n**Quanto costano i cornetti? — Costano un euro e venti.**\n*euro* est invariable : *un euro, due euro*."
+        },
+        {
+          "type": "vocab",
+          "title": "Expressions utiles",
+          "ids": ["vorrei", "prendo", "quanto-costa", "quant-e", "euro", "ecco", "altro", "basta-cosi", "conto", "scontrino", "cameriere"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u04-l3-e1",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "Tu veux payer. Tu demandes :",
+          "choices": ["Altro?", "Quant'è?", "Ecco a Lei.", "Cosa prende?"],
+          "answer": 1
+        },
+        {
+          "id": "u04-l3-e2",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Vorrei", "un", "caffè,", "per", "favore"],
+          "translation": "Je voudrais un café, s'il vous plaît."
+        },
+        {
+          "id": "u04-l3-e3",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Combien ça coûte ?",
+          "audio": "Sono tre euro e quaranta.",
+          "choices": ["3,14 €", "3,40 €", "4,30 €"],
+          "answer": 1
+        },
+        {
+          "id": "u04-l3-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Quanto ___ i panini? — ___ cinque euro.",
+          "answers": [["costano"], ["Costano", "costano"]],
+          "choices": ["costa", "costano", "Costa", "Costano"]
+        },
+        {
+          "id": "u04-l3-e5",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["ecco", "voilà"], ["basta così", "ce sera tout"], ["il conto", "l'addition"], ["altro?", "autre chose ?"], ["lo scontrino", "le ticket"]]
+        },
+        {
+          "id": "u04-l3-e6",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "Au bar italien, « un caffè » c'est…",
+          "choices": ["un café au lait", "un expresso", "un café allongé"],
+          "answer": 1
+        },
+        {
+          "id": "u04-l3-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "L'addition, s'il vous plaît.",
+          "answers": ["Il conto, per favore."]
+        },
+        {
+          "id": "u04-l3-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Per me un'acqua e un tramezzino. Quant'è?",
+          "translation": "Pour moi une eau et un sandwich. C'est combien ?"
+        }
+      ],
+      "homework": [
+        {
+          "id": "u04-l3-h1",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Combien coûte le croissant ?",
+          "answers": ["Quanto costa il cornetto?"]
+        },
+        {
+          "id": "u04-l3-h2",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "No, basta così, grazie.",
+          "translation": "Non, ce sera tout, merci."
+        },
+        {
+          "id": "u04-l3-h3",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Que veut le client ?",
+          "audio": "Vorrei un caffè lungo, senza zucchero.",
+          "choices": ["un café allongé sans sucre", "un expresso avec du sucre", "un café au lait"],
+          "answer": 0
+        },
+        {
+          "id": "u04-l3-h4",
+          "type": "fill",
+          "skill": "lessico",
+          "sentence": "— Cosa prende? — ___ un cappuccino.",
+          "answers": [["Vorrei", "Prendo", "vorrei", "prendo"]],
+          "choices": ["Vorrei", "Costa", "Ecco", "Basta"]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Verbes en -are : -o, -i, -a, -iamo, -ate, -ano (parlo, parli, parla, parliamo, parlate, parlano).",
+    "-iare : un seul i (mangi, mangiamo) ; -care / -gare : + h (cerchi, paghi).",
+    "Articles indéfinis : un (masc.), uno (s + consonne, z…), una (fém.), un' (fém. + voyelle).",
+    "un amico sans apostrophe, un'amica avec.",
+    "Commander : Vorrei… / Prendo… / Per me… — Payer : Quant'è? Il conto, per favore.",
+    "Quanto costa? (singulier) / Quanto costano? (pluriel) — euro est invariable."
+  ],
+  "test": [
+    {
+      "id": "u04-t1",
+      "type": "conjugate",
+      "skill": "grammatica",
+      "points": 2,
+      "verb": "lavorare",
+      "tense": "presente",
+      "forms": ["lavoro", "lavori", "lavora", "lavoriamo", "lavorate", "lavorano"]
+    },
+    {
+      "id": "u04-t2",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Noi ___ (mangiare) al ristorante.",
+      "choices": ["mangiiamo", "mangiamo", "mangiano", "mangiate"],
+      "answer": 1
+    },
+    {
+      "id": "u04-t3",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Tu ___ (cercare) le chiavi.",
+      "answers": [["cerchi"]]
+    },
+    {
+      "id": "u04-t4",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "___ zucchero, per favore.",
+      "choices": ["Un", "Uno", "Una", "Un'"],
+      "answer": 1
+    },
+    {
+      "id": "u04-t5",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Ho ___ amico italiano e ___ amica spagnola.",
+      "answers": [["un"], ["un'"]],
+      "choices": ["un", "uno", "una", "un'"]
+    },
+    {
+      "id": "u04-t6",
+      "type": "match",
+      "skill": "lessico",
+      "pairs": [["l'acqua", "l'eau"], ["la birra", "la bière"], ["il cornetto", "le croissant"], ["il conto", "l'addition"], ["il gelato", "la glace"]]
+    },
+    {
+      "id": "u04-t7",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Que commande la cliente ?",
+      "audio": "Buongiorno, vorrei una spremuta d'arancia e un cornetto.",
+      "choices": ["un jus d'orange pressé et un croissant", "un café et un croissant", "une orange et un sandwich"],
+      "answer": 0
+    },
+    {
+      "id": "u04-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Combien faut-il payer ?",
+      "audio": "Sono sei euro e cinquanta.",
+      "choices": ["6,15 €", "6,50 €", "7,50 €"],
+      "answer": 1
+    },
+    {
+      "id": "u04-t9",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Parliamo italiano.",
+      "translation": "Nous parlons italien."
+    },
+    {
+      "id": "u04-t10",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Je voudrais un thé, s'il vous plaît.",
+      "answers": ["Vorrei un tè, per favore."]
+    },
+    {
+      "id": "u04-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Combien coûtent les sandwichs ?",
+      "answers": ["Quanto costano i panini?"]
+    },
+    {
+      "id": "u04-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Ils habitent à Rome et ils travaillent à Florence.",
+      "answers": ["Abitano a Roma e lavorano a Firenze.", "Loro abitano a Roma e lavorano a Firenze."]
+    },
+    {
+      "id": "u04-t13",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["Non", "studio", "mai", "la", "domenica"],
+      "translation": "Je n'étudie jamais le dimanche."
+    },
+    {
+      "id": "u04-t14",
+      "type": "mcq",
+      "skill": "lessico",
+      "prompt": "Le barman demande « Altro? ». Tu as fini. Tu réponds :",
+      "choices": ["Basta così, grazie.", "Ecco!", "Quanto costa?"],
+      "answer": 0
+    }
+  ]
+}

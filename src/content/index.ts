@@ -4,9 +4,13 @@
  */
 import examsJson from './a1/exams.json';
 import u01 from './a1/unit-01.json';
+import u02 from './a1/unit-02.json';
+import u03 from './a1/unit-03.json';
+import u04 from './a1/unit-04.json';
+import u05 from './a1/unit-05.json';
 import type { Assessment, Exam, Exercise, Lesson, Unit, VocabItem } from './types';
 
-export const UNITS: Unit[] = ([u01] as Unit[]).sort((a, b) => a.number - b.number);
+export const UNITS: Unit[] = ([u01, u02, u03, u04, u05] as Unit[]).sort((a, b) => a.number - b.number);
 export const EXAMS: Exam[] = examsJson as Exam[];
 
 /** Durée d'un trimestre (en unités). */

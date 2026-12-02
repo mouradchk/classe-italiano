@@ -1,1 +1,171 @@
-[]
+[
+  {
+    "id": "a1-esame-1",
+    "title": "Esame del primo trimestre",
+    "term": 1,
+    "fromUnit": 1,
+    "afterUnit": 5,
+    "exercises": [
+      {
+        "id": "e1-x1",
+        "type": "mcq",
+        "skill": "lessico",
+        "prompt": "Tu entres dans une boutique à 10 h. Tu dis :",
+        "choices": ["Buonasera!", "Buongiorno!", "Buonanotte!", "Ciao, a presto!"],
+        "answer": 1
+      },
+      {
+        "id": "e1-x2",
+        "type": "fill",
+        "skill": "grammatica",
+        "sentence": "Noi ___ francesi e ___ due figli.",
+        "answers": [["siamo"], ["abbiamo"]],
+        "translation": "Nous sommes français et nous avons deux enfants."
+      },
+      {
+        "id": "e1-x3",
+        "type": "mcq",
+        "skill": "grammatica",
+        "prompt": "___ studenti di Laura sono simpatici.",
+        "choices": ["I", "Gli", "Le", "Lo"],
+        "answer": 1
+      },
+      {
+        "id": "e1-x4",
+        "type": "mcq",
+        "skill": "grammatica",
+        "prompt": "« Mon père et mes frères » se dit…",
+        "choices": ["il mio padre e i miei fratelli", "mio padre e i miei fratelli", "mio padre e miei fratelli"],
+        "answer": 1
+      },
+      {
+        "id": "e1-x5",
+        "type": "fill",
+        "skill": "grammatica",
+        "sentence": "Vorrei ___ spremuta e ___ cornetto.",
+        "answers": [["una"], ["un"]],
+        "choices": ["un", "uno", "una", "un'"]
+      },
+      {
+        "id": "e1-x6",
+        "type": "conjugate",
+        "skill": "grammatica",
+        "points": 2,
+        "verb": "prendere",
+        "tense": "presente",
+        "persons": [0, 2, 4, 5],
+        "forms": ["prendo", "prendi", "prende", "prendiamo", "prendete", "prendono"]
+      },
+      {
+        "id": "e1-x7",
+        "type": "fill",
+        "skill": "grammatica",
+        "sentence": "Tu ___ (capire) l'italiano? — Sì, ma ___ (preferire) il francese.",
+        "answers": [["capisci"], ["preferisco"]]
+      },
+      {
+        "id": "e1-x8",
+        "type": "mcq",
+        "skill": "grammatica",
+        "prompt": "Mia sorella ___ alle sette.",
+        "choices": ["si alza", "mi alza", "si alzano", "ti alzi"],
+        "answer": 0
+      },
+      {
+        "id": "e1-x9",
+        "type": "fill",
+        "skill": "grammatica",
+        "sentence": "In città ___ molti bar e ___ un museo.",
+        "answers": [["ci sono"], ["c'è"]],
+        "choices": ["c'è", "ci sono", "è", "sono"]
+      },
+      {
+        "id": "e1-x10",
+        "type": "match",
+        "skill": "lessico",
+        "pairs": [["la zia", "la tante"], ["il conto", "l'addition"], ["giovedì", "jeudi"], ["piove", "il pleut"], ["la cena", "le dîner"], ["presto", "tôt"]]
+      },
+      {
+        "id": "e1-x11",
+        "type": "mcq",
+        "skill": "lessico",
+        "prompt": "67 se dit…",
+        "choices": ["sessantasette", "settantasette", "sessantasei", "settantasei"],
+        "answer": 0
+      },
+      {
+        "id": "e1-x12",
+        "type": "mcq",
+        "skill": "ascolto",
+        "prompt": "Écoute. Qui est Claudia ?",
+        "audio": "Ciao, mi chiamo Claudia, sono italiana, di Bologna, e ho ventitré anni.",
+        "choices": ["Une Italienne de Bologne de 23 ans", "Une Italienne de Bologne de 33 ans", "Une Espagnole de 23 ans"],
+        "answer": 0
+      },
+      {
+        "id": "e1-x13",
+        "type": "mcq",
+        "skill": "ascolto",
+        "prompt": "Écoute. Que commande Paolo et combien paie-t-il ?",
+        "audio": "Un cappuccino e un cornetto, per favore. — Sono due euro e ottanta.",
+        "choices": ["Un café et un croissant, 2,80 €", "Un cappuccino et un croissant, 2,80 €", "Un cappuccino et un croissant, 2,18 €"],
+        "answer": 1
+      },
+      {
+        "id": "e1-x14",
+        "type": "mcq",
+        "skill": "ascolto",
+        "prompt": "Écoute. Quand est le rendez-vous ?",
+        "audio": "Ci vediamo sabato alle quattro e mezza.",
+        "choices": ["samedi à 4 h 15", "samedi à 4 h 30", "dimanche à 4 h 30"],
+        "answer": 1
+      },
+      {
+        "id": "e1-x15",
+        "type": "dictation",
+        "skill": "ascolto",
+        "text": "Oggi fa freddo e nevica.",
+        "translation": "Aujourd'hui il fait froid et il neige."
+      },
+      {
+        "id": "e1-x16",
+        "type": "dictation",
+        "skill": "ascolto",
+        "text": "Mio fratello lavora in un bar.",
+        "translation": "Mon frère travaille dans un bar."
+      },
+      {
+        "id": "e1-x17",
+        "type": "translate",
+        "skill": "scrittura",
+        "direction": "fr-it",
+        "source": "Je m'appelle Paul, je suis belge et j'ai vingt ans.",
+        "answers": ["Mi chiamo Paul, sono belga e ho vent'anni.", "Mi chiamo Paul, sono belga e ho venti anni.", "Mi chiamo Paul, sono belga e ho 20 anni."]
+      },
+      {
+        "id": "e1-x18",
+        "type": "translate",
+        "skill": "scrittura",
+        "direction": "fr-it",
+        "source": "Quelle heure est-il ? Il est une heure.",
+        "answers": ["Che ore sono? È l'una.", "Che ora è? È l'una."]
+      },
+      {
+        "id": "e1-x19",
+        "type": "translate",
+        "skill": "scrittura",
+        "direction": "fr-it",
+        "source": "D'habitude, nous dînons à huit heures.",
+        "answers": ["Di solito ceniamo alle otto.", "Di solito, ceniamo alle otto.", "Di solito noi ceniamo alle otto."]
+      },
+      {
+        "id": "e1-x20",
+        "type": "order",
+        "skill": "scrittura",
+        "words": ["Il", "mio", "compleanno", "è", "il", "primo", "maggio"],
+        "alternatives": ["Il mio compleanno è il primo maggio"],
+        "translation": "Mon anniversaire est le 1er mai."
+      }
+    ]
+  }
+]

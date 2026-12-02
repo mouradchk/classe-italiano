@@ -1,0 +1,640 @@
+{
+  "id": "a1-u05",
+  "number": 5,
+  "title": "La mia giornata",
+  "subtitle": "Verbes en -ere / -ire, l'heure, la routine",
+  "emoji": "⏰",
+  "objectives": [
+    "Conjuguer les verbes réguliers en -ere et -ire (et -isc-)",
+    "Demander et dire l'heure",
+    "Utiliser les verbes réfléchis",
+    "Raconter sa journée"
+  ],
+  "vocab": [
+    { "id": "prendere", "it": "prendere", "fr": "prendre" },
+    { "id": "leggere", "it": "leggere", "fr": "lire" },
+    { "id": "scrivere", "it": "scrivere", "fr": "écrire" },
+    { "id": "vedere", "it": "vedere", "fr": "voir" },
+    { "id": "vivere", "it": "vivere", "fr": "vivre" },
+    { "id": "chiudere", "it": "chiudere", "fr": "fermer" },
+    { "id": "dormire", "it": "dormire", "fr": "dormir" },
+    { "id": "partire", "it": "partire", "fr": "partir" },
+    { "id": "aprire", "it": "aprire", "fr": "ouvrir" },
+    { "id": "sentire", "it": "sentire", "fr": "entendre / sentir" },
+    { "id": "finire", "it": "finire", "fr": "finir" },
+    { "id": "capire", "it": "capire", "fr": "comprendre" },
+    { "id": "preferire", "it": "preferire", "fr": "préférer" },
+    { "id": "pulire", "it": "pulire", "fr": "nettoyer" },
+    { "id": "svegliarsi", "it": "svegliarsi", "fr": "se réveiller" },
+    { "id": "alzarsi", "it": "alzarsi", "fr": "se lever" },
+    { "id": "lavarsi", "it": "lavarsi", "fr": "se laver" },
+    { "id": "vestirsi", "it": "vestirsi", "fr": "s'habiller" },
+    { "id": "riposarsi", "it": "riposarsi", "fr": "se reposer" },
+    { "id": "addormentarsi", "it": "addormentarsi", "fr": "s'endormir" },
+    { "id": "che-ore-sono", "it": "che ore sono?", "fr": "quelle heure est-il ?" },
+    { "id": "a-che-ora", "it": "a che ora?", "fr": "à quelle heure ?" },
+    { "id": "mezzogiorno", "it": "mezzogiorno", "fr": "midi" },
+    { "id": "mezzanotte", "it": "mezzanotte", "fr": "minuit" },
+    { "id": "mezza", "it": "e mezza", "fr": "et demie" },
+    { "id": "un-quarto", "it": "e un quarto", "fr": "et quart" },
+    { "id": "meno-un-quarto", "it": "meno un quarto", "fr": "moins le quart" },
+    { "id": "mattina", "it": "la mattina", "fr": "le matin", "g": "f" },
+    { "id": "pomeriggio", "it": "il pomeriggio", "fr": "l'après-midi", "g": "m" },
+    { "id": "sera", "it": "la sera", "fr": "le soir", "g": "f" },
+    { "id": "notte", "it": "la notte", "fr": "la nuit", "g": "f" },
+    { "id": "colazione", "it": "la colazione", "fr": "le petit-déjeuner", "g": "f" },
+    { "id": "pranzo", "it": "il pranzo", "fr": "le déjeuner", "g": "m" },
+    { "id": "cena", "it": "la cena", "fr": "le dîner", "g": "f" },
+    { "id": "doccia", "it": "la doccia", "fr": "la douche", "g": "f" },
+    { "id": "lavoro", "it": "il lavoro", "fr": "le travail", "g": "m" },
+    { "id": "scuola", "it": "la scuola", "fr": "l'école", "g": "f" },
+    { "id": "presto", "it": "presto", "fr": "tôt" },
+    { "id": "tardi", "it": "tardi", "fr": "tard" },
+    { "id": "poi", "it": "poi", "fr": "ensuite / puis" },
+    { "id": "di-solito", "it": "di solito", "fr": "d'habitude" }
+  ],
+  "verbs": [
+    {
+      "id": "prendere-presente",
+      "inf": "prendere",
+      "fr": "prendre",
+      "tense": "presente",
+      "forms": ["prendo", "prendi", "prende", "prendiamo", "prendete", "prendono"]
+    },
+    {
+      "id": "dormire-presente",
+      "inf": "dormire",
+      "fr": "dormir",
+      "tense": "presente",
+      "forms": ["dormo", "dormi", "dorme", "dormiamo", "dormite", "dormono"]
+    },
+    {
+      "id": "finire-presente",
+      "inf": "finire",
+      "fr": "finir",
+      "tense": "presente",
+      "forms": ["finisco", "finisci", "finisce", "finiamo", "finite", "finiscono"]
+    },
+    {
+      "id": "alzarsi-presente",
+      "inf": "alzarsi",
+      "fr": "se lever",
+      "tense": "presente",
+      "forms": ["mi alzo", "ti alzi", "si alza", "ci alziamo", "vi alzate", "si alzano"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u05-l1",
+      "title": "Leggo, dormo, capisco",
+      "subtitle": "Les verbes en -ere et -ire",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Après les verbes en **-are** (unité 4), voici les deux autres groupes : **-ere** et **-ire**. Bonne nouvelle : leurs terminaisons se ressemblent beaucoup."
+        },
+        { "type": "verb", "id": "prendere-presente" },
+        { "type": "verb", "id": "dormire-presente" },
+        {
+          "type": "rule",
+          "title": "Comparer les trois groupes",
+          "body": "**-are** : -o, -i, **-a**, -iamo, **-ate**, **-ano**\n**-ere** : -o, -i, **-e**, -iamo, **-ete**, **-ono**\n**-ire** : -o, -i, **-e**, -iamo, **-ite**, **-ono**\nLes formes *io, tu, noi* sont identiques dans les trois groupes !"
+        },
+        {
+          "type": "rule",
+          "title": "Les verbes en -isc-",
+          "body": "Beaucoup de verbes en -ire ajoutent **-isc-** à *io, tu, lui/lei, loro* : **finire, capire, preferire, pulire**.\nCapisco, capisci, capisce, capiamo, capite, capiscono."
+        },
+        { "type": "verb", "id": "finire-presente" },
+        {
+          "type": "attention",
+          "body": "Prononciation : **sc + o** se dit « sko » (*capisco* = « ca-pi-sko ») mais **sc + i / e** se dit « ch » (*capisci* = « ca-pi-chi », *capisce* = « ca-pi-ché »)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Leggo un libro ogni settimana.", "fr": "Je lis un livre chaque semaine." },
+            { "it": "Non capisco. Puoi ripetere?", "fr": "Je ne comprends pas. Tu peux répéter ?" },
+            { "it": "Il treno parte alle otto.", "fr": "Le train part à huit heures." },
+            { "it": "Preferisci il tè o il caffè?", "fr": "Tu préfères le thé ou le café ?" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Verbes de la leçon",
+          "ids": ["prendere", "leggere", "scrivere", "vedere", "vivere", "chiudere", "dormire", "partire", "aprire", "sentire", "finire", "capire", "preferire", "pulire"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u05-l1-e1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "leggere",
+          "tense": "presente",
+          "forms": ["leggo", "leggi", "legge", "leggiamo", "leggete", "leggono"]
+        },
+        {
+          "id": "u05-l1-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Marco ___ (dormire) molto. I bambini ___ (dormire) poco.",
+          "answers": [["dorme"], ["dormono"]]
+        },
+        {
+          "id": "u05-l1-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Io non ___ (capire).",
+          "choices": ["capo", "capisco", "capiro", "capiamo"],
+          "answer": 1
+        },
+        {
+          "id": "u05-l1-e4",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "preferire",
+          "tense": "presente",
+          "persons": [0, 2, 3, 5],
+          "forms": ["preferisco", "preferisci", "preferisce", "preferiamo", "preferite", "preferiscono"]
+        },
+        {
+          "id": "u05-l1-e5",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Voi ___ (scrivere) una lettera.",
+          "answers": [["scrivete"]]
+        },
+        {
+          "id": "u05-l1-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. À quelle heure part le train ?",
+          "audio": "Il treno per Firenze parte alle nove.",
+          "choices": ["à 9 h", "à 10 h", "à 19 h"],
+          "answer": 0
+        },
+        {
+          "id": "u05-l1-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Je ne comprends pas.",
+          "answers": ["Non capisco.", "Io non capisco."],
+          "wordBank": ["Non", "capisco.", "capo.", "non", "capisce."]
+        },
+        {
+          "id": "u05-l1-e8",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Preferisci il mare o la montagna?",
+          "answers": ["Tu préfères la mer ou la montagne ?", "Préfères-tu la mer ou la montagne ?"]
+        },
+        {
+          "id": "u05-l1-e9",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Capisco, capisci, capisce, capiamo, capite, capiscono.",
+          "translation": "Attention au son : « sko » puis « chi », « ché »."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u05-l1-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Loro ___ (finire) il lavoro alle sei.",
+          "answers": [["finiscono"]]
+        },
+        {
+          "id": "u05-l1-h2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Tu ___ (aprire) la finestra.",
+          "answers": [["apri"]],
+          "translation": "Tu ouvres la fenêtre."
+        },
+        {
+          "id": "u05-l1-h3",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Leggiamo il giornale.",
+          "translation": "Nous lisons le journal."
+        },
+        {
+          "id": "u05-l1-h4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Lei ___ (vedere) un film.",
+          "choices": ["veda", "vede", "vedi", "vedono"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a1-u05-l2",
+      "title": "Che ore sono?",
+      "subtitle": "L'heure",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Demander et dire l'heure",
+          "body": "**Che ore sono?** (ou **Che ora è?**) = Quelle heure est-il ?\nRéponse au **pluriel** : **Sono le tre.** (= ce sont les trois heures)\nMais au **singulier** pour 1 h, midi et minuit : **È l'una. È mezzogiorno. È mezzanotte.**"
+        },
+        {
+          "type": "table",
+          "title": "Les minutes",
+          "headers": ["Heure", "Italien"],
+          "rows": [
+            ["3 h 00", "Sono le tre."],
+            ["3 h 10", "Sono le tre e dieci."],
+            ["3 h 15", "Sono le tre e un quarto."],
+            ["3 h 30", "Sono le tre e mezza."],
+            ["3 h 45", "Sono le quattro meno un quarto."],
+            ["3 h 50", "Sono le quattro meno dieci."],
+            ["13 h 00", "È l'una."],
+            ["12 h 00", "È mezzogiorno."]
+          ],
+          "speak": 1
+        },
+        {
+          "type": "rule",
+          "title": "À quelle heure ?",
+          "body": "**A che ora…?** — **Alle** otto. **All'**una. **A** mezzogiorno.\n*Alle* = a + le (on verra ces contractions dans l'unité 7)."
+        },
+        {
+          "type": "attention",
+          "body": "Dans la conversation, les Italiens comptent souvent sur **12 heures** : *alle otto di sera* (à 20 h). Les horaires officiels (trains, TV) utilisent 24 heures : *alle venti*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "A che ora comincia il film? — Alle nove e mezza.", "fr": "À quelle heure commence le film ? — À 9 h 30." },
+            { "it": "La lezione finisce all'una.", "fr": "Le cours finit à 13 h." },
+            { "it": "Pranzo a mezzogiorno.", "fr": "Je déjeune à midi." },
+            { "it": "Ceno alle otto di sera.", "fr": "Je dîne à 8 heures du soir." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Mots de la leçon",
+          "ids": ["che-ore-sono", "a-che-ora", "mezzogiorno", "mezzanotte", "mezza", "un-quarto", "meno-un-quarto", "mattina", "pomeriggio", "sera", "notte"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u05-l2-e1",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Il est 1 h. On dit :",
+          "choices": ["Sono le una.", "È l'una.", "È una.", "Sono l'una."],
+          "answer": 1
+        },
+        {
+          "id": "u05-l2-e2",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["le cinque e mezza", "5 h 30"], ["le cinque e un quarto", "5 h 15"], ["le sei meno un quarto", "5 h 45"], ["le cinque e dieci", "5 h 10"], ["le sei meno dieci", "5 h 50"]]
+        },
+        {
+          "id": "u05-l2-e3",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Quelle heure est-il ?",
+          "audio": "Sono le dieci e venti.",
+          "choices": ["10 h 20", "12 h 10", "10 h 12"],
+          "answer": 0
+        },
+        {
+          "id": "u05-l2-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "___ le otto e mezza.",
+          "answers": [["Sono", "sono"]],
+          "choices": ["È", "Sono", "Ha", "Alle"]
+        },
+        {
+          "id": "u05-l2-e5",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Quelle heure est-il ?",
+          "answers": ["Che ore sono?", "Che ora è?"]
+        },
+        {
+          "id": "u05-l2-e6",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Il est midi.",
+          "answers": ["È mezzogiorno."],
+          "wordBank": ["È", "mezzogiorno.", "Sono", "le", "mezzanotte."]
+        },
+        {
+          "id": "u05-l2-e7",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. À quelle heure finit le cours ?",
+          "audio": "La lezione finisce alle quattro meno un quarto.",
+          "choices": ["4 h 15", "3 h 45", "4 h 45"],
+          "answer": 1
+        },
+        {
+          "id": "u05-l2-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Che ore sono? Sono le sette e un quarto.",
+          "translation": "Quelle heure est-il ? Il est sept heures et quart."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u05-l2-h1",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Sono le undici e mezza.",
+          "translation": "Il est onze heures et demie."
+        },
+        {
+          "id": "u05-l2-h2",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "« mezzanotte » =",
+          "choices": ["midi", "minuit", "la mi-journée"],
+          "answer": 1
+        },
+        {
+          "id": "u05-l2-h3",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Il est deux heures et quart.",
+          "answers": ["Sono le due e un quarto.", "Sono le due e quindici."]
+        },
+        {
+          "id": "u05-l2-h4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Il film comincia ___ nove.",
+          "answers": [["alle"]],
+          "choices": ["a", "alle", "le", "all'"]
+        }
+      ]
+    },
+    {
+      "id": "a1-u05-l3",
+      "title": "Mi alzo alle sette",
+      "subtitle": "Les verbes réfléchis et la routine",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Les **verbes réfléchis** (se lever, se laver…) finissent par **-si** à l'infinitif : *alzarsi, lavarsi, vestirsi*. On les conjugue comme les verbes normaux, avec un **pronom** devant."
+        },
+        { "type": "verb", "id": "alzarsi-presente" },
+        {
+          "type": "rule",
+          "title": "Les pronoms réfléchis",
+          "body": "**mi, ti, si, ci, vi, si** + verbe conjugué.\nsvegli-arsi → **mi sveglio** ; vest-irsi → **mi vesto** ; mett-ersi → **mi metto**.\nNégation : **non** avant le pronom : **Non mi alzo presto.**"
+        },
+        {
+          "type": "attention",
+          "body": "Certains verbes sont réfléchis en italien mais pas en français, et inversement. Et **chiamarsi** (unité 1) est un verbe réfléchi : *mi chiamo* = je m'appelle. Tu le connais déjà !"
+        },
+        {
+          "type": "dialogue",
+          "title": "La giornata di Giulia",
+          "lines": [
+            { "who": "Tom", "it": "A che ora ti svegli la mattina?", "fr": "À quelle heure tu te réveilles le matin ?" },
+            { "who": "Giulia", "it": "Mi sveglio alle sette, ma mi alzo alle sette e un quarto!", "fr": "Je me réveille à sept heures, mais je me lève à sept heures et quart !" },
+            { "who": "Tom", "it": "E poi?", "fr": "Et ensuite ?" },
+            { "who": "Giulia", "it": "Faccio la doccia, mi vesto e faccio colazione.", "fr": "Je prends une douche, je m'habille et je prends le petit-déjeuner." },
+            { "who": "Tom", "it": "E la sera?", "fr": "Et le soir ?" },
+            { "who": "Giulia", "it": "Ceno alle otto e di solito mi addormento verso mezzanotte.", "fr": "Je dîne à huit heures et d'habitude je m'endors vers minuit." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "La routine",
+          "ids": ["svegliarsi", "alzarsi", "lavarsi", "vestirsi", "riposarsi", "addormentarsi", "colazione", "pranzo", "cena", "doccia", "lavoro", "scuola", "presto", "tardi", "poi", "di-solito"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u05-l3-e1",
+          "type": "conjugate",
+          "skill": "grammatica",
+          "verb": "lavarsi",
+          "tense": "presente",
+          "forms": ["mi lavo", "ti lavi", "si lava", "ci laviamo", "vi lavate", "si lavano"]
+        },
+        {
+          "id": "u05-l3-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Io ___ sveglio presto, ma tu ___ svegli tardi.",
+          "answers": [["mi"], ["ti"]],
+          "choices": ["mi", "ti", "si", "ci"]
+        },
+        {
+          "id": "u05-l3-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Noi ___ alle otto.",
+          "choices": ["si alziamo", "ci alziamo", "ci alzano", "mi alziamo"],
+          "answer": 1
+        },
+        {
+          "id": "u05-l3-e4",
+          "type": "order",
+          "skill": "scrittura",
+          "words": ["Non", "mi", "alzo", "mai", "presto"],
+          "translation": "Je ne me lève jamais tôt."
+        },
+        {
+          "id": "u05-l3-e5",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["la colazione", "le petit-déjeuner"], ["il pranzo", "le déjeuner"], ["la cena", "le dîner"], ["la doccia", "la douche"], ["di solito", "d'habitude"]]
+        },
+        {
+          "id": "u05-l3-e6",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. À quelle heure Marco se lève-t-il ?",
+          "audio": "Marco si sveglia alle sei e mezza e si alza alle sette.",
+          "choices": ["6 h 30", "7 h", "7 h 30"],
+          "answer": 1
+        },
+        {
+          "id": "u05-l3-e7",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Je m'habille et je prends le petit-déjeuner.",
+          "answers": ["Mi vesto e faccio colazione.", "Mi vesto e prendo la colazione."],
+          "wordBank": ["Mi", "vesto", "e", "faccio", "colazione.", "ti", "fa"]
+        },
+        {
+          "id": "u05-l3-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "La mattina mi sveglio alle sette, mi lavo e mi vesto.",
+          "translation": "Le matin, je me réveille à sept heures, je me lave et je m'habille."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u05-l3-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "I bambini ___ addormentano alle nove.",
+          "answers": [["si"]]
+        },
+        {
+          "id": "u05-l3-h2",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "A che ora ti alzi?",
+          "translation": "À quelle heure tu te lèves ?"
+        },
+        {
+          "id": "u05-l3-h3",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "Di solito ceno alle otto.",
+          "answers": ["D'habitude, je dîne à huit heures.", "D'habitude je dîne à huit heures.", "D'habitude je dîne à 8 heures."]
+        },
+        {
+          "id": "u05-l3-h4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Voi ___ (riposarsi) la domenica.",
+          "choices": ["vi riposate", "si riposate", "vi riposano", "ci riposate"],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "-ere : -o, -i, -e, -iamo, -ete, -ono — -ire : -o, -i, -e, -iamo, -ite, -ono.",
+    "-isc- (finire, capire, preferire, pulire) : finisco, finisci, finisce, finiamo, finite, finiscono.",
+    "Che ore sono? — Sono le tre ; È l'una / mezzogiorno / mezzanotte.",
+    "e un quarto, e mezza, meno un quarto ; À quelle heure ? Alle otto, all'una, a mezzogiorno.",
+    "Réfléchis : mi, ti, si, ci, vi, si + verbe (mi alzo, ti svegli, si vestono).",
+    "Négation : Non mi alzo presto."
+  ],
+  "test": [
+    {
+      "id": "u05-t1",
+      "type": "conjugate",
+      "skill": "grammatica",
+      "points": 2,
+      "verb": "capire",
+      "tense": "presente",
+      "forms": ["capisco", "capisci", "capisce", "capiamo", "capite", "capiscono"]
+    },
+    {
+      "id": "u05-t2",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Il treno ___ (partire) alle sei.",
+      "answers": [["parte"]]
+    },
+    {
+      "id": "u05-t3",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Loro ___ (leggere) molto.",
+      "choices": ["leggano", "leggono", "leggiono", "legge"],
+      "answer": 1
+    },
+    {
+      "id": "u05-t4",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Il est 13 h. On dit :",
+      "choices": ["Sono le tredici.", "È l'una.", "Les deux sont possibles."],
+      "answer": 2,
+      "explanation": "Dans la conversation : « È l'una » ; en horaire officiel : « Sono le tredici »."
+    },
+    {
+      "id": "u05-t5",
+      "type": "match",
+      "skill": "lessico",
+      "pairs": [["le nove e mezza", "9 h 30"], ["le dieci meno un quarto", "9 h 45"], ["le nove e un quarto", "9 h 15"], ["mezzogiorno", "12 h"], ["mezzanotte", "0 h"]]
+    },
+    {
+      "id": "u05-t6",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Tu ___ alzi presto? — No, ___ alzo alle dieci!",
+      "answers": [["ti"], ["mi"]]
+    },
+    {
+      "id": "u05-t7",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Mia sorella ___ in dieci minuti.",
+      "choices": ["si veste", "ti vesti", "si vestono", "mi veste"],
+      "answer": 0
+    },
+    {
+      "id": "u05-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Quelle heure est-il ?",
+      "audio": "Sono le cinque meno dieci.",
+      "choices": ["5 h 10", "4 h 50", "5 h 50"],
+      "answer": 1
+    },
+    {
+      "id": "u05-t9",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Que fait Anna le soir ?",
+      "audio": "La sera Anna legge un libro e si addormenta alle undici.",
+      "choices": ["Elle regarde un film et s'endort à 23 h.", "Elle lit un livre et s'endort à 23 h.", "Elle lit un livre et s'endort à minuit."],
+      "answer": 1
+    },
+    {
+      "id": "u05-t10",
+      "type": "dictation",
+      "skill": "ascolto",
+      "text": "Non capisco la domanda.",
+      "translation": "Je ne comprends pas la question."
+    },
+    {
+      "id": "u05-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Quelle heure est-il ?",
+      "answers": ["Che ore sono?", "Che ora è?"]
+    },
+    {
+      "id": "u05-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Je me lève à sept heures et demie.",
+      "answers": ["Mi alzo alle sette e mezza.", "Mi alzo alle sette e mezzo.", "Io mi alzo alle sette e mezza."]
+    },
+    {
+      "id": "u05-t13",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Tu préfères le thé ou le café ?",
+      "answers": ["Preferisci il tè o il caffè?", "Tu preferisci il tè o il caffè?"]
+    },
+    {
+      "id": "u05-t14",
+      "type": "order",
+      "skill": "scrittura",
+      "words": ["Il", "film", "finisce", "a", "mezzanotte"],
+      "translation": "Le film finit à minuit."
+    }
+  ]
+}

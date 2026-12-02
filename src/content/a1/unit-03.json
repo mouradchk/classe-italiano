@@ -1,0 +1,631 @@
+{
+  "id": "a1-u03",
+  "number": 3,
+  "title": "I numeri e il tempo",
+  "subtitle": "Nombres, calendrier, météo",
+  "emoji": "📅",
+  "objectives": [
+    "Compter de 0 à 100 et donner un numéro de téléphone",
+    "Dire les jours, les mois et la date",
+    "Parler de la météo",
+    "Utiliser c'è / ci sono pour dire ce qu'il y a"
+  ],
+  "vocab": [
+    { "id": "zero", "it": "zero", "fr": "zéro" },
+    { "id": "venti", "it": "venti", "fr": "vingt" },
+    { "id": "ventuno", "it": "ventuno", "fr": "vingt et un" },
+    { "id": "trenta", "it": "trenta", "fr": "trente" },
+    { "id": "quaranta", "it": "quaranta", "fr": "quarante" },
+    { "id": "cinquanta", "it": "cinquanta", "fr": "cinquante" },
+    { "id": "sessanta", "it": "sessanta", "fr": "soixante" },
+    { "id": "settanta", "it": "settanta", "fr": "soixante-dix" },
+    { "id": "ottanta", "it": "ottanta", "fr": "quatre-vingts" },
+    { "id": "novanta", "it": "novanta", "fr": "quatre-vingt-dix" },
+    { "id": "cento", "it": "cento", "fr": "cent" },
+    { "id": "numero", "it": "il numero di telefono", "fr": "le numéro de téléphone", "g": "m" },
+    { "id": "lunedi", "it": "lunedì", "fr": "lundi" },
+    { "id": "martedi", "it": "martedì", "fr": "mardi" },
+    { "id": "mercoledi", "it": "mercoledì", "fr": "mercredi" },
+    { "id": "giovedi", "it": "giovedì", "fr": "jeudi" },
+    { "id": "venerdi", "it": "venerdì", "fr": "vendredi" },
+    { "id": "sabato", "it": "sabato", "fr": "samedi" },
+    { "id": "domenica", "it": "domenica", "fr": "dimanche" },
+    { "id": "gennaio", "it": "gennaio", "fr": "janvier" },
+    { "id": "febbraio", "it": "febbraio", "fr": "février" },
+    { "id": "marzo", "it": "marzo", "fr": "mars" },
+    { "id": "aprile", "it": "aprile", "fr": "avril" },
+    { "id": "maggio", "it": "maggio", "fr": "mai" },
+    { "id": "giugno", "it": "giugno", "fr": "juin" },
+    { "id": "luglio", "it": "luglio", "fr": "juillet" },
+    { "id": "agosto", "it": "agosto", "fr": "août" },
+    { "id": "settembre", "it": "settembre", "fr": "septembre" },
+    { "id": "ottobre", "it": "ottobre", "fr": "octobre" },
+    { "id": "novembre", "it": "novembre", "fr": "novembre" },
+    { "id": "dicembre", "it": "dicembre", "fr": "décembre" },
+    { "id": "oggi", "it": "oggi", "fr": "aujourd'hui" },
+    { "id": "domani", "it": "domani", "fr": "demain" },
+    { "id": "ieri", "it": "ieri", "fr": "hier" },
+    { "id": "settimana", "it": "la settimana", "fr": "la semaine", "g": "f" },
+    { "id": "mese", "it": "il mese", "fr": "le mois", "g": "m" },
+    { "id": "compleanno", "it": "il compleanno", "fr": "l'anniversaire", "g": "m" },
+    { "id": "che-tempo-fa", "it": "che tempo fa?", "fr": "quel temps fait-il ?" },
+    { "id": "fa-caldo", "it": "fa caldo", "fr": "il fait chaud" },
+    { "id": "fa-freddo", "it": "fa freddo", "fr": "il fait froid" },
+    { "id": "fa-bel-tempo", "it": "fa bel tempo", "fr": "il fait beau" },
+    { "id": "c-e-il-sole", "it": "c'è il sole", "fr": "il y a du soleil" },
+    { "id": "piove", "it": "piove", "fr": "il pleut" },
+    { "id": "nevica", "it": "nevica", "fr": "il neige" },
+    { "id": "e-nuvoloso", "it": "è nuvoloso", "fr": "c'est nuageux" },
+    { "id": "c-e-vento", "it": "c'è vento", "fr": "il y a du vent" },
+    { "id": "primavera", "it": "la primavera", "fr": "le printemps", "g": "f" },
+    { "id": "estate", "it": "l'estate", "fr": "l'été", "g": "f" },
+    { "id": "autunno", "it": "l'autunno", "fr": "l'automne", "g": "m" },
+    { "id": "inverno", "it": "l'inverno", "fr": "l'hiver", "g": "m" }
+  ],
+  "verbs": [],
+  "lessons": [
+    {
+      "id": "a1-u03-l1",
+      "title": "Da zero a cento",
+      "subtitle": "Les nombres",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Tu connais déjà les nombres de 1 à 20 (unité 2). Pour aller jusqu'à 100, c'est **plus régulier qu'en français** : pas de « soixante-dix » ni de « quatre-vingts » !"
+        },
+        {
+          "type": "table",
+          "title": "Les dizaines",
+          "headers": ["Italien", "Nombre"],
+          "rows": [
+            ["venti", "20"],
+            ["trenta", "30"],
+            ["quaranta", "40"],
+            ["cinquanta", "50"],
+            ["sessanta", "60"],
+            ["settanta", "70"],
+            ["ottanta", "80"],
+            ["novanta", "90"],
+            ["cento", "100"]
+          ],
+          "speak": 0
+        },
+        {
+          "type": "rule",
+          "title": "Former les nombres",
+          "body": "On colle la dizaine et l'unité en **un seul mot** : *venti + due = ventidue, trenta + cinque = trentacinque*.\nAvec **uno** et **otto** (qui commencent par une voyelle), la dizaine perd sa voyelle finale : **ventuno, ventotto, trentuno, quarantotto**.\nAvec **tre**, on met un accent : **ventitré, trentatré**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "ventitré", "fr": "23" },
+            { "it": "trentotto", "fr": "38" },
+            { "it": "quarantuno", "fr": "41" },
+            { "it": "settantasette", "fr": "77" },
+            { "it": "novantanove", "fr": "99" },
+            { "it": "Il mio numero è tre, quattro, sette…", "fr": "Mon numéro est 3, 4, 7… (chiffre par chiffre)" }
+          ]
+        },
+        {
+          "type": "attention",
+          "body": "Les Italiens donnent souvent leur numéro de téléphone **chiffre par chiffre** : *tre-tre-otto, uno-due-cinque…* Entraîne-toi à comprendre les chiffres isolés !"
+        },
+        {
+          "type": "vocab",
+          "title": "Mots de la leçon",
+          "ids": ["zero", "venti", "ventuno", "trenta", "quaranta", "cinquanta", "sessanta", "settanta", "ottanta", "novanta", "cento", "numero"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u03-l1-e1",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["trenta", "30"], ["sessanta", "60"], ["settanta", "70"], ["ottanta", "80"], ["novanta", "90"]]
+        },
+        {
+          "id": "u03-l1-e2",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Comment écrit-on 28 ?",
+          "choices": ["ventiotto", "ventotto", "ventootto", "vent'otto"],
+          "answer": 1,
+          "explanation": "Devant otto, venti perd son i : ventotto."
+        },
+        {
+          "id": "u03-l1-e3",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Quel nombre entends-tu ?",
+          "audio": "quarantasei",
+          "choices": ["36", "46", "56", "66"],
+          "answer": 1
+        },
+        {
+          "id": "u03-l1-e4",
+          "type": "fill",
+          "skill": "lessico",
+          "sentence": "33 = ___",
+          "answers": [["trentatré"]]
+        },
+        {
+          "id": "u03-l1-e5",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Quel nombre entends-tu ?",
+          "audio": "settantuno",
+          "choices": ["61", "71", "81", "17"],
+          "answer": 1
+        },
+        {
+          "id": "u03-l1-e6",
+          "type": "dictation",
+          "skill": "ascolto",
+          "instruction": "Écris le nombre en lettres.",
+          "text": "cinquantacinque",
+          "translation": "55"
+        },
+        {
+          "id": "u03-l1-e7",
+          "type": "translate",
+          "skill": "lessico",
+          "direction": "fr-it",
+          "source": "99",
+          "answers": ["novantanove"]
+        },
+        {
+          "id": "u03-l1-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "venti, trenta, quaranta, cinquanta, sessanta, settanta, ottanta, novanta, cento",
+          "translation": "Compte de 20 à 100 de dix en dix."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u03-l1-h1",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "« ottantuno » =",
+          "choices": ["18", "71", "81", "91"],
+          "answer": 2
+        },
+        {
+          "id": "u03-l1-h2",
+          "type": "fill",
+          "skill": "lessico",
+          "sentence": "64 = ___",
+          "answers": [["sessantaquattro"]]
+        },
+        {
+          "id": "u03-l1-h3",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute le numéro. Lequel est-ce ?",
+          "audio": "tre, quattro, sette, due, nove",
+          "choices": ["3 4 7 2 9", "3 4 7 2 1", "2 4 7 3 9"],
+          "answer": 0
+        },
+        {
+          "id": "u03-l1-h4",
+          "type": "dictation",
+          "skill": "ascolto",
+          "instruction": "Écris le nombre en lettres.",
+          "text": "trentotto",
+          "translation": "38"
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l2",
+      "title": "Che giorno è oggi?",
+      "subtitle": "Les jours, les mois et la date",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "I giorni della settimana",
+          "headers": ["Italien", "Français"],
+          "rows": [
+            ["lunedì", "lundi"],
+            ["martedì", "mardi"],
+            ["mercoledì", "mercredi"],
+            ["giovedì", "jeudi"],
+            ["venerdì", "vendredi"],
+            ["sabato", "samedi"],
+            ["domenica", "dimanche"]
+          ],
+          "speak": 0
+        },
+        {
+          "type": "attention",
+          "body": "Les jours de lundi à vendredi ont un **accent** sur le *ì* final : *lunedì*. Jours et mois s'écrivent **sans majuscule**, comme en français."
+        },
+        {
+          "type": "rule",
+          "title": "Dire la date",
+          "body": "**Che giorno è oggi? — Oggi è lunedì.**\n**Quanti ne abbiamo oggi? — Oggi è il 3 marzo.**\nOn met l'article **il** devant le nombre : *il 14 luglio, l'8 marzo, l'11 settembre*.\nPour le 1er, on dit **il primo** : *il primo maggio*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "Oggi è venerdì 12 aprile.", "fr": "Aujourd'hui, c'est vendredi 12 avril." },
+            { "it": "Il mio compleanno è il 25 agosto.", "fr": "Mon anniversaire est le 25 août." },
+            { "it": "Il sabato vado in piscina.", "fr": "Le samedi, je vais à la piscine (chaque samedi)." },
+            { "it": "Domani è il primo dicembre.", "fr": "Demain, c'est le 1er décembre." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Les mois et le temps",
+          "ids": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre", "oggi", "domani", "ieri", "settimana", "mese", "compleanno"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u03-l2-e1",
+          "type": "order",
+          "skill": "lessico",
+          "instruction": "Remets les jours dans l'ordre, en commençant par lundi.",
+          "words": ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì"]
+        },
+        {
+          "id": "u03-l2-e2",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["gennaio", "janvier"], ["giugno", "juin"], ["luglio", "juillet"], ["agosto", "août"], ["ottobre", "octobre"]]
+        },
+        {
+          "id": "u03-l2-e3",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "Comment dit-on « le 1er mai » ?",
+          "choices": ["il uno maggio", "il primo maggio", "l'uno maggio", "primo maggio il"],
+          "answer": 1
+        },
+        {
+          "id": "u03-l2-e4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Il mio compleanno è ___ 8 marzo.",
+          "answers": [["l'"]],
+          "choices": ["il", "l'", "lo", "la"],
+          "explanation": "« otto » commence par une voyelle : l'8 marzo."
+        },
+        {
+          "id": "u03-l2-e5",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Quel jour sommes-nous ?",
+          "audio": "Oggi è giovedì.",
+          "choices": ["mardi", "mercredi", "jeudi", "vendredi"],
+          "answer": 2
+        },
+        {
+          "id": "u03-l2-e6",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Aujourd'hui, c'est samedi.",
+          "answers": ["Oggi è sabato."],
+          "wordBank": ["Oggi", "è", "sabato.", "domenica.", "ieri"]
+        },
+        {
+          "id": "u03-l2-e7",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute. Quand est l'anniversaire de Marta ?",
+          "audio": "Il compleanno di Marta è il ventidue settembre.",
+          "choices": ["le 12 septembre", "le 22 septembre", "le 22 décembre"],
+          "answer": 1
+        },
+        {
+          "id": "u03-l2-e8",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Mon anniversaire est le 14 juillet.",
+          "answers": ["Il mio compleanno è il 14 luglio.", "Il mio compleanno è il quattordici luglio."]
+        }
+      ],
+      "homework": [
+        {
+          "id": "u03-l2-h1",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "Le jour après « venerdì » est…",
+          "choices": ["giovedì", "sabato", "domenica", "lunedì"],
+          "answer": 1
+        },
+        {
+          "id": "u03-l2-h2",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "Domani è mercoledì.",
+          "translation": "Demain, c'est mercredi."
+        },
+        {
+          "id": "u03-l2-h3",
+          "type": "translate",
+          "skill": "lessico",
+          "direction": "it-fr",
+          "source": "febbraio, aprile, dicembre",
+          "answers": ["février, avril, décembre"]
+        },
+        {
+          "id": "u03-l2-h4",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Oggi è ___ primo gennaio.",
+          "answers": [["il"]]
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l3",
+      "title": "Che tempo fa?",
+      "subtitle": "La météo, les saisons, c'è / ci sono",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Pour parler du temps, l'italien utilise le verbe **fare** (faire), comme le français : **fa caldo** (il fait chaud), **fa freddo** (il fait froid)."
+        },
+        {
+          "type": "table",
+          "title": "Il tempo",
+          "headers": ["Italien", "Français"],
+          "rows": [
+            ["Fa bel tempo.", "Il fait beau."],
+            ["Fa brutto tempo.", "Il fait mauvais."],
+            ["Fa caldo / fa freddo.", "Il fait chaud / froid."],
+            ["C'è il sole.", "Il y a du soleil."],
+            ["C'è vento.", "Il y a du vent."],
+            ["È nuvoloso.", "C'est nuageux."],
+            ["Piove.", "Il pleut."],
+            ["Nevica.", "Il neige."]
+          ],
+          "speak": 0
+        },
+        {
+          "type": "rule",
+          "title": "C'è / ci sono",
+          "body": "Pour dire « il y a » : **c'è** + singulier, **ci sono** + pluriel.\n**C'è un gatto.** = Il y a un chat.\n**Ci sono due gatti.** = Il y a deux chats.\nQuestion : **C'è il sole?** — Négation : **Non c'è vento.**"
+        },
+        {
+          "type": "attention",
+          "body": "Ne traduis pas « il y a » mot à mot ! *Il y a* = **c'è / ci sono**. Et pour le temps qui passe (« il y a deux jours »), on dira autre chose : on le verra plus tard."
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "it": "In estate fa caldo e c'è il sole.", "fr": "En été, il fait chaud et il y a du soleil." },
+            { "it": "In inverno a Milano fa freddo.", "fr": "En hiver, à Milan, il fait froid." },
+            { "it": "Oggi piove: non c'è il sole.", "fr": "Aujourd'hui il pleut : il n'y a pas de soleil." },
+            { "it": "In classe ci sono venti studenti.", "fr": "En classe, il y a vingt élèves." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Mots de la leçon",
+          "ids": ["che-tempo-fa", "fa-bel-tempo", "fa-caldo", "fa-freddo", "c-e-il-sole", "c-e-vento", "e-nuvoloso", "piove", "nevica", "primavera", "estate", "autunno", "inverno"]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "u03-l3-e1",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["piove", "il pleut"], ["nevica", "il neige"], ["fa caldo", "il fait chaud"], ["c'è vento", "il y a du vent"], ["è nuvoloso", "c'est nuageux"]]
+        },
+        {
+          "id": "u03-l3-e2",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Nello zaino ___ un libro e ___ due quaderni.",
+          "answers": [["c'è"], ["ci sono"]],
+          "choices": ["c'è", "ci sono", "è", "sono"],
+          "translation": "Dans le cartable, il y a un livre et deux cahiers."
+        },
+        {
+          "id": "u03-l3-e3",
+          "type": "mcq",
+          "skill": "lessico",
+          "prompt": "En janvier, à Turin, généralement…",
+          "choices": ["fa caldo", "fa freddo", "c'è il sole tutti i giorni"],
+          "answer": 1
+        },
+        {
+          "id": "u03-l3-e4",
+          "type": "mcq",
+          "skill": "ascolto",
+          "prompt": "Écoute la météo. Quel temps fait-il à Rome ?",
+          "audio": "Oggi a Roma c'è il sole e fa caldo.",
+          "choices": ["Il pleut et il fait froid.", "Il y a du soleil et il fait chaud.", "Il y a du vent."],
+          "answer": 1
+        },
+        {
+          "id": "u03-l3-e5",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Quel temps fait-il ?",
+          "answers": ["Che tempo fa?"]
+        },
+        {
+          "id": "u03-l3-e6",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "fr-it",
+          "source": "Il y a trois chats.",
+          "answers": ["Ci sono tre gatti."],
+          "wordBank": ["Ci", "sono", "tre", "gatti.", "c'è", "è"]
+        },
+        {
+          "id": "u03-l3-e7",
+          "type": "match",
+          "skill": "lessico",
+          "pairs": [["la primavera", "le printemps"], ["l'estate", "l'été"], ["l'autunno", "l'automne"], ["l'inverno", "l'hiver"]]
+        },
+        {
+          "id": "u03-l3-e8",
+          "type": "speak",
+          "skill": "ascolto",
+          "text": "Oggi fa brutto tempo: piove e fa freddo.",
+          "translation": "Aujourd'hui il fait mauvais : il pleut et il fait froid."
+        }
+      ],
+      "homework": [
+        {
+          "id": "u03-l3-h1",
+          "type": "fill",
+          "skill": "grammatica",
+          "sentence": "Oggi non ___ il sole.",
+          "answers": [["c'è"]]
+        },
+        {
+          "id": "u03-l3-h2",
+          "type": "dictation",
+          "skill": "ascolto",
+          "text": "In inverno nevica.",
+          "translation": "En hiver, il neige."
+        },
+        {
+          "id": "u03-l3-h3",
+          "type": "translate",
+          "skill": "scrittura",
+          "direction": "it-fr",
+          "source": "In estate fa bel tempo.",
+          "answers": ["En été, il fait beau.", "En été il fait beau.", "L'été, il fait beau."]
+        },
+        {
+          "id": "u03-l3-h4",
+          "type": "mcq",
+          "skill": "grammatica",
+          "prompt": "___ molti turisti a Venezia.",
+          "choices": ["C'è", "Ci sono", "Sono"],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Dizaines : venti, trenta, quaranta, cinquanta, sessanta, settanta, ottanta, novanta, cento.",
+    "Un seul mot : ventidue ; voyelle supprimée devant uno et otto (ventuno, trentotto) ; ventitré avec accent.",
+    "Jours : lunedì… venerdì (accent), sabato, domenica — sans majuscule.",
+    "Date : Oggi è il 3 marzo ; l'8 marzo ; il primo maggio.",
+    "Météo : fa caldo / freddo / bel tempo ; piove ; nevica ; c'è il sole.",
+    "Il y a : c'è + singulier, ci sono + pluriel."
+  ],
+  "test": [
+    {
+      "id": "u03-t1",
+      "type": "mcq",
+      "skill": "lessico",
+      "prompt": "75 se dit…",
+      "choices": ["settantacinque", "sessantacinque", "settantaquindici", "cinquantasette"],
+      "answer": 0
+    },
+    {
+      "id": "u03-t2",
+      "type": "mcq",
+      "skill": "grammatica",
+      "prompt": "Comment écrit-on 41 ?",
+      "choices": ["quarantauno", "quarantuno", "quarant'uno"],
+      "answer": 1
+    },
+    {
+      "id": "u03-t3",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Quel nombre entends-tu ?",
+      "audio": "ottantotto",
+      "choices": ["78", "88", "98", "18"],
+      "answer": 1
+    },
+    {
+      "id": "u03-t4",
+      "type": "dictation",
+      "skill": "ascolto",
+      "instruction": "Écris le nombre en lettres.",
+      "text": "sessantatré",
+      "translation": "63"
+    },
+    {
+      "id": "u03-t5",
+      "type": "order",
+      "skill": "lessico",
+      "instruction": "Remets dans l'ordre, du premier au dernier.",
+      "words": ["venerdì", "sabato", "domenica"]
+    },
+    {
+      "id": "u03-t6",
+      "type": "match",
+      "skill": "lessico",
+      "pairs": [["marzo", "mars"], ["maggio", "mai"], ["settembre", "septembre"], ["dicembre", "décembre"], ["febbraio", "février"]]
+    },
+    {
+      "id": "u03-t7",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "Il mio compleanno è ___ primo aprile.",
+      "answers": [["il"]]
+    },
+    {
+      "id": "u03-t8",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Quelle est la date ?",
+      "audio": "Oggi è martedì diciassette novembre.",
+      "choices": ["mardi 17 novembre", "mercredi 17 novembre", "mardi 7 novembre"],
+      "answer": 0
+    },
+    {
+      "id": "u03-t9",
+      "type": "fill",
+      "skill": "grammatica",
+      "sentence": "In classe ___ quindici studenti e ___ un insegnante.",
+      "answers": [["ci sono"], ["c'è"]],
+      "translation": "En classe il y a quinze élèves et un professeur."
+    },
+    {
+      "id": "u03-t10",
+      "type": "mcq",
+      "skill": "ascolto",
+      "prompt": "Écoute. Quel temps fait-il à Milan ?",
+      "audio": "A Milano oggi piove e fa freddo.",
+      "choices": ["Il fait beau.", "Il pleut et il fait froid.", "Il neige."],
+      "answer": 1
+    },
+    {
+      "id": "u03-t11",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "En été, il fait chaud.",
+      "answers": ["In estate fa caldo.", "D'estate fa caldo."]
+    },
+    {
+      "id": "u03-t12",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Aujourd'hui, c'est lundi.",
+      "answers": ["Oggi è lunedì."]
+    },
+    {
+      "id": "u03-t13",
+      "type": "translate",
+      "skill": "scrittura",
+      "direction": "fr-it",
+      "source": "Il n'y a pas de vent.",
+      "answers": ["Non c'è vento.", "Non c'è il vento."]
+    },
+    {
+      "id": "u03-t14",
+      "type": "mcq",
+      "skill": "lessico",
+      "prompt": "« nevica » veut dire…",
+      "choices": ["il pleut", "il neige", "il y a du brouillard", "il fait nuit"],
+      "answer": 1
+    }
+  ]
+}
